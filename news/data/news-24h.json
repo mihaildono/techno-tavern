@@ -1,9 +1,465 @@
 {
   "windowStart": "2026-11-28T16:31:22.575Z",
   "windowHours": 24,
-  "lastUpdated": "2026-11-29T04:00:07.384Z",
-  "totalItems": 112,
+  "lastUpdated": "2026-11-29T07:00:07.352Z",
+  "totalItems": 149,
   "items": [
+    {
+      "title": "20 въпроса | Албена Спасова, която свързва хората на изкуството с тяхната публика",
+      "link": "https://www.capital.bg/moiat_capital/lica/2026/11/27/4983330_20_vuprosa_albena_spasova_prepodavatelka_v_nha/?ref=rss",
+      "pubDate": "2026-11-29T07:00:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4983318.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Танкерът \"Кайрос\" скъса котва, но заседна край Созопол",
+      "link": "https://www.mediapool.bg/bulgaria/tankerat-kairos-skasa-kotva-no-zasedna-krai-sozopol/",
+      "pubDate": "2026-11-29T06:58:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Петролният танкер \"Кайрос\" закъса край Созопол: Двама моряци са на борда, евакуират ги спешно",
+      "link": "https://www.actualno.com/society/petrolnijat-tanker-kajros-zakysa-kraj-sozopol-dvama-morjaci-sa-na-borda-evakuirat-gi-speshno-news_2668348.html",
+      "pubDate": "2026-11-29T06:52:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/29/4dd7da8f9cbe4b30d2def79767030de7_2668348_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "София глоби с 97 хил. евро фирми за снегопочистване",
+      "link": "https://www.mediapool.bg/bulgaria/sofiya-globi-s-97-hil-evro-firmi-za-snegopochistvane/",
+      "pubDate": "2026-11-29T06:48:18.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Двама души са на борда на танкера Кайрос, няма опасност за тях",
+      "link": "https://offnews.bg/obshtestvo/dvama-dushi-sa-na-borda-na-tankera-kajros-niama-opasnost-za-tiah-879463.html",
+      "pubDate": "2026-11-29T06:43:16.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/11/29/879463/phphlwhjk_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+      "pubDate": "2026-11-29T06:41:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Обилният сняг затвори пътища и остави селища без ток",
+      "link": "https://www.mediapool.bg/bulgaria/obilniyat-snyag-zatvori-patishta-i-ostavi-selishta-bez-tok/",
+      "pubDate": "2026-11-29T06:34:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "\"Спартан\" прибра ранените фенове от Марсилия, един остава в тежко състояние",
+      "link": "https://www.actualno.com/society/spartan-pribra-ranenite-fenove-ot-marsilija-edin-ostava-v-tejko-systojanie-news_2668345.html",
+      "pubDate": "2026-11-29T06:31:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/29/da18ce183908512895644aaaacc6fbca_2668345_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "1062 машини чистят пътищата, обстановката е много усложнена, съобщи АПИ",
+      "link": "https://offnews.bg/obshtestvo/1062-mashini-chistiat-patishtata-obstanovkata-e-mnogo-uslozhnena-sao-879462.html",
+      "pubDate": "2026-11-29T06:30:41.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/11/29/879462/phpz04yu6_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Цените на храните продължават да са нагоре",
+      "link": "https://clubz.bg/182437",
+      "pubDate": "2026-11-29T06:27:12.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/magazin-stoki-bta~5.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Близо 100 000 евро глоби за непочистени улици: Ето в кои квартали е най-сериозен проблемът със снега",
+      "link": "https://www.actualno.com/society/blizo-100-000-evro-globi-za-nepochisteni-ulici-eto-v-koi-kvartali-e-naj-seriozen-problemyt-sys-snega-news_2668343.html",
+      "pubDate": "2026-11-29T06:26:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/29/220e4ff07d3799e52c1e2f40b77328e6_2668343_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Спартан върна двама ранени фенове на Левски от Марсилия",
+      "link": "https://offnews.bg/obshtestvo/spartan-varna-dvama-raneni-fenove-na-levski-ot-marsilia-879461.html",
+      "pubDate": "2026-11-29T06:21:48.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/11/29/879461/php1xutxr_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "\"Да излезем от нашия кръг\": Илинка Чергарова за изкуството, връзките и новата галерия L.I.N.K.",
+      "link": "https://www.dnevnik.bg/intervju/2026/11/29/4984949_da_izlezem_ot_nashiia_krug_ilinka_chergarova_za/?ref=rss",
+      "pubDate": "2026-11-29T06:15:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4984953.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Зимата дойде: Страната в снежен капан! (ОБНОВЕНА)",
+      "link": "https://www.actualno.com/society/zimata-dojde-stranata-v-snejen-kapan-obnovena-news_2668342.html",
+      "pubDate": "2026-11-29T06:15:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/29/63275e64f0e36d7a88664448c9311898_2668342_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "India, Denmark adopt five-year action plan to boost ties",
+      "link": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-11-29T06:15:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Зеленски забрани медиите да съобщават за щети от руски удари по критична инфраструктура на Украйна",
+      "link": "https://offnews.bg/sviat/zelenski-zabrani-mediite-da-saobshtavat-za-shteti-ot-ruski-udari-po-kr-879460.html",
+      "pubDate": "2026-11-29T06:10:19.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/11/29/879460/phpuy1ozm_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Mike Love, Beach Boys co-founder, has died aged 85",
+      "link": "https://www.dw.com/en/mike-love-beach-boys-co-founder-has-died-aged-85/a-80089029?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-11-29T06:06:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Как да изберете тиган: шеф Симеон Хранков",
+      "link": "https://www.dnevnik.bg/bacchus/2026/11/29/4983682_kak_da_izberete_tigan_shef_simeon_hrankov/?ref=rss",
+      "pubDate": "2026-11-29T06:02:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4983661.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Никулден на ниво: две кухни, една количка",
+      "link": "https://www.dnevnik.bg/bacchus/2026/11/27/4985222_nikulden_na_nivo_dve_kuhni_edna_kolichka/?ref=rss",
+      "pubDate": "2026-11-29T06:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4985228.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Как да изберете тиган: Димитър Тончев",
+      "link": "https://www.dnevnik.bg/bacchus/2026/11/28/4983653_kak_da_izberete_tigan_dimitur_tonchev/?ref=rss",
+      "pubDate": "2026-11-29T06:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4985340.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Как Швейцария ще спира износа на оръжия с референдум: Разказ на Actualno от Цюрих (СНИМКИ)",
+      "link": "https://www.actualno.com/europe/kak-shvejcarija-shte-spira-iznosa-na-oryjija-s-referendum-razkaz-na-actualno-ot-curih-snimki-news_2667938.html",
+      "pubDate": "2026-11-29T05:55:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/27/be1fb84e1fd6aa5f7430d33532612a2f_2667938_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "\"Дума на седмицата\": Съдия Владислава Цариградска за нуждата от повече хора със съвест",
+      "link": "https://www.dnevnik.bg/duma_na_sedmitsa/2026/11/29/4985396_duma_na_sedmicata_sudiia_vladislava_carigradska_za/?ref=rss",
+      "pubDate": "2026-11-29T05:53:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4985391.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "97 000 евро глоби за непочистени улици в София",
+      "link": "https://offnews.bg/obshtestvo/97-000-evro-globi-za-nepochisteni-ulitci-v-sofia-879459.html",
+      "pubDate": "2026-11-29T05:51:38.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/11/29/879459/phpeoyoff_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "NZ Prime Minister Luxon Meets Kingmaker in Bid for Second Term",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/nz-prime-minister-luxon-meets-kingmaker-in-bid-for-second-term",
+      "pubDate": "2026-11-29T05:38:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "How East Germany boosted Vietnam's coffee industry",
+      "link": "https://www.dw.com/en/how-east-germany-boosted-vietnam-s-coffee-industry/a-80029974?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-11-29T05:16:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "How permanent crisis fuels an appetite for radical change",
+      "link": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-11-29T05:15:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video",
+      "pubDate": "2026-11-29T05:03:34.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Scheckter Urges Government Backing for South African F1 Race",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+      "pubDate": "2026-11-29T05:03:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+      "pubDate": "2026-11-29T04:48:39.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Weizmann Limited (WEIZ.BO) | Stock Price & Latest News",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BaXV1eWp3eW8wZVdsM1dhOURQd0hrU3p1bVlvVnNzRGFneDA5azNxOEJzaXA0bkV4emE2bnl1VjFoMEJldVlldmY4LUVRZXoyV1hzV3BPMFdJaHllV1N3cnVweHpwbjBFMVU0Qw?oc=5",
+      "pubDate": "2026-11-29T04:29:26.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "киноцентър бояна Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VTzFwaXpqNmZ3N3hjbU5xTzdIazlRVzg5eHVOMFk2ZWItMEt0eTBsVUo5ZDJodE1meTQ3VG9EcVZiMGdoVGtYWXVHeGduNVZIUXQ3RWNFaVREbnhEZmc?oc=5",
+      "pubDate": "2026-11-29T04:18:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Левски Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMllOM0hrWGJZS1E5d21GUjFseWRzd0pQaTZOano3Qi13VEVSWFJ3NE44T2t5cDhtbFo2ZEZzb1NRS05rV2tVak5QMC0xdHhn?oc=5",
+      "pubDate": "2026-11-29T04:16:53.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Bulls come back from 17 down to top Pacers for third straight win",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcC1mclVoWWpjVmUxTThtdXRBVVg0a0x6QngyZW9uRTVoYlRjbzdHdHNPbHk4WXEzODhHVDJ0S3p2RUExUmxhd2lSaVB4QUtJTWY2TmZHZ29oLTJYLW9wNlFkTHltSnY3MEM3czNOZDN0TUhVUjdyOHpXdWl5NWVVM0dtWFh0cmZ1d1pmd1FMQVNQWjI3dDRVZ3FQQlp0LXR2WlNPcjMwcHkwNWMtYk14SURn?oc=5",
+      "pubDate": "2026-11-29T04:02:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Bondi beach attack hero receives Australia's civilian bravery award",
+      "link": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-11-29T04:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "IHTL.NSf - | Stock Price & Latest News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkFaRW1RWE4zaS1lTDVfRzZVN3dZWDlzamdoTGJBYlphbjFURGNGLUR4QTdaMkI4OFFxMExteERwaWg0c0QzcDRtQVllb0xqUjF5Qjd6ZnE3RERLcHVRTUpadWZWRUlWcm1ETDRCWWNOM3NJOTZCclBPSHZCelZDbjZiYVRJWXJi?oc=5",
+      "pubDate": "2026-11-29T03:59:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHVhN05FcXpTMUxqaDlZTHVWaXlPZEd0Q0Z0NHJvSk1OYmFnWTdmVnBGYWNyVUZNOUhrR0RGdGFfVmgzb1Z6eExuQzZNdmRmd1EtWnppYk5va0NmbVZmWjIxLVBnZVpyT2Q4SzNWOUhqUkdjbm50cVktUVRhMVg4YVN4Wkxvc3pSTGdURzMxZThWMEFZbkg3dzg0dllaR1dsMnZ2c212eGl4SklGQ0ZBbmlQRzQ?oc=5",
+      "pubDate": "2026-11-29T03:58:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
+    {
+      "title": "Избори в Испания: предстои ли завой надясно",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3BZc0NvYndNem9xWFhrTG9WSmVneG5BTWdCNTY0MmRZaUhZd3lCUE54djdWaTl3bXY5YnFZdzFkbkJKbWRmM0RFWHVlLVp3NlVydTBYTGxUdUE4MFVGWTdMZjByMjc5SngyTjBmdjZjMGVpNEl5UUUtR2steURkV9IBgAFBVV95cUxOd3BZc0NvYndNem9xWFhrTG9WSmVneG5BTWdCNTY0MmRZaUhZd3lCUE54djdWaTl3bXY5YnFZdzFkbkJKbWRmM0RFWHVlLVp3NlVydTBYTGxUdUE4MFVGWTdMZjByMjc5SngyTjBmdjZjMGVpNEl5UUUtR2steURkVw?oc=5",
+      "pubDate": "2026-11-28T11:04:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-11-29T07:00:07.352Z"
+    },
     {
       "title": "Ilya Sorokin, Islanders clamp down on rival Flyers",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamdEcGpSenhLLXo1bmpkX1V5MGV6Z1duejlkeC10UjVSc2xONDhCcnFmcWFDdXE1RnpudEJXWjk0X016LWR2Wnhqb3RFaUg2d0JHN2ZMNWtLTFZZTTJpVHNWMXZ4SnRSY1RQbm9mVXQ1S2duWGZ0OFE4NXlpWDIxSjdBUmxCOGdUNzVDcjZQaUlFWkJEekpFYlpwNnA5MEU?oc=5",
