@@ -1,0 +1,149 @@
+{
+  "updatedAt": "2026-12-01T16:31:00.216Z",
+  "overview": "Денят е белязан от кризата с парното в София и намесата на армията, обвиненията на германските служби, че Русия стои зад палежите на Starlink, и руския ракетен обстрел над Киев. Сред международните теми са скандалът около Nvidia и Хуанг и краят на производството на Ford в Кьолн.",
+  "stories": [
+    {
+      "category": "Общество",
+      "headline": "Криза с парното в София: армията помага, шефът на „Топлофикация“ не подава оставка",
+      "summary": "София поиска 100 млн. евро спешна помощ, а държавата изпрати тежка техника и военни за авариите по топлопроводите. „Топлофикация София“ обеща компенсации, но директорът ѝ отказа да подаде оставка.",
+      "ids": [
+        19,
+        21,
+        23,
+        28,
+        46,
+        51,
+        59,
+        89,
+        92,
+        107,
+        119,
+        124,
+        136,
+        159,
+        210,
+        220,
+        221,
+        238,
+        300,
+        305,
+        316,
+        318,
+        329,
+        342,
+        346,
+        348,
+        349,
+        352
+      ],
+      "link": "https://frognews.bg/novini/sofiia-iska-100-mln-evro-speshna-pomosht-darjavata-tia-izprashta-tejka-tehnika-voenni.html",
+      "sources": [
+        "Капитал",
+        "Boulevard Bulgaria",
+        "Club Z",
+        "Mediapool",
+        "Dnevnik",
+        "Свободна точка",
+        "FrogNews",
+        "Actualno",
+        "OffNews"
+      ]
+    },
+    {
+      "category": "Политика",
+      "headline": "Германските служби: Русия е поръчала палежите на Starlink в България",
+      "summary": "Според прокуратурата и разузнаването в Германия саботажите срещу антени на Starlink в България, Полша и Литва са по поръчка на руското разузнаване. „Билд“ съобщава за палежи край София.",
+      "ids": [
+        40,
+        57,
+        97,
+        120,
+        125,
+        129
+      ],
+      "link": "https://www.mediapool.bg/bulgaria/bild-sabotazhite-sreshtu-starlink-v-bulgaria-polsha-i-litva-sa-porachani-ot-ruskoto-razuznavane/",
+      "sources": [
+        "Dnevnik",
+        "Свободна точка",
+        "Капитал",
+        "Club Z",
+        "Mediapool",
+        "Boulevard Bulgaria"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Руски обстрел раздели Киев, Русия предлага примирие за Запорожката АЕЦ",
+      "summary": "Русия атакува Украйна с 40 ракети и 100 дрона, а Киев затвори мостове за движение. Москва предложи локално примирие, за да бъде ремонтиран електропровод към Запорожката АЕЦ.",
+      "ids": [
+        22,
+        54,
+        99,
+        192,
+        216,
+        230,
+        232
+      ],
+      "link": "https://www.actualno.com/europe/rusija-predlaga-primirie-na-ukrajna-za-remont-na-aec-zaporojie-news_2669088.html",
+      "sources": [
+        "DW България",
+        "FrogNews",
+        "Reuters",
+        "Actualno",
+        "Dnevnik",
+        "OffNews"
+      ]
+    },
+    {
+      "category": "Технологии",
+      "headline": "Скандалът около Nvidia и Хуанг стигна до Конгреса",
+      "summary": "Дженсън Хуанг заяви пред Конгреса, че не е споделял чувствителна информация със заподозрян китайски шпионин. Nvidia обмисля промени в борда, назначава нов ръководител по съответствието и засилва контрола върху износа.",
+      "ids": [
+        7,
+        18,
+        32,
+        48,
+        61,
+        95,
+        189,
+        194,
+        218,
+        291,
+        292,
+        325,
+        330,
+        339
+      ],
+      "link": "https://frognews.bg/novini/nvidia-mejdu-sasht-kitai-sdelki-13-3-mlrd-postaviat-neudobni-vaprosi-pred-huang.html",
+      "sources": [
+        "Bloomberg",
+        "FrogNews",
+        "Reuters",
+        "DW"
+      ]
+    },
+    {
+      "category": "Икономика",
+      "headline": "Ford прекратява производството в Кьолн след близо век",
+      "summary": "Ford спира производството на автомобили в германския град Кьолн след почти 100-годишна история.",
+      "ids": [
+        84,
+        101,
+        110,
+        131,
+        135,
+        146,
+        154
+      ],
+      "link": "https://www.mediapool.bg/avtomobili/ford-shte-prekrati-proizvodstvoto-na-avtomobili-v-germaniya-sled-100-godishna-istoriya/",
+      "sources": [
+        "DW България",
+        "Reuters",
+        "Mediapool",
+        "DW",
+        "Boulevard Bulgaria",
+        "Bloomberg"
+      ]
+    }
+  ]
+}
