@@ -1,9 +1,720 @@
 {
   "windowStart": "2026-11-30T16:30:44.126Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-01T07:00:07.495Z",
-  "totalItems": 175,
+  "lastUpdated": "2026-12-01T10:00:17.349Z",
+  "totalItems": 232,
   "items": [
+    {
+      "title": "Жители на Елин Пелин протестираха пред регионалното министерство",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/01/4986792_jiteli_na_elin_pelin_protestiraha_pred_regionalnoto/?ref=rss",
+      "pubDate": "2026-12-01T09:59:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4986791.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Ford to End Carmaking in Cologne After Nearly a Century",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/ford-to-end-carmaking-in-cologne-after-nearly-a-century",
+      "pubDate": "2026-12-01T09:56:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Мъж и жена са обвиняеми за кражба на 26 хил. евро от куриерска фирма",
+      "link": "https://www.mediapool.bg/bulgaria/mazh-i-zhena-sa-obvinyaemi-za-krazhba-na-26-hil-evro-ot-kurierska-firma/",
+      "pubDate": "2026-12-01T09:54:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Xi’s Robot Curbs Show Trump That China Has More Cards to Play",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/xi-s-robot-curbs-show-trump-that-china-has-more-cards-to-play",
+      "pubDate": "2026-12-01T09:54:08.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "ЕС се договори за увеличаване на въглеродната такса и разширяване на обхвата ѝ",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/01/4986785_es_se_dogovori_za_uvelichavane_na_vuglerodnata_taksa_i/?ref=rss",
+      "pubDate": "2026-12-01T09:54:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4986784.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+      "link": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T09:54:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Шефът на летището в София: Всичко беше готово на хартия, но някои неща се провалиха",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/01/4986790_shefut_na_letishteto_v_sofiia_vsichko_beshe_gotovo_na/?ref=rss",
+      "pubDate": "2026-12-01T09:52:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4986788.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Съоснователят на Glovo Оскар Пиер: От приложение за доставки към медиа за реклама",
+      "link": "https://www.capital.bg/biznes/intervjuta_i_komentari/2026/12/01/4980940_suosnovateliat_na_glovo_oskar_pier_ot_prilojenie_za/?ref=rss",
+      "pubDate": "2026-12-01T09:52:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4980941.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "За трасетата на Симеоновския и Драгалевския лифт ще се учреди сервитутна зона",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/01/4986780_za_trasetata_na_simeonovskiia_i_dragalevskiia_lift/?ref=rss",
+      "pubDate": "2026-12-01T09:51:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4986779.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "US auto company Ford to end vehicle production in German city of Cologne, reports say",
+      "link": "https://www.dw.com/en/us-auto-company-ford-to-end-vehicle-production-in-german-city-of-cologne-reports-say/a-80104444?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T09:51:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Tata Steel to Rework APL Deal to Ease Debt Burden After Backlash",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash",
+      "pubDate": "2026-12-01T09:50:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Отлагат се планови ремонти по мрежата, които налагат спиране на тока в детски градини и училища",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/01/4986777_otlagat_se_planovi_remonti_po_mrejata_koito_nalagat/?ref=rss",
+      "pubDate": "2026-12-01T09:47:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4986775.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Рекордното затопляне, причинено от Ел Ниньо, може да отстъпи място на захлаждане още през 2027 г.",
+      "link": "https://www.actualno.com/climate/rekordnoto-zatopljane-prichineno-ot-el-ninio-moje-da-otstypi-mjasto-na-zahlajdane-oshte-prez-2027-g-news_2669206.html",
+      "pubDate": "2026-12-01T09:47:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/01/dd051159ddefe38163b330ed0d269f59_2669206_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "След кибератаките срещу гръцката дипломация: Атина подозира китайско участие",
+      "link": "https://www.actualno.com/balkani/sled-kiberatakite-sreshtu-gryckata-diplomacija-atina-podozira-kitajsko-uchastie-news_2669207.html",
+      "pubDate": "2026-12-01T09:47:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/01/c0b02d215079e3d21fc530c0650740f8_2669207_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Студентският съвет на СУ отпуска 85 хил. евро на студенти заради спряното парно и сметките за ток",
+      "link": "https://offnews.bg/obshtestvo/studentskiat-savet-na-su-otpuska-85-hil-evro-na-studenti-zaradi-spria-879612.html",
+      "pubDate": "2026-12-01T09:46:18.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/01/879612/phpd2psou_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "„Недопустимо“. Министърът на транспорта заплаши да спре концесията на летището в София",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMDdIT0UtczZFSkdMclpwYzFVa1A3cWVONEZFOHlfWTd2N01kSl90U2FBbmh4VnV0dzdBaTBRRFV4azM3RTJmbkVFV1E3QkF1bmhPX3Z3eHlvcUp6RVdtV044VElXMkdwU1k5TFBzY0t0ejRrR0dyeXFfSGxBNG9oQUJkQTNpWjE4NWpCZU0wRXA0VWJzb1FoQTJDM0VialJqc3Vkd1JhOEs4b1hsYWJsb0tTQktKYjBxSWhQQXhfeG8?oc=5",
+      "pubDate": "2026-12-01T09:44:41.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "ЕК одобри последните 22,5 млрд. евро за Испания от фонда за възстановяване",
+      "link": "https://offnews.bg/evropa/ek-odobri-poslednite-22-5-mlrd-evro-za-ispania-ot-fonda-za-vazstanovi-879611.html",
+      "pubDate": "2026-12-01T09:43:48.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/01/879611/phpui7bjs_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Как Европа се справя с кризисни ситуации и къде е България: Обяснява гл. инсп. Петър Петров (ВИДЕО)",
+      "link": "https://www.actualno.com/interview/kak-evropa-se-spravja-s-krizisni-situacii-i-kyde-e-bylgarija-objasnjava-gl-insp-petyr-petrov-video-news_2667786.html",
+      "pubDate": "2026-12-01T09:43:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/11/27/a566ea8951d66f4400c386ac78162aeb_2667786_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Печалбата на \"Софарма\" нараства с 10%",
+      "link": "https://www.capital.bg/biznes/kompanii/2026/12/01/4986758_pechalbata_na_sofarma_narastva_s_10/?ref=rss",
+      "pubDate": "2026-12-01T09:40:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4986760.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Официално! Бивш треньор на ЦСКА пое Ботев Пловдив",
+      "link": "https://www.actualno.com/bgfootball/oficialno-bivsh-trenior-na-cska-poe-botev-plovdiv-news_2669205.html",
+      "pubDate": "2026-12-01T09:39:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/01/fedc1378265bf4512b3e8bebe3264195_2669205_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Семена обиколиха Луната и се върнаха на Земята: Какво порасна от тях години по-късно",
+      "link": "https://www.actualno.com/cosmos/semena-obikoliha-lunata-i-se-vyrnaha-na-zemjata-kakvo-porasna-ot-tjah-godini-po-kysno-news_2669203.html",
+      "pubDate": "2026-12-01T09:39:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/01/8f6fbc5b5fe9acb99fd3bc68050998aa_2669203_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Софийският университет се обяви против един учебник по предмет",
+      "link": "https://frognews.bg/novini/sofiiskiiat-universitet-obiavi-protiv-edin-uchebnik-predmet.html",
+      "pubDate": "2026-12-01T09:38:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/239ea8ab2_1796118013_6b0e95fde8b90.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Lagarde Set to Become Chief of World Economic Forum",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/lagarde-set-to-become-chief-of-world-economic-forum-video",
+      "pubDate": "2026-12-01T09:33:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
+      "pubDate": "2026-12-01T09:32:58.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "ЕС задължава Facebook и Instagram да улеснят обжалването на изтрити публикации",
+      "link": "https://clubz.bg/182529",
+      "pubDate": "2026-12-01T09:31:49.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/adc8021988854cf0bd46e85469500e0f-0-0ffdc63f7fbe4eda991f0e3f574fc53d~6.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Китай удължи безвизовия режим с България и още 48 държави",
+      "link": "https://offnews.bg/sviat/kitaj-udalzhi-bezvizovia-rezhim-s-balgaria-i-oshte-48-darzhavi-879606.html",
+      "pubDate": "2026-12-01T09:30:30.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/01/879606/phpd6khvf_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Забраната за китайските инвертори ще забави новите ВЕИ проекти в България",
+      "link": "https://www.capital.bg/biznes/energetika/2026/12/01/4986753_zabranata_za_kitaiskite_invertori_shte_zabavi_novite/?ref=rss",
+      "pubDate": "2026-12-01T09:30:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4986757.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Модерни украински дронове - един експортен шлагер в отбранителната индустрия",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWElCX1hzdDBrWGtnd0VRRkROWU04T2EybVVxYUtZSXZXWkd2VVJvM1JOOGpiaENrSFNBUU02QVBSakZhUVhKaXYyNFVCaFRQY0pQeTlhUS1ZMmt4MTNzUF9yeGRSSjlWckJrTTlhNGN2V3hGM3haaDNKTVhiVDk0U0hORnJ0VmvSAYcBQVVfeXFMTkJEeDg1VE5TcGFESmJnaFIxVFZJeG1CZW80Y0FhaGJHRlJZWEc1VHNmYzhaRThWUDE0emVLengyTEZkWWhLaUJEV2pyM0JsWG0zTDV3ZHBYamk5UGFjdTNuMk9sZEVXNk91TmxQQWkzbGVNc2J6TWZBejRqMzRYYi04S24xejVn?oc=5",
+      "pubDate": "2026-12-01T09:23:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Георги Пеев заплаши \"СОФ Кънект\" с прекратяване на концесията за Летище София",
+      "link": "https://boulevardbulgaria.bg/articles/ministarat-na-transporta-mozhe-da-prekrati-kontsesiyata-na-letishte-sofiya",
+      "pubDate": "2026-12-01T09:22:41.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzIxMDAsInB1ciI6ImJsb2JfaWQifX0=--f86bbcd53aac24bc3e4e404e00da861fb363a5c2/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8_%D0%9F%D0%B5%D0%B5%D0%B2%D1%81.png"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Mish Mash Fest събира български творци и дизайнери в ЦУМ",
+      "link": "https://offnews.bg/obshtestvo/mish-mash-fest-sabira-balgarski-tvortci-i-dizajneri-v-tcum-879610.html",
+      "pubDate": "2026-12-01T09:19:57.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/01/879610/phpdrkndf_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Доцова свика извънредно заседание на парламента",
+      "link": "https://clubz.bg/182528",
+      "pubDate": "2026-12-01T09:18:40.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/docova-1.jpeg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Пеев заплаши \"СОФ Кънект\" с прекратяване на концесията за летището в София",
+      "link": "https://www.mediapool.bg/bulgaria/peev-zaplashi-sof-kanekt-s-prekratyavane-na-kontsesiyata-za-letishteto-v-sofiya/",
+      "pubDate": "2026-12-01T09:13:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
+      "pubDate": "2026-12-01T09:12:20.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Нови 269 души с ХИВ са открити от началото на годината",
+      "link": "https://offnews.bg/zdrave/novi-269-dushi-s-hiv-sa-otkriti-ot-nachaloto-na-godinata-879609.html",
+      "pubDate": "2026-12-01T09:12:13.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/01/879609/phpnxst3i_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Манолова праща петте големи хранителни вериги на КЗК заради надценки. Даде им време до Коледа да свалят цените",
+      "link": "https://clubz.bg/182527",
+      "pubDate": "2026-12-01T09:06:08.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/20250213_104331~7.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Руски семейства от двете страни на границата с Естония останаха разделени",
+      "link": "https://clubz.bg/182526",
+      "pubDate": "2026-12-01T09:05:14.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/787a38e94fd14702849c8eb9f8799a7d-0-090c806290714c7ab6ed9ca403799cb1~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Транспортният министър: Ако концесионерът не оправи хаоса на летище София, може да прекратим договора",
+      "link": "https://frognews.bg/novini/transportniiat-ministar-ako-kontsesionerat-opravi-haosa-letishte-sofiia-moje-prekratim-dogovora.html",
+      "pubDate": "2026-12-01T09:03:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/93377c5f2_1796116563_6b0e905390143.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Световен ден за борба със СПИН: От червената панделка до „край на епидемията до 2030 г.“",
+      "link": "https://frognews.bg/novini/svetoven-den-borba-sas-spin-chervenata-pandelka-krai-epidemiiata-2030.html",
+      "pubDate": "2026-12-01T09:02:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/2edc58f21_1796115872_6b0e8da00a51f.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Седмични новини за маркетинг и реклама (1 декември)",
+      "link": "https://www.capital.bg/biznes/media_i_reklama/2026/12/01/4986565_sedmichni_novini_za_marketing_i_reklama_1_dekemvri/?ref=rss",
+      "pubDate": "2026-12-01T09:00:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4305793.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Пътят между Кукорево и Окоп пак е затворен заради блокирани камиони",
+      "link": "https://www.mediapool.bg/bulgaria/patyat-mezhdu-kukorevo-i-okop-pak-e-zatvoren-zaradi-blokirani-kamioni/",
+      "pubDate": "2026-12-01T08:54:16.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
+      "pubDate": "2026-12-01T08:49:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "И Германия обмисля забрана на фойерверките като Швейцария, Нидерландия и Ирландия",
+      "link": "https://clubz.bg/182525",
+      "pubDate": "2026-12-01T08:48:50.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg148/dsc_0067~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Лекари от „Пирогов“ за смъртта на 10-годишния Росен: Родителите не ни казаха всичко",
+      "link": "https://frognews.bg/novini/lekari-pirogov-smartta-10-godishniia-rosen-roditelite-kazaha-vsichko.html",
+      "pubDate": "2026-12-01T08:33:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/14323dcbc_1796114077_6b0e869d0370a.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Евростат: Българинът купува първото си жилище на 32 години",
+      "link": "https://frognews.bg/novini/evrostat-balgarinat-kupuva-parvoto-jilishte-32-godini.html",
+      "pubDate": "2026-12-01T08:33:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/9a74cde5b_1796114152_6b0e86e88b148.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+      "pubDate": "2026-12-01T08:30:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Видео | SwiftSite: Как двама ученици започват да помагат на малкия бизнес да излезе онлайн",
+      "link": "https://www.capital.bg/podcast/knext/2026/12/01/4983090_video_swiftsite_kak_dvama_uchenici_zapochvat_da/?ref=rss",
+      "pubDate": "2026-12-01T08:30:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4986452.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "China extends visa-free policy for 49 countries, including Germany",
+      "link": "https://www.dw.com/en/china-extends-visa-free-policy-for-49-countries-including-germany/a-80103191?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T08:29:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Kyiv closes bridges to traffic as Ukraine prepares for Russian strikes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
+      "pubDate": "2026-12-01T08:25:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Банката, която протяга ръка - 25 години ПроКредит Банк",
+      "link": "https://boulevardbulgaria.bg/articles/bankata-koyato-protyaga-raka-25-godini-prokredit-bank",
+      "pubDate": "2026-12-01T08:17:37.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjgyODI1LCJwdXIiOiJibG9iX2lkIn19--e615ddd5cbd2f9902c8c54e619003d2ba6851f54/%D0%A0%D1%83%D0%BC%D1%8F%D0%BD%D0%B0%20%D0%9F%D1%80%D0%BE%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Megaspeed's $13 billion in AI computing deals: What internal records reveal",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3RFZTJVVG5XVG5POXlMQWxheUxhcjFxcXM2MjZUX2dRT0Q2dVNZU0dLMWsxdEdQRWhDdFpzMGp4eTB0LWlRaVQ4YU5uMVFYWHo1a1N6WU9RTExGdUJYUEktWGdwVUM1UUJhb3RsZE91RjVTTFRubTJFQ2F1ZDVhc21VeDVob1dyYmVMNS1ucURGOFp0Y3JsNTZub1Q4TzNpeV9EaXhZUi16NExRbjVCNkpvRnJ6Ukt1VFl4NHpQSUF0OFZzR2I3N29R?oc=5",
+      "pubDate": "2026-12-01T08:10:58.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "France's Macron warns US President Trump not to interfere in election",
+      "link": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T08:06:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "\"Пирогов\" отрича данните на здравния министър за пропуски при приема на детето от Етрополе",
+      "link": "https://boulevardbulgaria.bg/articles/pirogov-otricha-dannite-na-zdravniya-ministar-za-propuski-doveli-do-smartta-na-dete-na-10-g",
+      "pubDate": "2026-12-01T08:03:58.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjU4MjcsInB1ciI6ImJsb2JfaWQifX0=--7aa4b7563448be3cc49e59fcdadb3f5bb8f62dcf/%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%D0%BE%D0%B2.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Естония затвори границата си с Русия, след като я обвини в саботаж и заговори",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHRHU2lUNDBIR0xYaUViVUZpUENYX2xpc2Ntb0tLYUpkZEhIZ0tEaDN4ZFoycU4wblEzdWY3VXZidnlOZktPUUhqb3VHMEcya0xDanZacUcwUHJxalNmZjRXVlJ6T193Y0kzSDBNSFBaclBzR29EbGRLd0FMd3hSTVFYall4dzQxdUtxMS0xcUUxeEF3VnZFUTZQcVdMdlVFS01UZDRmMjhFTXpFaHBxTkNyRnJYUQ?oc=5",
+      "pubDate": "2026-12-01T07:35:16.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Canada: AI-linked cyberattacks target government networks",
+      "link": "https://www.dw.com/en/canada-ai-linked-cyberattacks-target-government-networks/a-80103032?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T07:34:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Макрон призова Тръмп да не се меси в кампанията за президентския вот във Франция",
+      "link": "https://www.mediapool.bg/svyat/makron-prizova-tramp-da-ne-se-mesi-v-kampaniyata-za-prezidentskiya-vot-vav-frantsiya/",
+      "pubDate": "2026-12-01T07:18:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Канадското правителство станало жертва на кибератака с изкуствен интелект",
+      "link": "https://www.mediapool.bg/svyat/kanadskoto-pravitelstvo-stanalo-zhertva-na-kiberataka-s-izkustven-intelekt/",
+      "pubDate": "2026-12-01T07:01:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
+    {
+      "title": "Европейската партия на AfD и \"Възраждане\" може да загуби финансирането си заради расистки изказвания",
+      "link": "https://boulevardbulgaria.bg/articles/evropeyskata-partiya-na-afd-i-vazrazhdane-mozhe-da-zagubi-finansiraneto-si-zaradi-rasistki-izkazvaniya",
+      "pubDate": "2026-12-01T06:47:07.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg0Mjk0LCJwdXIiOiJibG9iX2lkIn19--bd36c8d878b6318df464b39272d48ec91dce9ea7/%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%20%D0%BD%D0%B0%20%D1%81%D1%83%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%BD%D0%B8%D1%82%D0%B5%20%D0%BD%D0%B0%D1%86%D0%B8%D0%B8.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-01T10:00:17.349Z"
+    },
     {
       "title": "Пътят Варна - Дуранкулак отново е затворен",
       "link": "https://www.dnevnik.bg/skorost/2026/12/01/4986704_putiat_varna_-_durankulak_otnovo_e_zatvoren/?ref=rss",
