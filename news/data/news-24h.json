@@ -1,9 +1,230 @@
 {
   "windowStart": "2026-12-01T16:31:01.676Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-01T22:00:07.589Z",
-  "totalItems": 96,
+  "lastUpdated": "2026-12-02T01:00:07.887Z",
+  "totalItems": 114,
   "items": [
+    {
+      "title": "Japan’s Katayama Says Will Take Bold FX Action If Necessary",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/japan-s-katayama-says-will-take-bold-action-on-fx-if-necessary",
+      "pubDate": "2026-12-02T00:48:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Nvidia Extols Its Economic Value While CEO Testifies to Congress",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/nvidia-extols-its-economic-value-while-ceo-testifies-to-congress",
+      "pubDate": "2026-12-02T00:44:57.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Legendary Investor Warren Buffet Dead at 96, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-02/legendary-investor-warren-buffet-dead-at-96-more",
+      "pubDate": "2026-12-02T00:42:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "What's Next for AI Regulation After Jensen Huang Hearing",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/what-s-next-for-ai-regulation-after-jensen-huang-hearing-video",
+      "pubDate": "2026-12-02T00:39:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
+      "pubDate": "2026-12-02T00:39:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-02T00:26:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Warren Buffett, investing titan who appealed to the masses, dies at 96",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI?oc=5",
+      "pubDate": "2026-12-02T00:06:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Анализ: Украинските удари затягат примката около Крим",
+      "link": "https://www.actualno.com/europe/analiz-ukrainskite-udari-zatjagat-primkata-okolo-krim-news_2669524.html",
+      "pubDate": "2026-12-01T23:50:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/d83cf0e7f40f0405c49dcce88fb6e7a2_2669524_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "BP granted license for offshore gas exploration in Venezuela",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFRQTE52MjUxVFAwMzNQTXFURHVvUTBkS2FfbTNjU0huVXJLS2U2LTMxNW9XV2tRRjJRYmI3eWR2QVBiUHVsRXZMVkNEYTBRTzhrc1dNWTduYlpoOEozcnVMVWkxNkI0a3hfWEhoNlR2VHlOLWxXNmdIRk10M3Q1djdzZmJHaW9tbk14VGFzTURzeWFzalVMMWRETllOSjVVbk8wcXJXYWQwSUxHQ0Vrd3pINU5EVm5yYXB1bXpDeWdwaVZBRnc?oc=5",
+      "pubDate": "2026-12-01T23:48:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Warren Buffett, legendary investor who built Berkshire Hathaway empire, dies at 96",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUm5NWmJHNmVJMUFyTjZDTGx2MjBManBsUTB0UG4zQkdrbVY1VklvYURLVGtwTEEyeUota3R6d0l3d2JDNHBDVnFuZVR6anQzdURMbTc0NzBsNGhMZ3FMUlI1aGdrX2FfdHo3eEdTeFJSQmxYcGxUWjZUdmgyaUliVlpZQ0VOUVk5bkVQejh1QUlaaUxvNURka2U4QW5BOTRUeS1tMU1FZDhmYUtLN3JqYzJRTjFLdw?oc=5",
+      "pubDate": "2026-12-01T23:45:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Then and now: Warren Buffett's America in 1956",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDk1ZURGM3liWFZqNHJTU085TEttcEJoSTh6bmg4cHFjT0NXY2NYUS1WWkpRaW81ZGhYUmhjSk5xRUJrMWRIa3lTdVdfQlJKZnlOR2JnR3E2RE16RG11Nk15MXhtQ1pmeGhJVS1oNWhiNEZMWTlEQ2l0alV6Yk9oY0Q0QjBlVWY0RG1yZzQ4YlpNaG0t?oc=5",
+      "pubDate": "2026-12-01T23:42:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Legendary investor Warren Buffett dead at 96",
+      "link": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T23:42:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Си Дзинпин напомни деликатно на Ким Чен Ун, че Пхенян се нуждае от подкрепата на Пекин",
+      "link": "https://www.actualno.com/asia/si-dzinpin-napomni-delikatno-na-kim-chen-un-che-phenjan-se-nujdae-ot-podkrepata-na-pekin-news_2669521.html",
+      "pubDate": "2026-12-01T23:30:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/744c5ee50903a0c7c537e4a8066084e2_2669521_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZExVaGRFQXc3dFNhUHd1MlY0NDFHdm1ldzQtQ2dZdlZyQnhRUU5jcVloX1MxakR0OHZRY19BdTFoeVFuLXBVREtIMGVGRm83VlhLZmJ5cHpZaWtlWm5obUF1WHBMSG81Y1pSa29ZYTlSVTNIUE5TUkNmWmdoMGo4dzNPLTNoTWt4MzN4aXk4T1lSOXAxUDVHdy1QVDNMd0k?oc=5",
+      "pubDate": "2026-12-01T23:19:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Близък съюзник на Украйна застава начело на Сената на САЩ",
+      "link": "https://www.actualno.com/america/blizyk-syuznik-na-ukrajna-zastava-nachelo-na-senata-na-sasht-news_2669520.html",
+      "pubDate": "2026-12-01T23:14:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/6ffcd606ff6ef55f96b4f57ade7a7a96_2669520_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Lebanon: Hezbollah protesters block roads over weapons case",
+      "link": "https://www.dw.com/en/lebanon-hezbollah-protesters-block-roads-over-weapons-case/a-80112514?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-01T23:01:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "Победителят на изборите в Испания към Зеленски: Вярвам в украинската кауза и ще я защитавам като премиер",
+      "link": "https://www.actualno.com/europe/pobediteljat-na-izborite-v-ispanija-kym-zelenski-vjarvam-v-ukrainskata-kauza-i-shte-ja-zashtitavam-kato-premier-news_2669519.html",
+      "pubDate": "2026-12-01T22:50:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/d288344fc1046782be814595155e58ad_2669519_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
+    {
+      "title": "\"Ситуацията остава неясна и объркваща\": НАТО е наясно с прекъсванията на Starshield в Украйна",
+      "link": "https://www.actualno.com/europe/situacijata-ostava-nejasna-i-obyrkvashta-nato-e-najasno-s-prekysvanijata-na-starshield-v-ukrajna-news_2669517.html",
+      "pubDate": "2026-12-01T22:32:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/02/f26aa65eb60b405439d4173ee455aca8_2669517_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-02T01:00:07.887Z"
+    },
     {
       "title": "RBA’s Bullock Says Biggest Worry is People Thinking Inflation Here to Stay",
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/rba-s-bullock-says-biggest-worry-is-people-thinking-inflation-here-to-stay",
