@@ -1,9 +1,202 @@
 {
   "windowStart": "2026-12-02T16:30:58.194Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-03T01:00:08.309Z",
-  "totalItems": 112,
+  "lastUpdated": "2026-12-03T04:00:07.987Z",
+  "totalItems": 128,
   "items": [
+    {
+      "title": "Важните събития в България и по света днес",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/03/4987718_vajnite_subitiia_v_bulgariia_i_po_sveta_dnes/?ref=rss",
+      "pubDate": "2026-12-03T04:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4958799.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Bloomberg Daybreak Asia: Nvidia in Focus (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-03/bloomberg-daybreak-asia-nvidia-in-focus-podcast",
+      "pubDate": "2026-12-03T03:56:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Организаторът на \"Евровизия\" очаква решението на Испания за участие",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/03/4980138_organizatorut_na_evroviziia_ochakva_reshenieto_na/?ref=rss",
+      "pubDate": "2026-12-03T03:52:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4987738.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Australia Allows Coal Project to Keep Producing Into 2040s Despite Climate Goals",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/australia-allows-coal-project-to-keep-producing-into-2040s-despite-climate-goals",
+      "pubDate": "2026-12-03T03:49:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Lawmakers: Teter Contradicted Huang, Salesforce Outlook Worries",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-03/lawmakers-teter-contradicted-huang-salesforce-outlook-worries",
+      "pubDate": "2026-12-03T03:42:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Hong Kong Banker Bonuses and Pay Outlook After Revenues Rise on Trading, Deals",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/hong-kong-banker-bonuses-and-pay-outlook-after-revenues-rise-on-trading-deals",
+      "pubDate": "2026-12-03T03:40:11.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Japan’s 10-Year Bond Sale Demand In-Line With 12-Month Average",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-10-year-bond-sale-demand-in-line-with-12-month-average",
+      "pubDate": "2026-12-03T03:38:07.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+      "link": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2%C2%B0c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-03T03:20:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Trump administration proposes new school meal rules and a research definition of ultraprocessed foods",
+      "link": "https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-03T02:55:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Gold holds steady, focus shifts to US payrolls report",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+      "pubDate": "2026-12-03T02:33:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+      "pubDate": "2026-12-03T02:13:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Свободна Точка Архиви - Страница 2 от 177",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHI1RENYY1hCOWVNUlNOSlA2bFB6RTB1X0JPMkpBa2JXMmpvYy13WDhiMlNpZG1LUWVCTjNjVGg1U0F4LUdhME9haUl3cGMxXzlEbW9KblBqVDhxa2V2NVhQeHc4WU4zUl9vUGxxVkxUenhaTGdyVXBDVlJyRXZVUWNwQm9FZ1cxY3lrVG1zdjN4a3RnTG8zTnh6WTNNTkJ3WXY5MXFjOEFLTlU1c25TTndJeG1ZSlMw?oc=5",
+      "pubDate": "2026-12-03T01:29:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Stock trade ban, 'dreamer' migrants, food stamp benefits topping US House Democrats' agenda",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSC1SS1FUTUY5NUhIZ3hKbWMzelBpeDJfYXJvRS1mMm4zRlAxOGpZRGdpSnVrQUtvYlQzcGpSTTdBQXVBa1hOejNsSlE2YS1nSzhVMHVERHMzUmI0bWJ0elRfRGZPY29iOEs0MGFKd1FuNk5aeTh0bmVOeFo1SFNDWE4za1UzeUd3cjBCb1pKdmsza204M2FydV8wYUdKUmNaVTVjX0FIRElReWpXZGx5UENUQ19acTkxaUhwZDNxM0VuRDBmSEhyeGhJcDQ?oc=5",
+      "pubDate": "2026-12-03T00:49:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+      "pubDate": "2026-12-03T00:40:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "AI cyberattacks stir business leaders on who should shoulder the costs",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWTZENTdXSGFmMk91d3dvazMyMi02b0paUmJvSktTeVdKVUFDYWs2RnZic0ZZRV9nU0czSTctc2VDRW5WQW1rMjB1VXdVN0VHRUVvMTV3OFc4Sng1OVhEa1hfLVFhempTcjdxM0RjbHBXbjhtcng3ejlpSjV3TGxBbU5QTklZUG43ejVGeTFYd2J4WC1sSmV4c0Yta2F4YV8zOTZtVzdzcmxiQzktcnVQZDBQYWxnQ1k?oc=5",
+      "pubDate": "2026-12-03T00:29:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
+    {
+      "title": "Горивото в България: ниски цени, но скъпо за потребителите",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWRRemQwN2JMWHRyMkJSUFBOQ0dRWXp4UUxtU3M2cERTTU1lRzBJX0xjTU9GaXVJeERQYVhod3pLemRnSmxFRVo2N0NvanpFQjlCV1pvRTNwdW5ZTnlVRVVRcVoxR2V6Z3F5dnpEcE5XMThOUnJxRHBRaUFhcXVHV2EweFA4aVlBTTJHQnFzMXfSAZABQVVfeXFMTTlkUXpkMDdiTFh0cjJCUlBQTkNHUVl6eFFMbVNzNnBEU01NZUcwSV9MY01PRml1SXhEUGFYaHd6S3pkZ0psRUVaNjdDb2p6RUI5Qldab0UzcHVuWU55VUVVUXFaMUdlemdxeXZ6RHBOVzE4TlJycURwUWlBYXF1R1dhMHhQOGlZQU0yR0JxczF3?oc=5",
+      "pubDate": "2026-12-02T14:41:03.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-03T04:00:07.987Z"
+    },
     {
       "title": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300",
       "link": "https://www.bloomberg.com/news/articles/2026-12-03/citigroup-says-s-p-500-to-climb-12-by-end-of-next-year-to-8-300",
