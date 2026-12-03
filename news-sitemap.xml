@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.technotavern.com/obzor/2026-12-03/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Techno Tavern</news:name>
+        <news:language>bg</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T16:33:48.233Z</news:publication_date>
+      <news:title>Новините за 3 декември 2026: Руски удари по Киев убиха най-малко 25 души и засегнаха операта и германското посолство</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.technotavern.com/obzor/2026-12-02/</loc>
     <news:news>
       <news:publication>
@@ -9,17 +20,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T16:30:56.715Z</news:publication_date>
       <news:title>Новините за 2 декември 2026: Уорън Бъфет почина на 96 години</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.technotavern.com/obzor/2026-12-01/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Techno Tavern</news:name>
-        <news:language>bg</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:31:00.216Z</news:publication_date>
-      <news:title>Новините за 1 декември 2026: Криза с парното в София: армията помага, шефът на „Топлофикация“ не подава оставка</news:title>
     </news:news>
   </url>
 </urlset>
