@@ -1,9 +1,455 @@
 {
   "windowStart": "2026-12-04T16:30:59.017Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-04T19:00:08.580Z",
-  "totalItems": 67,
+  "lastUpdated": "2026-12-04T22:00:07.403Z",
+  "totalItems": 103,
   "items": [
+    {
+      "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+      "link": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+      "pubDate": "2026-12-04T21:56:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "pubDate": "2026-12-04T21:54:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
+      "pubDate": "2026-12-04T21:53:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Trump Signs Energy-Permitting Bill to Mark Rare Bipartisan Moment",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/trump-signs-energy-permitting-bill-to-mark-rare-bipartisan-moment",
+      "pubDate": "2026-12-04T21:49:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Министър Пеев: Ако концесионерът на летище София не спазва договора, ще пристъпим към развалянето му",
+      "link": "https://www.actualno.com/economy/ministyr-peev-ako-koncesioneryt-na-letishte-sofija-ne-spazva-dogovora-shte-pristypim-kym-razvaljaneto-mu-news_2670887.html",
+      "pubDate": "2026-12-04T21:46:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/e736a910c382bfbd853b2bda2f079d7a_2670887_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "AI Sex Dolls and the Future of Human Intimacy",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video",
+      "pubDate": "2026-12-04T21:44:19.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "\"Куба принадлежи на народа си\": Самолет разпръсква листовки над страната, Хавана обвини Вашингтон (ВИДЕО)",
+      "link": "https://www.actualno.com/america/kuba-prinadleji-na-naroda-si-samolet-razpryskva-listovki-nad-stranata-havana-obvini-vashington-video-news_2670886.html",
+      "pubDate": "2026-12-04T21:39:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/1609df642a1cd1caf69db5c0327bad5b_2670886_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Bruce Schneier: I just heard from a reliable source that ECC P-256 was broken",
+      "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "pubDate": "2026-12-04T21:25:29.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "\"Китай се движи бързо\": Пекин опитал да прихване със сателитно оръжие изстреляна от Земята ракета",
+      "link": "https://www.actualno.com/asia/kitaj-se-dviji-byrzo-pekin-opital-da-prihvane-sys-satelitno-oryjie-izstreljana-ot-zemjata-raketa-news_2670885.html",
+      "pubDate": "2026-12-04T21:20:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/024998760864ff4f6d93aeeee2ff74a5_2670885_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "pubDate": "2026-12-04T21:06:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "\"Няма да оставим нещата така!\": БФС предприема нови действия за погрома над Левски в Марсилия",
+      "link": "https://www.actualno.com/bgfootball/njama-da-ostavim-neshtata-taka-bfs-predpriema-novi-dejstvija-za-pogroma-nad-levski-v-marsilija-news_2670869.html",
+      "pubDate": "2026-12-04T21:05:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/bbf99d2b1032b8f50e1dbe1a470af00a_2670869_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+      "pubDate": "2026-12-04T21:01:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Радар за икономика: Най-важните новини на 4 декември 2026 г.",
+      "link": "https://www.actualno.com/economy/radar-za-ikonomika-naj-vajnite-novini-na-4-dekemvri-2026-g-news_2670809.html",
+      "pubDate": "2026-12-04T21:00:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/bf5b9b93349068cbe5bfa27f80ca37f0_2670809_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "link": "https://offlaneai.com/",
+      "pubDate": "2026-12-04T20:58:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
+      "pubDate": "2026-12-04T20:55:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Фон дер Лайен и Зеленски обсъдили заплахата от руски атаки в Черно море",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/04/4988695_fon_der_laien_i_zelenski_obsudili_zaplahata_ot_ruski/?ref=rss",
+      "pubDate": "2026-12-04T20:49:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988694.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+      "pubDate": "2026-12-04T20:44:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Русия продължава с твърденията си, привика посланиците на Франция и Великобритания",
+      "link": "https://frognews.bg/novini/rusiia-prodaljava-tvardeniiata-privika-poslanitsite-frantsiia-velikobritaniia.html",
+      "pubDate": "2026-12-04T20:40:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/2c1d109a6_1796416959_6b1325bfe7e5f.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "link": "https://artificialanalysis.ai/models/minimax-m4",
+      "pubDate": "2026-12-04T20:35:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Върховният съд на САЩ отказа да отложи екзекуцията чрез разстрел на Нидал Хасан",
+      "link": "https://frognews.bg/novini/varhovniyat-sad-sasht-otkaza-otlozhi-ekzekutsiyata-chrez-razstrel-nidal-hasan.html",
+      "pubDate": "2026-12-04T20:25:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/fa04bcba9_1796416136_6b1322882f057.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Самолет с листовки за независимост наруши въздушното пространство на Куба",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/04/4988692_samolet_s_listovki_za_nezavisimost_narushi_vuzdushnoto/?ref=rss",
+      "pubDate": "2026-12-04T20:21:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988687.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "link": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-04T20:03:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Критикът на Тръмп Джон Болтън влиза в затвора заради гаф със секретни документи",
+      "link": "https://boulevardbulgaria.bg/articles/bivshiyat-savetnik-na-tramp-dzhon-boltan-vliza-v-zatvora-zaradi-sekretni-dokumenti",
+      "pubDate": "2026-12-04T19:55:44.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTg4LCJwdXIiOiJibG9iX2lkIn19--3d01f56d00d7534b94a44f4d9af94863037adc83/john_bolton_donald_trump.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+      "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-04T19:54:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Столична община ще осигури придружител и грижи за 13-годишното момиче от „Люлин“",
+      "link": "https://frognews.bg/novini/stolichna-obshtina-shte-osiguri-pridrujitel-griji-13-godishnoto-momiche-liulin.html",
+      "pubDate": "2026-12-04T19:44:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/a599a8dad_1796413739_6b13192b02c5e.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Преговорите в морската агенция на ООН приключиха без сделка за емисиите",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/04/4988683_pregovorite_v_morskata_agenciia_na_oon_prikljuchiha/?ref=rss",
+      "pubDate": "2026-12-04T19:43:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988682.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Транспортният министър очаква видима промяна в БДЖ след минимум пет години",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/04/4988685_transportniiat_ministur_ochakva_vidima_promiana_v_bdj/?ref=rss",
+      "pubDate": "2026-12-04T19:39:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988684.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "link": "https://github.com/needlestack/lest-c64",
+      "pubDate": "2026-12-04T19:33:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "pubDate": "2026-12-04T19:32:35.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Дженифър Лопес включи София в световното си турне идното лято",
+      "link": "https://www.mediapool.bg/kultura/dzhenifar-lopes-vklyuchi-sofiya-v-svetovnoto-si-turne-idnoto-lyato/",
+      "pubDate": "2026-12-04T19:29:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Кристин Лагард оглави Световния икономически форум след оставката от ЕЦБ",
+      "link": "https://frognews.bg/novini/kristin-lagard-oglavi-svetovniia-ikonomicheski-forum-sled-ostavkata-etsb.html",
+      "pubDate": "2026-12-04T19:22:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/a96bbc515_1796412283_6b13137bdb756.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Бивш съветник на Тръмп получи 6 месеца затвор за задържане на секретни данни",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/04/4988681_bivsh_suvetnik_na_trump_poluchi_6_meseca_zatvor_za/?ref=rss",
+      "pubDate": "2026-12-04T19:21:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988679.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Сблъсък на трамвай с бетоновоз във Виена рани 21 души",
+      "link": "https://www.mediapool.bg/svyat/sblasak-na-tramvai-s-betonovoz-vav-viena-rani-21-dushi/",
+      "pubDate": "2026-12-04T19:15:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "Бившият съветник на Тръмп по националната сигурност е осъден на затвор",
+      "link": "https://offnews.bg/sviat/bivshiat-savetnik-na-tramp-po-natcionalnata-sigurnost-e-osaden-na-zatv-879879.html",
+      "pubDate": "2026-12-04T19:15:09.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/04/879879/php8bckoh_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "БНБ до дни ще затегне изискванията за отпускане на жилищни кредити",
+      "link": "https://offnews.bg/ikonomika/bnb-do-dni-shte-zategne-iziskvaniata-za-otpuskane-na-zhilishtni-kredit-879878.html",
+      "pubDate": "2026-12-04T18:46:47.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/04/879878/phpa38tdj_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
+    {
+      "title": "- DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNcmoxTXdMbkhFOWpaM0RaMFBjM0J2U09wMzdOeUltRHplSEVfaDUyTTJzUHZ2UjdMSlVVZGVMcnpmOEJmU29pM2hzUmROanBwWHNIeEgyNXhHUGxvTU1Xd2RTTFFXYURSTkY0dndrVjRoR3F4S24tSUMyWGptLVNXYkd4cWJCMmRMM0FpdEZpUmdhcWZZZkFpYW9xUEFyT2xvRGF0Z09CajVEVm5EbzlpaXp3T0haZF9MTEVLU0JSdlpXdjE1S0hwZ1lKdkN0RzJaWDBXOHhxUzgteXl1LWEwWjdGbWlCamRqNXpzTlZJVC1Ia0l4V1ZzNTduZms1RXV5cS1wdHFjWllpQ3ZmVlpiWGJEZDAxazhRUmd3TXV2Yll5aW8zcVoyQWgzNEdQaTRDbm1wc2x5T2NZRktONEFSUjBiVXZyNU5LZHJITUxheFlqZVVpUUI1N2pkbk1XZk0zNk5IOFJuT2ZrdDdVOEdRODVUVXI1LXdSa3BSTFBjckVWQWVKMUtmOFZ6T1RLNmJ4MlVjcm9peW50OV92bjJHNV9YbmVfMmlHdWM0WkVIWWViNGRsZWNxdHR6V3h5VUgyN1E?oc=5",
+      "pubDate": "2026-12-04T16:39:57.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF"
+      },
+      "firstSeen": "2026-12-04T22:00:07.403Z"
+    },
     {
       "title": "На косъм от финала! Мирослава Минчева остана девета сред най-добрите в спортната стрелба в света",
       "link": "https://www.actualno.com/moresport/na-kosym-ot-finala-miroslava-mincheva-ostana-deveta-sred-naj-dobrite-v-sportnata-strelba-v-sveta-news_2670854.html",
