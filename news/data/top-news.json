@@ -1,152 +1,129 @@
 {
-  "updatedAt": "2026-12-05T16:30:40.555Z",
-  "overview": "Денят беше белязан от кризата около Nvidia и уклончивите показания на Дженсън Хуанг пред Конгреса, както и от нови руски атаки срещу Украйна и призиви за преговори. В България продължиха проверките и полицейската операция за защита на децата, а в София кризата с парното остава частично неразрешена.",
+  "updatedAt": "2026-12-06T16:31:17.771Z",
+  "overview": "Денят бе белязан от пожар в столичния квартал „Младост 1“ с жертва и ранени, екзекуцията на Нидал Хасан в САЩ и убийството на военния лидер на „Хамас“ в Газа. Никола Цолов стана вицешампион във Формула 2, а Чък Шумър обяви, че няма да се кандидатира за преизбиране през 2028 г.",
   "stories": [
     {
-      "category": "Технологии",
-      "headline": "Nvidia отложи тримесечния си отчет, а Дженсън Хуанг даде уклончиви показания пред Конгреса",
-      "summary": "Nvidia за първи път от 20 години не внесе отчета си пред борсовия регулатор и отложи 10-Q заради слабости във вътрешния контрол. Изпълнителният директор Дженсън Хуанг многократно отговори „Не си спомням“ и „Не знам“ на въпроси на законодателите, а акциите на компанията паднаха с 8%.",
-      "ids": [
-        20,
-        32,
-        78,
-        97,
-        124,
-        125,
-        140,
-        156,
-        170,
-        210,
-        216,
-        218,
-        221,
-        223,
-        226,
-        233,
-        235,
-        238,
-        239,
-        255,
-        260,
-        270,
-        310,
-        315
-      ],
-      "link": "https://boulevardbulgaria.bg/articles/aktsiite-na-nvidia-padnaha-s-8-za-parvi-pat-ot-20-g-kompaniyata-ne-vnese-otcheta-si-pred-borsoviya-regulator",
-      "sources": [
-        "Bloomberg",
-        "Actualno",
-        "FrogNews",
-        "OffNews",
-        "Mediapool",
-        "Boulevard Bulgaria",
-        "Reuters",
-        "Hacker News"
-      ]
-    },
-    {
-      "category": "Свят",
-      "headline": "Руски атаки срещу Украйна с жертви и международни призиви за преговори",
-      "summary": "Руски атаки с ракети и дронове срещу Украйна убиха най-малко 12 души и засегнаха ключова язовирна стена; ЕС заяви, че атаките може да са военни престъпления. ЕС, НАТО и Украйна призоваха Русия да започне реални преговори за прекратяване на войната.",
-      "ids": [
-        17,
-        70,
-        74,
-        75,
-        83,
-        132,
-        173,
-        201
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS0pUM0NOdkZYaFY3TE9zSlZnT1p1eWtJVnduaVNObXVXclhRU2s1UkdaakdNNndrU0Vaa1h2ZXBSRWNMelo4bXRHbnJnUXk2eHNnZm5HY05vOFhFLVR5aHZBejhwS2xkUERuT0VkcXBPVUhEQnpONjJ5bEg1RzRFcG9yQ3B1Y0pxMUtwVE5iY3A0VVZocFJhaENUSkVnWTVWNERmWWpwS1VmVEpXZG9BLUZtc3Y3TG5Ub0VIa2ZTZUZ2SlFkektTb214UXdwRVlJU3lLMTBR?oc=5",
-      "sources": [
-        "Reuters",
-        "DW",
-        "Свободна точка",
-        "Mediapool",
-        "Club Z",
-        "Actualno",
-        "OffNews",
-        "FrogNews"
-      ]
-    },
-    {
       "category": "Общество",
-      "headline": "Проверки на „Закрила на детето“ и мащабна полицейска операция за сигурността на децата",
-      "summary": "След случая с 13-годишно момиче от „Люлин“ социалният министър и главният прокурор разпоредиха проверки на отделите „Закрила на детето“ в цялата страна. Полицията проведе мащабна операция за сигурността на децата, при която са хванати над 150 непълнолетни след определения от закона час; МОН установи, че детето от „Люлин“ е посещавало фиктивно детска градина.",
+      "headline": "Пожар в столичния квартал „Младост 1“ взе жертва и рани девет души",
+      "summary": "Жена загина, а две деца са в тежко състояние. Вероятната причина за пожара е повреда в контакт или електрически уред.",
       "ids": [
-        30,
-        55,
-        59,
+        38,
+        43,
+        57,
         60,
-        69,
-        71,
-        77,
-        85,
-        87,
-        91,
-        283,
-        335
+        95,
+        103,
+        105,
+        132,
+        142,
+        146,
+        148,
+        149
       ],
-      "link": "https://clubz.bg/182713",
+      "link": "https://frognews.bg/novini/jena-zagina-devet-dushi-postradaha-pri-pojar-stolichniia-kvartal-mladost.html",
       "sources": [
         "FrogNews",
-        "Club Z",
-        "Mediapool",
-        "Свободна точка",
-        "Actualno",
         "OffNews",
-        "Dnevnik"
+        "Boulevard Bulgaria",
+        "Dnevnik",
+        "Mediapool",
+        "Actualno",
+        "Club Z"
       ]
     },
     {
-      "category": "Общество",
-      "headline": "Кризата с парното в София остава частично неразрешена",
-      "summary": "В София „Топлофикация“ възстанови работата на 537 абонатни станции, но около 4% остават студени, а граждани се оплакват и от липса на парно в транспорта. Общината и „Студентски град“ обсъждат алтернативи, след като стана ясно, че за проблема е било известно предварително.",
+      "category": "Спорт",
+      "headline": "Никола Цолов стана вицешампион във Формула 2 след удар",
+      "summary": "Цолов загуби битката за титлата след удар в първия завой, но стана вицешампион още в дебютния си сезон.",
       "ids": [
-        34,
-        46,
+        5,
+        42,
+        54,
         62,
         92,
         102,
-        123,
-        133,
-        323,
-        324,
-        333,
-        337
+        104,
+        114,
+        119,
+        269
       ],
-      "link": "https://www.actualno.com/sofia/pusnaha-parnoto-kym-537-abonatni-stancii-v-sofija-no-4-ostavat-studeni-news_2670954.html",
+      "link": "https://offnews.bg/sport/nikola-tcolov-e-vitceshampion-vav-formula-2-oshte-v-debiutnia-si-sezon-879929.html",
       "sources": [
         "Actualno",
-        "FrogNews",
-        "Dnevnik",
+        "Капитал",
+        "OffNews",
+        "Свободна точка",
         "Club Z",
-        "Mediapool"
+        "Mediapool",
+        "FrogNews",
+        "Boulevard Bulgaria"
       ]
     },
     {
       "category": "Свят",
-      "headline": "Американски F-16 се разби близо до Ормузкия проток, пилотът беше спасен",
-      "summary": "Американски изтребител F-16 се разби близо до Ормузкия проток; пилотът беше спасен от морски дрон. Иран твърди, че самолетът е бил свален при приятелски огън, а Тръмп заяви, че пилотът е в добро състояние.",
+      "headline": "Чък Шумър няма да се кандидатира за преизбиране през 2028 г",
+      "summary": "Шумър планира оттегляне от Сената, а Окасио-Кортес получи подкрепа от Уорън и Ван Холън за мястото.",
       "ids": [
-        97,
-        103,
-        110,
-        117,
-        149,
-        232,
-        237
+        1,
+        16,
+        21,
+        66,
+        94
       ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXZoWjMteW5xRHlGXzhjTURFSVYzTFhkR2dvNU9hUzF2WGNhdWNubEJnenFsZl9hLVI1MlZjbkFjbDl5ZWhYN3F4VlNUalNYdzVDSGUtQ1MtaUVCMzVyVXNINXZpTGw5bjRCTWhaanFSd1FZYXVwTFpEaktaOEFlZXlwRUFLSEdLWWhrbERWZkJQM0JhdXZFc0RMWFM?oc=5",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/aoc-gets-warren-van-hollen-backing-to-succeed-schumer-in-senate",
       "sources": [
         "Bloomberg",
-        "Свободна точка",
+        "DW"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Израел уби военния лидер на „Хамас“ в Газа",
+      "summary": "Израелската армия съобщи, че е убила ръководителя на военното крило на „Хамас“ при удар в Газа. Това е петият командир от началото на войната.",
+      "ids": [
+        21,
+        35,
+        49,
+        66,
+        115,
+        143
+      ],
+      "link": "https://frognews.bg/novini/izrael-ubi-petiia-komandir-voennoto-krilo-hamas-nachaloto-voinata.html",
+      "sources": [
+        "Bloomberg",
+        "Reuters",
         "Dnevnik",
-        "Boulevard Bulgaria",
         "FrogNews",
-        "DW",
-        "Reuters"
+        "OffNews"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "САЩ екзекутираха Нидал Хасан чрез разстрел",
+      "summary": "Военният, убил 13 души във Форт Худ през 2009 г., бе екзекутиран. Ройтерс описва екзекуцията.",
+      "ids": [
+        94,
+        112,
+        153,
+        188,
+        194,
+        206,
+        211,
+        214,
+        224,
+        238,
+        245,
+        247,
+        256,
+        280
+      ],
+      "link": "https://clubz.bg/182722",
+      "sources": [
+        "Bloomberg",
+        "Dnevnik",
+        "Club Z",
+        "Reuters",
+        "DW"
       ]
     }
   ]
