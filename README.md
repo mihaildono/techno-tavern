@@ -27,7 +27,7 @@ Opening `index.html` directly in your browser (file:// protocol) will fail to lo
 - **Digest archive** (`/obzor/`, `/obzor/YYYY-MM-DD/`): one permanent page per evening digest, generated from `news/data/digests/`. Also published as `/feed.xml` (RSS) and `/news-sitemap.xml` (Google News). `npm run backfill-digests` rebuilds old digests from git history.
 - **Blog** (`/blog/`): Mastodon feed from @Technotavern@masto.bg, pre-rendered at build time
 - **How it works** (`/about/`)
-- **Archive**: Politics (`/politics/`) and Stocks (`/stocks/`). The stock screener is frozen: its GitHub Actions workflows were removed and the data in `stocks/data/` is the last scan (2026-10-20). The script and its `requirements.txt` stay in `stocks/` for reference.
+- **Archive**: Politics (`/politics/`) and Stocks (`/stocks/`). The stock screener is not scheduled: its GitHub Actions workflows were removed and `stocks/data/weekly.json` is the last manual scan (2026-12-06, model v2: value + quality + shareholder yield, dividends not required). Rerun with `python3 stocks/undervalued_stocks.py --output stocks/data/weekly.json`.
 
 ## Automated Jobs & Schedules
 

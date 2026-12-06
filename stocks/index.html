@@ -55,25 +55,19 @@
 
     <main id="main" class="layout">
 
-        <p class="archive-notice" role="note">
-            Архив. Скенерът е спрян и данните не се обновяват. Последно сканиране: 20 октомври 2026.
+        <p class="archive-notice" role="note" id="archive-notice">
+            Архив. Скенерът не се обновява автоматично; данните са от последното ръчно сканиране.
         </p>
 
         <div class="header">
             <h2>Undervalued US Stocks</h2>
-            <p class="subtitle">Composite value screener — DCF · FCF · P/E · P/B · Dividends</p>
+            <p class="subtitle">Composite screener — Value · Quality · Shareholder return · Trend</p>
         </div>
 
         <div class="meta-bar" id="meta-bar" style="display:none">
-            <span id="badge-weekly"></span>
-            <span id="badge-daily"></span>
+            <span id="badge-scan"></span>
             <span>Universe: <strong id="meta-universe">—</strong> tickers</span>
             <span><strong id="meta-count">—</strong> results</span>
-        </div>
-
-        <div class="legend" id="legend" style="display:none">
-            <span><span class="legend-dot" style="background:#6a9ecc"></span> Blue dot = price refreshed by today's
-                daily scan</span>
         </div>
 
         <div id="table-container"></div>
@@ -81,26 +75,39 @@
 
         <div class="card" id="methodology" style="display:none">
             <h2>How scores are calculated</h2>
-            <p style="margin-bottom:18px">Each stock receives a composite score between 0 and 1. Seven metrics are
-                scored individually (each 0–1), then combined with the weights below. Price-sensitive metrics (price,
-                P/E, FCF yield) are refreshed each trading day; fundamentals (DCF intrinsic value, dividends, company
-                age) are rescanned weekly.</p>
+            <p style="margin-bottom:18px">Each metric is turned into a percentile rank (0–1) against the other stocks
+                in the universe — or against the same sector for P/E, EV/EBITDA, P/B and debt. The composite score is
+                the weighted average below. Dividends are not required: buybacks count the same as dividends, and a
+                company that pays nothing is not penalised for it.</p>
             <div class="weights-grid" id="weights-grid"></div>
-            <h2 style="margin-top:8px">DCF model parameters</h2>
+            <h2 style="margin-top:8px">Model parameters</h2>
             <div class="model-params" id="model-params"></div>
             <h2 style="margin-top:20px">Metric descriptions</h2>
             <ul style="display:grid;gap:6px;padding-left:18px;margin-top:6px">
-                <li><strong>DCF Margin of Safety</strong> — 5-year FCF projection + terminal value discounted at WACC.
-                    Intrinsic value is set weekly; MoS is recomputed daily using the fresh price.</li>
-                <li><strong>FCF Yield</strong> — Free cash flow divided by market cap; higher is better.</li>
-                <li><strong>P/E Score</strong> — Scored 1.0 at P/E ≤ 10, penalised sharply above 30.</li>
-                <li><strong>P/B Score</strong> — Price-to-book; scored 1.0 at P/B ≤ 1, 0 at P/B ≥ 5.</li>
-                <li><strong>Dividend Yield</strong> — Current yield; 6.7%+ maps to 1.0.</li>
-                <li><strong>Dividend Growth</strong> — Fraction of past 5 years where annual dividends grew YoY. Weekly
-                    scan only.</li>
-                <li><strong>Company Age Bonus</strong> — 1.0 for companies ≥ 15 years old; linearly scaled below that.
-                </li>
+                <li><strong>Earnings Yield</strong> — EBIT ÷ enterprise value. Like an inverted P/E that also accounts
+                    for debt and cash.</li>
+                <li><strong>FCF Yield</strong> — 3-year average free cash flow ÷ enterprise value.</li>
+                <li><strong>DCF Margin of Safety</strong> — 5-year projection of average FCF, growing at its own
+                    historical rate (capped −5% to 12%), plus terminal value, minus net debt. Negative FCF or a value
+                    below zero counts as −100%.</li>
+                <li><strong>P/E vs Sector</strong> — Lower P/E than sector peers ranks higher.</li>
+                <li><strong>EV/EBITDA vs Sector</strong> — Same idea; banks, insurers and REITs use P/B instead.</li>
+                <li><strong>Return on Capital</strong> — After-tax EBIT ÷ invested capital (ROE for banks). Separates
+                    cheap good businesses from cheap bad ones.</li>
+                <li><strong>Balance Sheet</strong> — Net debt ÷ EBITDA and EBIT ÷ interest, both vs sector peers.</li>
+                <li><strong>Piotroski F-Score</strong> — Up to 9 yes/no checks on profitability, leverage, dilution
+                    and efficiency trends. Flags value traps.</li>
+                <li><strong>Shareholder Yield</strong> — Dividend yield + net buyback yield (3-year average buybacks
+                    minus share issuance). Dilution lowers it.</li>
+                <li><strong>Payout Safety</strong> — Dividend covered ≥ 2× by FCF scores 1.0; ≤ 0.5× scores 0.
+                    Non-payers score 1.0 — nothing to cut.</li>
+                <li><strong>Momentum</strong> — Price return over the past 12 months, skipping the latest month.
+                    Helps avoid falling knives.</li>
+                <li>Banks and insurers without EBIT skip the EV, FCF, DCF and debt metrics; their weights are
+                    spread over the rest. Missing data scores 0. Companies listed for under 10 years or below $1B
+                    market cap are excluded.</li>
             </ul>
+            <p id="skipped-note" style="margin-top:14px;color:#888;font-size:0.9em"></p>
         </div>
 
     </main>
@@ -124,69 +131,73 @@
 
     <script>
         let sortCol = 'score', sortAsc = false, currentRows = [];
+        const NA = '<span class="na">N/A</span>';
 
         function scoreColor(s) {
-            if (s >= 0.65) return { bg: '#1a3a25', text: '#6bbc8a' };
-            if (s >= 0.50) return { bg: '#2a2a1a', text: '#b8a840' };
-            if (s >= 0.35) return { bg: '#2a1f1a', text: '#c07840' };
+            if (s >= 0.70) return { bg: '#1a3a25', text: '#6bbc8a' };
+            if (s >= 0.55) return { bg: '#2a2a1a', text: '#b8a840' };
+            if (s >= 0.40) return { bg: '#2a1f1a', text: '#c07840' };
             return { bg: '#2a1a1a', text: '#a04040' };
         }
 
+        const fx = (v, d = 1, suf = '') => v == null ? null : v.toFixed(d) + suf;
+        const signed = (v, d = 1) => v == null ? null
+            : `<span style="color:${v >= 0 ? '#6bbc8a' : '#c05050'}">${v.toFixed(d)}%</span>`;
+        const fscore = r => r.fscore == null ? null : `${r.fscore}/${r.fscore_max}`;
+        const roc = r => r.return_on_capital_pct == null ? null
+            : r.return_on_capital_pct.toFixed(0) + '%' + (r.is_financial ? ' <span class="na">ROE</span>' : '');
+        const multiple = r => r.is_financial || r.sector === 'Real Estate'
+            ? (r.pb != null ? r.pb.toFixed(2) + ' <span class="na">P/B</span>' : null)
+            : (r.ev_ebitda != null ? r.ev_ebitda.toFixed(1) + ' <span class="na">EV/EBITDA</span>' : null);
+        const group = v => v == null ? null : v.toFixed(2);
+
         const COLS = [
             { label: '#', sortKey: null },
-            { label: 'Symbol', sortKey: 'symbol' },
-            { label: 'Name', sortKey: 'name' },
-            { label: 'Sector', sortKey: 'sector' },
-            { label: 'Price', sortKey: 'price' },
-            { label: 'Intrinsic (DCF)', sortKey: 'intrinsic_dcf' },
-            { label: 'MoS %', sortKey: 'margin_of_safety' },
-            { label: 'P/E', sortKey: 'pe' },
-            { label: 'P/B', sortKey: 'pb' },
-            { label: 'FCF Yield', sortKey: 'fcf_yield_pct' },
-            { label: 'Div Yield', sortKey: 'div_yield_pct' },
-            { label: 'Div Growth', sortKey: 'div_growth_pct' },
-            { label: 'Age (yr)', sortKey: 'company_age' },
-            { label: 'Score', sortKey: 'score' },
+            { label: 'Symbol', sortKey: 'symbol', cls: 'symbol', get: r => r.symbol },
+            { label: 'Name', sortKey: 'name', cls: 'name', get: r => r.name },
+            { label: 'Sector', sortKey: 'sector', cls: 'sector', get: r => r.sector },
+            { label: 'Price', sortKey: 'price', get: r => '$' + r.price.toFixed(2) },
+            { label: 'MoS %', sortKey: 'margin_of_safety', get: r => signed(r.margin_of_safety) },
+            { label: 'Earn. Yield', sortKey: 'earnings_yield_pct', get: r => fx(r.earnings_yield_pct, 1, '%') },
+            { label: 'FCF Yield', sortKey: 'fcf_yield_pct', get: r => fx(r.fcf_yield_pct, 1, '%') },
+            { label: 'P/E', sortKey: 'pe', get: r => fx(r.pe) },
+            { label: 'ROIC', sortKey: 'return_on_capital_pct', get: roc },
+            { label: 'F-Score', sortKey: 'fscore', get: fscore },
+            { label: 'Div Yield', sortKey: 'div_yield_pct', get: r => fx(r.div_yield_pct, 2, '%') },
+            { label: 'Sh. Yield', sortKey: 'shareholder_yield_pct', get: r => fx(r.shareholder_yield_pct, 1, '%') },
+            { label: 'Value', sortKey: 'value_score', get: r => group(r.value_score) },
+            { label: 'Quality', sortKey: 'quality_score', get: r => group(r.quality_score) },
+            { label: 'Return', sortKey: 'returns_score', get: r => group(r.returns_score) },
+            { label: 'Score', sortKey: 'score', get: r => pill(r.score) },
         ];
 
-        function renderTable() {
-            const sorted = [...currentRows].sort((a, b) => {
+        function pill(s) {
+            const sc = scoreColor(s);
+            return `<span class="score-pill" style="background:${sc.bg};color:${sc.text}">${s.toFixed(3)}</span>`;
+        }
+
+        function sortedRows() {
+            return [...currentRows].sort((a, b) => {
                 const va = a[sortCol] ?? (sortAsc ? Infinity : -Infinity);
                 const vb = b[sortCol] ?? (sortAsc ? Infinity : -Infinity);
                 if (typeof va === 'string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
                 return sortAsc ? va - vb : vb - va;
             });
+        }
 
+        function renderTable() {
             const thead = COLS.map(c => {
                 const cls = c.sortKey === sortCol ? (sortAsc ? 'sorted-asc' : 'sorted-desc') : '';
                 const onclick = c.sortKey ? `onclick="setSort('${c.sortKey}')"` : '';
                 return `<th class="${cls}" ${onclick}>${c.label}</th>`;
             }).join('');
 
-            const tbody = sorted.map((r, i) => {
-                const sc = scoreColor(r.score);
-                const frs = r.daily_refreshed ? ' fresh' : '';
-                const mos = r.margin_of_safety != null
-                    ? `<span style="color:${r.margin_of_safety >= 0 ? '#6bbc8a' : '#c05050'}">${r.margin_of_safety.toFixed(1)}%</span>`
-                    : '<span class="na">N/A</span>';
-                const na = '<span class="na">N/A</span>';
-                return `<tr>
-        <td class="rank">${i + 1}</td>
-        <td class="symbol">${r.symbol}</td>
-        <td class="name" title="${r.name}">${r.name}</td>
-        <td class="sector">${r.sector}</td>
-        <td class="${frs}">$${r.price.toFixed(2)}</td>
-        <td>${r.intrinsic_dcf != null ? '$' + r.intrinsic_dcf.toFixed(2) : na}</td>
-        <td class="${frs}">${mos}</td>
-        <td class="${frs}">${r.pe != null ? r.pe.toFixed(1) : na}</td>
-        <td>${r.pb != null ? r.pb.toFixed(2) : na}</td>
-        <td class="${frs}">${r.fcf_yield_pct != null ? r.fcf_yield_pct.toFixed(1) + '%' : na}</td>
-        <td>${r.div_yield_pct.toFixed(2)}%</td>
-        <td>${r.div_growth_pct.toFixed(0)}%</td>
-        <td>${r.company_age != null ? r.company_age : na}</td>
-        <td><span class="score-pill" style="background:${sc.bg};color:${sc.text}">${r.score.toFixed(4)}</span></td>
-      </tr>`;
-            }).join('');
+            const tbody = sortedRows().map((r, i) => '<tr>' + COLS.map(c => {
+                if (!c.get) return `<td class="rank">${i + 1}</td>`;
+                const v = c.get(r);
+                const title = c.cls === 'name' ? ` title="${r.name}"` : '';
+                return `<td class="${c.cls || ''}"${title}>${v ?? NA}</td>`;
+            }).join('') + '</tr>').join('');
 
             return `<div class="table-wrapper"><table><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`;
         }
@@ -194,8 +205,7 @@
         function setSort(col) {
             sortAsc = sortCol === col ? !sortAsc : (col === 'symbol' || col === 'name' || col === 'sector');
             sortCol = col;
-            document.getElementById('table-container').innerHTML = renderTable();
-            document.getElementById('mobile-container').innerHTML = renderMobile();
+            render();
         }
 
         function toggleCard(el) {
@@ -203,50 +213,42 @@
         }
 
         function renderMobile() {
-            const sorted = [...currentRows].sort((a, b) => {
-                const va = a[sortCol] ?? (sortAsc ? Infinity : -Infinity);
-                const vb = b[sortCol] ?? (sortAsc ? Infinity : -Infinity);
-                if (typeof va === 'string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
-                return sortAsc ? va - vb : vb - va;
-            });
-
-            const na = '<span style="color:#444">N/A</span>';
-
-            const cards = sorted.map((r, i) => {
-                const sc = scoreColor(r.score);
-                const freshDot = r.daily_refreshed ? '<span class="fresh-dot"></span>' : '';
-                const mos = r.margin_of_safety != null
-                    ? `<span class="mobile-metric-val ${r.margin_of_safety >= 0 ? 'pos' : 'neg'}">${r.margin_of_safety.toFixed(1)}%</span>`
-                    : `<span class="mobile-metric-val">${na}</span>`;
-
+            const cards = sortedRows().map((r, i) => {
                 const metrics = [
-                    ['Price', r.price != null ? `$${r.price.toFixed(2)}` : null, r.daily_refreshed],
-                    ['Intrinsic (DCF)', r.intrinsic_dcf != null ? `$${r.intrinsic_dcf.toFixed(2)}` : null, false],
-                    ['MoS %', null, r.daily_refreshed, mos],
-                    ['P/E', r.pe != null ? r.pe.toFixed(1) : null, r.daily_refreshed],
-                    ['P/B', r.pb != null ? r.pb.toFixed(2) : null, false],
-                    ['FCF Yield', r.fcf_yield_pct != null ? r.fcf_yield_pct.toFixed(1) + '%' : null, r.daily_refreshed],
-                    ['Div Yield', r.div_yield_pct.toFixed(2) + '%', false],
-                    ['Div Growth', r.div_growth_pct.toFixed(0) + '%', false],
-                    ['Sector', r.sector, false],
-                    ['Age (yr)', r.company_age != null ? r.company_age : null, false],
-                ].map(([label, val, fresh, custom]) => {
-                    const displayed = custom ?? (val != null
-                        ? `<span class="mobile-metric-val">${val}</span>`
-                        : `<span class="mobile-metric-val">${na}</span>`);
-                    const dot = fresh ? ' <span class="fresh-dot"></span>' : '';
-                    return `<div><div class="mobile-metric-label">${label}${dot}</div>${displayed}</div>`;
-                }).join('');
+                    ['Price', '$' + r.price.toFixed(2)],
+                    ['Intrinsic (DCF)', r.intrinsic_dcf != null ? '$' + r.intrinsic_dcf.toFixed(2) : null],
+                    ['MoS %', signed(r.margin_of_safety)],
+                    ['Earnings Yield', fx(r.earnings_yield_pct, 1, '%')],
+                    ['FCF Yield', fx(r.fcf_yield_pct, 1, '%')],
+                    ['P/E', fx(r.pe)],
+                    [r.is_financial || r.sector === 'Real Estate' ? 'P/B' : 'EV/EBITDA',
+                        r.is_financial || r.sector === 'Real Estate' ? fx(r.pb, 2) : fx(r.ev_ebitda)],
+                    [r.is_financial ? 'ROE' : 'ROIC', fx(r.return_on_capital_pct, 1, '%')],
+                    ['Net Debt / EBITDA', fx(r.net_debt_ebitda, 1, '×')],
+                    ['Interest Cover', fx(r.interest_coverage, 1, '×')],
+                    ['F-Score', fscore(r)],
+                    ['Div Yield', fx(r.div_yield_pct, 2, '%')],
+                    ['Buyback Yield', fx(r.buyback_yield_pct, 1, '%')],
+                    ['Shareholder Yield', fx(r.shareholder_yield_pct, 1, '%')],
+                    ['Div FCF Cover', fx(r.div_coverage, 1, '×')],
+                    ['Momentum 12-1m', signed(r.momentum_pct)],
+                    ['Value / Quality', `${group(r.value_score) ?? '–'} / ${group(r.quality_score) ?? '–'}`],
+                    ['Return / Trend', `${group(r.returns_score) ?? '–'} / ${group(r.trend_score) ?? '–'}`],
+                    ['Sector', r.sector],
+                    ['Listed (yr)', r.listed_years],
+                ].map(([label, val]) =>
+                    `<div><div class="mobile-metric-label">${label}</div><span class="mobile-metric-val">${val ?? NA}</span></div>`
+                ).join('');
 
                 return `<div class="mobile-card" onclick="toggleCard(this)">
         <div class="mobile-card-header">
           <span class="mobile-rank">${i + 1}</span>
           <div class="mobile-info">
-            <div class="mobile-symbol">${r.symbol}${freshDot}</div>
+            <div class="mobile-symbol">${r.symbol}</div>
             <div class="mobile-name">${r.name}</div>
           </div>
           <div class="mobile-right">
-            <span class="score-pill" style="background:${sc.bg};color:${sc.text}">${r.score.toFixed(4)}</span>
+            ${pill(r.score)}
             <span class="mobile-chevron">▾</span>
           </div>
         </div>
@@ -257,19 +259,41 @@
             return `<div class="mobile-list">${cards}</div>`;
         }
 
+        function render() {
+            document.getElementById('table-container').innerHTML = renderTable();
+            document.getElementById('mobile-container').innerHTML = renderMobile();
+        }
+
+        const WL = {
+            earnings_yield: 'Earnings Yield (EBIT/EV)', fcf_yield: 'FCF Yield', dcf_margin: 'DCF Margin of Safety',
+            pe_relative: 'P/E vs Sector', multiple_relative: 'EV/EBITDA vs Sector', return_on_capital: 'Return on Capital',
+            balance_sheet: 'Balance Sheet', fscore: 'Piotroski F-Score', shareholder_yield: 'Shareholder Yield',
+            payout_safety: 'Payout Safety', momentum: 'Momentum',
+        };
+        const GL = { value: 'Value', quality: 'Quality', returns: 'Shareholder return', trend: 'Trend' };
+
         function renderMethodology(data) {
-            const WL = { dcf_margin: 'DCF Margin of Safety', fcf_yield: 'FCF Yield', pe_score: 'P/E Score', pb_score: 'P/B Score', div_yield: 'Dividend Yield', div_growth: 'Dividend Growth', age_bonus: 'Company Age Bonus' };
-            document.getElementById('weights-grid').innerHTML = Object.entries(data.weights).map(([k, v]) => {
+            const bar = (label, v, strong) => {
                 const pct = (v * 100).toFixed(0);
-                return `<div class="weight-item"><div class="weight-label">${WL[k] || k}</div><div class="weight-bar-track"><div class="weight-bar-fill" style="width:${pct}%"></div></div><div class="weight-pct">${pct}%</div></div>`;
-            }).join('');
+                const l = strong ? `<strong>${label}</strong>` : label;
+                return `<div class="weight-item"><div class="weight-label">${l}</div><div class="weight-bar-track"><div class="weight-bar-fill" style="width:${pct}%"></div></div><div class="weight-pct">${pct}%</div></div>`;
+            };
+            document.getElementById('weights-grid').innerHTML = Object.entries(data.groups).map(([g, keys]) =>
+                bar(GL[g] || g, keys.reduce((s, k) => s + data.weights[k], 0), true) +
+                keys.map(k => bar('&nbsp;&nbsp;' + (WL[k] || k), data.weights[k])).join('')
+            ).join('');
             const m = data.model;
             document.getElementById('model-params').innerHTML = [
                 ['WACC', (m.wacc * 100).toFixed(1) + '%'],
                 ['Terminal Growth', (m.terminal_growth * 100).toFixed(1) + '%'],
                 ['FCF Forecast Years', m.fcf_growth_years],
-                ['Min Company Age', m.min_company_age_years + ' yrs'],
+                ['FCF Growth Range', m.fcf_growth_range.map(x => (x * 100).toFixed(0) + '%').join(' to ')],
+                ['Min Listed', m.min_listed_years + ' yrs'],
+                ['Min Market Cap', '$' + m.min_market_cap_b + 'B'],
             ].map(([l, v]) => `<div class="param"><div class="param-label">${l}</div><div class="param-val">${v}</div></div>`).join('');
+            if (data.skipped && data.skipped.length)
+                document.getElementById('skipped-note').textContent =
+                    'Skipped: ' + data.skipped.map(s => `${s.symbol} (${s.reason})`).join(', ');
             document.getElementById('methodology').style.display = '';
         }
 
@@ -279,61 +303,31 @@
 
         async function loadScans() {
             const ts = Date.now();
-            const [wRes, dRes] = await Promise.allSettled([
-                fetch('data/weekly.json?t=' + ts),
-                fetch('data/daily.json?t=' + ts),
-            ]);
+            const load = async f => {
+                try {
+                    const res = await fetch(`data/${f}.json?t=${ts}`);
+                    return res.ok ? await res.json() : null;
+                } catch { return null; }
+            };
+            const [weekly, daily] = await Promise.all([load('weekly'), load('daily')]);
+            // A daily (--quick) scan carries full rescored rows; use it only if it's newer and the same model.
+            const useDaily = daily && weekly && daily.model_version === weekly.model_version
+                && daily.generated_at > weekly.generated_at;
+            const data = useDaily ? daily : weekly;
+            if (!data) return;
 
-            let weekly = null, daily = null;
-            if (wRes.status === 'fulfilled' && wRes.value.ok) weekly = await wRes.value.json();
-            if (dRes.status === 'fulfilled' && dRes.value.ok) daily = await dRes.value.json();
-
-            const base = weekly || daily;
-            if (!base) return;
-
-            // Build daily lookup
-            const dailyMap = new Map();
-            if (daily) for (const r of daily.results) dailyMap.set(r.symbol, r);
-
-            // Merge: weekly is the base; daily overlays price-sensitive fields
-            const merged = (weekly ? weekly.results : []).map(r => {
-                const d = dailyMap.get(r.symbol);
-                if (!d) return { ...r, daily_refreshed: false };
-
-                // Recompute MoS from fresh price using weekly's intrinsic value
-                let fresh_mos = r.margin_of_safety;
-                if (r.intrinsic_dcf != null && r.intrinsic_dcf > 0) {
-                    fresh_mos = parseFloat((((r.intrinsic_dcf - d.price) / r.intrinsic_dcf) * 100).toFixed(2));
-                }
-
-                return { ...r, price: d.price, pe: d.pe, pb: d.pb, fcf_yield_pct: d.fcf_yield_pct, score: d.score, margin_of_safety: fresh_mos, daily_refreshed: true };
-            });
-
-            // Tickers in daily but not in weekly
-            if (daily) {
-                const ws = new Set((weekly ? weekly.results : []).map(r => r.symbol));
-                for (const r of daily.results) if (!ws.has(r.symbol)) merged.push({ ...r, daily_refreshed: true });
-            }
-
-            // If only daily available
-            if (!weekly && daily) for (const r of daily.results) merged.push({ ...r, daily_refreshed: true });
-
-            merged.sort((a, b) => b.score - a.score);
-            currentRows = merged;
-
-            if (weekly) document.getElementById('badge-weekly').innerHTML =
-                `<span class="scan-badge weekly"><span class="dot"></span>Weekly: ${fmtDate(weekly.generated_at)}</span>`;
-            if (daily) document.getElementById('badge-daily').innerHTML =
-                `<span class="scan-badge daily"><span class="dot"></span>Daily: ${fmtDate(daily.generated_at)}</span>`;
-            document.getElementById('meta-universe').textContent = base.universe_size;
-            document.getElementById('meta-count').textContent = merged.length;
+            currentRows = data.results;
+            const when = new Date(data.generated_at).toLocaleDateString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
+            document.getElementById('archive-notice').textContent =
+                `Архив. Скенерът не се обновява автоматично. Последно сканиране: ${when}`;
+            document.getElementById('badge-scan').innerHTML =
+                `<span class="scan-badge weekly"><span class="dot"></span>${useDaily ? 'Price refresh' : 'Full scan'}: ${fmtDate(data.generated_at)}</span>`;
+            document.getElementById('meta-universe').textContent = data.universe_size;
+            document.getElementById('meta-count').textContent = currentRows.length;
             document.getElementById('meta-bar').style.display = '';
 
-            if (merged.some(r => r.daily_refreshed)) document.getElementById('legend').style.display = '';
-
-            document.getElementById('table-container').innerHTML = renderTable();
-            document.getElementById('mobile-container').innerHTML = renderMobile();
-            renderMethodology(base);
+            render();
+            renderMethodology(data);
         }
 
         loadScans();
