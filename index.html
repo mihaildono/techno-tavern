@@ -149,6 +149,14 @@
             <a href="/blog/">Блог</a>
             <a href="/about/">Как работи</a>
         </nav>
+        <button class="music-toggle" type="button" data-src="/assets/audio/tavern-song.mp3" aria-label="Музика" aria-pressed="false" title="Пусни музика">
+            <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9v6h4l5 5V4L7 9H3zm13.59 3L19 9.59 17.59 8.17 15.17 10.6 12.76 8.17 11.34 9.59 13.76 12l-2.42 2.41 1.42 1.42 2.41-2.42 2.42 2.42L19 14.41z" />
+            </svg>
+            <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.47 4.47 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z" />
+            </svg>
+        </button>
         <a class="support-link" href="https://revolut.me/mihailyhx" target="_blank" rel="noopener noreferrer"
             title="Подкрепи проекта в Revolut">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -523,6 +531,50 @@
             loadDigest();
             loadNewsFeed();
         });
+
+        (() => {
+            // Web Audio loops gaplessly; <audio loop> leaves a short gap with MP3s.
+            const btn = document.querySelector(".music-toggle");
+            if (!btn) return;
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            let ctx = null;
+            let playing = false;
+            const sync = (on) => {
+                playing = on;
+                btn.setAttribute("aria-pressed", String(on));
+                btn.title = on ? "Спри музиката" : "Пусни музика";
+            };
+            const start = async () => {
+                const res = await fetch(btn.dataset.src);
+                const buffer = await ctx.decodeAudioData(await res.arrayBuffer());
+                const gain = ctx.createGain();
+                gain.gain.value = 0.5;
+                gain.connect(ctx.destination);
+                const src = ctx.createBufferSource();
+                src.buffer = buffer;
+                src.loop = true;
+                src.connect(gain);
+                src.start();
+            };
+            btn.addEventListener("click", () => {
+                if (!Ctx) return;
+                if (playing) {
+                    ctx.suspend();
+                    sync(false);
+                    return;
+                }
+                if (!ctx) {
+                    ctx = new Ctx();
+                    start().catch((error) => {
+                        console.error("Music failed:", error);
+                        ctx = null;
+                        sync(false);
+                    });
+                }
+                ctx.resume();
+                sync(true);
+            });
+        })();
     </script>
 </body>
 
