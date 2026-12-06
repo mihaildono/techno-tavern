@@ -1,9 +1,357 @@
 {
   "windowStart": "2026-12-06T16:31:20.037Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-06T19:00:10.592Z",
-  "totalItems": 69,
+  "lastUpdated": "2026-12-06T22:00:09.646Z",
+  "totalItems": 97,
   "items": [
+    {
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "link": "https://raemond.com/enigma/",
+      "pubDate": "2026-12-06T21:36:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says",
+      "pubDate": "2026-12-06T21:34:30.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "OpenAI, Anthropic Vow to Speed Safety Measures",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-06/openai-anthropic-vow-to-speed-safety-measures",
+      "pubDate": "2026-12-06T21:33:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Schumer’s Exit Plan Creates Path for Dealmaking With Trump, GOP",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/schumer-s-exit-plan-creates-path-for-dealmaking-with-trump-gop",
+      "pubDate": "2026-12-06T21:31:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Peru’s Informal Miners Call Indefinite Nationwide Protests",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-06/peru-s-informal-miners-call-indefinite-nationwide-protests",
+      "pubDate": "2026-12-06T21:18:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Eisenkot Clinches Coalition, F-16 Downed by Friendly Fire, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-06/eisenkot-clinches-coalition-f-16-downed-by-friendly-fire-more",
+      "pubDate": "2026-12-06T21:10:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+      "pubDate": "2026-12-06T21:07:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Тайнствен полет на знаков самолет на САЩ до Москва, с престой само от 1 час",
+      "link": "https://www.actualno.com/america/tajnstven-polet-na-znakov-samolet-na-sasht-do-moskva-s-prestoj-samo-ot-1-chas-news_2671349.html",
+      "pubDate": "2026-12-06T20:34:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/06/c66a6231d83509b6ea8b5574739b0999_2671349_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Втори пожар в жилищен блок в София – пострада 77-годишна жена",
+      "link": "https://frognews.bg/novini/vtori-pozhar-zhilishten-blok-sofiya-postrada-77-godishna-zhena.html",
+      "pubDate": "2026-12-06T20:34:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/722f799fe_pojar_bgnes.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Wake Forest races past UMass in Hall of Fame Classic",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnYzR2NaZThBRE9LX1Y0eVE4LTVrUUMwYTU5anVEV202OFh0NlhEbmJlNlJfSWlXU2tCU3FoTUJIQW5NUW9EenZvdm1LSjRhNTNsRDBBLUFIZFVKT2ZCN2tfNlhObjRzQXpTVkZIVWJLSk5Wd1Atck04dmJRb3FjMmx2cEpNdW9DZnFPb0VGTDJzX2ltS3RZemhrc2hnTDIwYVJtR0l6WC0?oc=5",
+      "pubDate": "2026-12-06T20:33:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+      "pubDate": "2026-12-06T20:31:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "pubDate": "2026-12-06T20:29:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+      "pubDate": "2026-12-06T20:29:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Коли минават към и за Крим с влак по Кримския мост. Другата секция ще се възстановява неясно докога",
+      "link": "https://www.actualno.com/europe/koli-minavat-kym-i-za-krim-s-vlak-po-krimskija-most-drugata-sekcija-shte-se-vyzstanovjava-nejasno-dokoga-news_2671348.html",
+      "pubDate": "2026-12-06T20:24:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/06/ac9bacfb67935bbfa5b48769b80ed484_2671348_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "pubDate": "2026-12-06T20:21:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Maryland rallies, stuns Ohio State on Baba Oladotun 3-pointer",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXdSMWc2M0MzdHBZVDBFRmw4M0pOT3E4LURqVFJPZXVtOFNoZjJaMU9RUUdCOHpyMnN3MmlISzdNNWJxSGhDUW4xTVdhVl85VUFUWENKclhyVExPeGk3NFQtYzEyWUZwM0UtMjNwd3VpYWdxa1pnLTRnazBfTHREa0o3M2tMaG5ISkxRelYtN0VSdTc2YUtXcEgyWndJakRWT0lGY2Q2TFJILUN5ZUxsWHVqdnNhc2s?oc=5",
+      "pubDate": "2026-12-06T20:16:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
+      "pubDate": "2026-12-06T20:02:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Готова ли е Европа за следваща пандемия?",
+      "link": "https://www.actualno.com/europe/gotova-li-e-evropa-za-sledvashta-pandemija-news_2670497.html",
+      "pubDate": "2026-12-06T19:52:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/0d4d9b9163f21fb268695c59bcb3c94c_2670497_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Кметът предлага помощ с дребна техника за гражданите, за да чистят тротоарите",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/06/4988995_kmetut_predlaga_pomosht_s_drebna_tehnika_za_grajdanite/?ref=rss",
+      "pubDate": "2026-12-06T19:42:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988994.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Проучване: Марин Льо Пен продължава да води убедително на бъдещите президентските избори във Франция през 2027 г.",
+      "link": "https://offnews.bg/sviat/prouchvane-marin-lio-pen-prodalzhava-da-vodi-ubeditelno-na-badeshtite-879943.html",
+      "pubDate": "2026-12-06T19:36:40.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/06/879943/phpho8mnm_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Путин отказа да участва в Г-20, Зеленски не е поканен от Вашингтон",
+      "link": "https://frognews.bg/novini/putin-otkaza-uchastva-20-zelenski-pokanen-vashington.html",
+      "pubDate": "2026-12-06T19:35:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/90ffc50fa_munich-zelensky_7704f8.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+      "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-06T19:30:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "От дворцовата зала до сцената у нас: Музикалният мост между Виена и България",
+      "link": "https://www.actualno.com/music/ot-dvorcovata-zala-do-scenata-u-nas-muzikalnijat-most-mejdu-viena-i-bylgarija-news_2670578.html",
+      "pubDate": "2026-12-06T19:28:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/04/c3b98380c3a28b764fbbe8165863ae33_2670578_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Винисиус избухна след решение на Моуриньо при поредна издънка на Реал Мадрид (ВИДЕО)",
+      "link": "https://www.actualno.com/football/vinisius-izbuhna-sled-reshenie-na-mourinio-pri-poredna-izdynka-na-real-madrid-video-news_2671333.html",
+      "pubDate": "2026-12-06T19:24:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/06/97ac6981396e1bac6aae19653dcacc5c_2671333_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Гади Айзенкот обяви, че е съставил следващото правителство на Израел",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/06/4988993_gadi_aizenkot_obiavi_che_e_sustavil_sledvashtoto/?ref=rss",
+      "pubDate": "2026-12-06T19:23:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988991.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Israel: Gadi Eisenkot tells president he can form government",
+      "link": "https://www.dw.com/en/israel-gadi-eisenkot-tells-president-he-can-form-government/a-80110414?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-06T19:20:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Срещу омбудсмана имало жалба от интерната в Подем, където са бити деца",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/06/4988990_sreshtu_ombudsmana_imalo_jalba_ot_internata_v_podem/?ref=rss",
+      "pubDate": "2026-12-06T19:14:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4988988.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
+    {
+      "title": "Полша прехвана руски разузнавателен самолет Ил-20 над Балтийско море",
+      "link": "https://frognews.bg/novini/polsha-prehvana-ruski-razuznavatelen-samolet-20-nad-baltiisko-more.html",
+      "pubDate": "2026-12-06T19:01:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/8f490c4c5_1796580225_6b15a38187f9b.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-06T22:00:09.646Z"
+    },
     {
       "title": "МВФ и Украйна договориха нов транш от 1,6 милиарда долара",
       "link": "https://offnews.bg/sviat/mvf-i-ukrajna-dogovoriha-nov-transh-ot-1-6-miliarda-dolara-879942.html",
