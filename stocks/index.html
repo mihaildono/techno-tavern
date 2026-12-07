@@ -27,7 +27,7 @@
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" />
     <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="/stocks/stocks.css">
+    <link rel="stylesheet" href="/stocks/stocks.css?v=20261207d">
 </head>
 
 <body>
@@ -61,54 +61,77 @@
 
         <div class="header">
             <h2>Undervalued US Stocks</h2>
-            <p class="subtitle">Composite screener — Value · Quality · Shareholder return · Trend</p>
+            <p class="subtitle">Cheap, well-run companies that return cash to shareholders — dividends optional</p>
         </div>
+
 
         <div class="meta-bar" id="meta-bar" style="display:none">
             <span id="badge-scan"></span>
             <span>Universe: <strong id="meta-universe">—</strong> tickers</span>
             <span><strong id="meta-count">—</strong> results</span>
+            <span class="legend-inline">
+                <span class="tint-demo"><i style="opacity:.15"></i><i style="opacity:.45"></i><i
+                        style="opacity:.9"></i></span>
+                cell tint = rank vs peers (brighter is better)
+            </span>
+            <span>Click a row for details · <a href="#how-title" class="how-link">How stocks are picked ↓</a></span>
         </div>
 
         <div id="table-container"></div>
         <div id="mobile-container"></div>
 
-        <div class="card" id="methodology" style="display:none">
-            <h2>How scores are calculated</h2>
-            <p style="margin-bottom:18px">Each metric is turned into a percentile rank (0–1) against the other stocks
-                in the universe — or against the same sector for P/E, EV/EBITDA, P/B and debt. The composite score is
-                the weighted average below. Dividends are not required: buybacks count the same as dividends, and a
-                company that pays nothing is not penalised for it.</p>
-            <div class="weights-grid" id="weights-grid"></div>
-            <h2 style="margin-top:8px">Model parameters</h2>
-            <div class="model-params" id="model-params"></div>
-            <h2 style="margin-top:20px">Metric descriptions</h2>
-            <ul style="display:grid;gap:6px;padding-left:18px;margin-top:6px">
-                <li><strong>Earnings Yield</strong> — EBIT ÷ enterprise value. Like an inverted P/E that also accounts
-                    for debt and cash.</li>
-                <li><strong>FCF Yield</strong> — 3-year average free cash flow ÷ enterprise value.</li>
-                <li><strong>DCF Margin of Safety</strong> — 5-year projection of average FCF, growing at its own
-                    historical rate (capped −5% to 12%), plus terminal value, minus net debt. Negative FCF or a value
-                    below zero counts as −100%.</li>
-                <li><strong>P/E vs Sector</strong> — Lower P/E than sector peers ranks higher.</li>
-                <li><strong>EV/EBITDA vs Sector</strong> — Same idea; banks, insurers and REITs use P/B instead.</li>
-                <li><strong>Return on Capital</strong> — After-tax EBIT ÷ invested capital (ROE for banks). Separates
-                    cheap good businesses from cheap bad ones.</li>
-                <li><strong>Balance Sheet</strong> — Net debt ÷ EBITDA and EBIT ÷ interest, both vs sector peers.</li>
-                <li><strong>Piotroski F-Score</strong> — Up to 9 yes/no checks on profitability, leverage, dilution
-                    and efficiency trends. Flags value traps.</li>
-                <li><strong>Shareholder Yield</strong> — Dividend yield + net buyback yield (3-year average buybacks
-                    minus share issuance). Dilution lowers it.</li>
-                <li><strong>Payout Safety</strong> — Dividend covered ≥ 2× by FCF scores 1.0; ≤ 0.5× scores 0.
-                    Non-payers score 1.0 — nothing to cut.</li>
-                <li><strong>Momentum</strong> — Price return over the past 12 months, skipping the latest month.
-                    Helps avoid falling knives.</li>
-                <li>Banks and insurers without EBIT skip the EV, FCF, DCF and debt metrics; their weights are
-                    spread over the rest. Missing data scores 0. Companies listed for under 10 years or below $1B
-                    market cap are excluded.</li>
+        <!-- ── How it works ─────────────────────────────────────────── -->
+        <section class="card explainer" aria-labelledby="how-title">
+            <h2 id="how-title">How stocks are picked</h2>
+
+            <ol class="pipeline">
+                <li><span class="step">1</span><strong>Universe</strong><span id="pipe-universe">Large US
+                        companies</span></li>
+                <li><span class="step">2</span><strong>Filter</strong><span>Over $1B market cap, listed 10+
+                        years</span></li>
+                <li><span class="step">3</span><strong>Score 4 pillars</strong><span>Every metric ranked 0–100
+                        against peers</span></li>
+                <li><span class="step">4</span><strong>Rank</strong><span>Weighted total, best first</span></li>
+            </ol>
+
+            <div class="pillars" id="pillars"></div>
+
+            <p class="explainer-foot">
+                <strong>Why percentiles?</strong> A score of 80 means the stock beats 80% of the others on that metric.
+                P/E, EV/EBITDA, P/B and debt are compared only within the same sector, so banks are compared with banks
+                and utilities with utilities. Missing data scores 0, so a gap never helps a stock. Click any row to see
+                why it ranks where it does.
+            </p>
+        </section>
+
+        <!-- ── Fine print ───────────────────────────────────────────── -->
+        <div class="card fineprint" id="methodology" style="display:none">
+            <h2>Fine print</h2>
+            <ul>
+                <li><strong>Banks and insurers</strong> that don't report EBIT skip earnings yield, FCF yield, DCF and
+                    debt — those don't mean much when debt is the raw material. Their weight is spread over the
+                    remaining metrics, and ROE replaces ROIC.</li>
+                <li><strong>DCF:</strong> 3-year average FCF grown at its own historical rate (capped), 5 years plus
+                    terminal value, discounted at WACC, minus net debt. Burning cash, or debt larger than the value of
+                    the cash flows, counts as −100%.</li>
+                <li><strong>Shareholder yield</strong> counts buybacks and dividends the same. Share issuance lowers
+                    it, so a company diluting its owners can score below zero.</li>
+                <li><strong>Payout safety</strong> is an absolute score, not a percentile: dividend covered 2× or more
+                    by free cash flow = 100, 0.5× or less = 0. A company that pays no dividend scores 100.</li>
+                <li><strong>Momentum</strong> is the 12-month price return, skipping the latest month — a small
+                    guard against buying something that is still falling.</li>
             </ul>
-            <p id="skipped-note" style="margin-top:14px;color:#888;font-size:0.9em"></p>
+            <div class="model-params" id="model-params"></div>
+            <p id="skipped-note" class="skipped-note"></p>
         </div>
+
+
+        <!-- ── Learn more ───────────────────────────────────────────── -->
+        <section class="card learn" aria-labelledby="learn-title">
+            <h2 id="learn-title">Learn more</h2>
+            <p class="learn-intro">Plain-language explanations of every idea used on this page, from Investopedia.</p>
+            <div class="learn-grid" id="learn-grid"></div>
+        </section>
 
     </main>
 
@@ -130,51 +153,138 @@
     </footer>
 
     <script>
-        let sortCol = 'score', sortAsc = false, currentRows = [];
-        const NA = '<span class="na">N/A</span>';
-
-        function scoreColor(s) {
-            if (s >= 0.70) return { bg: '#1a3a25', text: '#6bbc8a' };
-            if (s >= 0.55) return { bg: '#2a2a1a', text: '#b8a840' };
-            if (s >= 0.40) return { bg: '#2a1f1a', text: '#c07840' };
-            return { bg: '#2a1a1a', text: '#a04040' };
-        }
-
-        const fx = (v, d = 1, suf = '') => v == null ? null : v.toFixed(d) + suf;
-        const signed = (v, d = 1) => v == null ? null
-            : `<span style="color:${v >= 0 ? '#6bbc8a' : '#c05050'}">${v.toFixed(d)}%</span>`;
-        const fscore = r => r.fscore == null ? null : `${r.fscore}/${r.fscore_max}`;
-        const roc = r => r.return_on_capital_pct == null ? null
-            : r.return_on_capital_pct.toFixed(0) + '%' + (r.is_financial ? ' <span class="na">ROE</span>' : '');
-        const multiple = r => r.is_financial || r.sector === 'Real Estate'
-            ? (r.pb != null ? r.pb.toFixed(2) + ' <span class="na">P/B</span>' : null)
-            : (r.ev_ebitda != null ? r.ev_ebitda.toFixed(1) + ' <span class="na">EV/EBITDA</span>' : null);
-        const group = v => v == null ? null : v.toFixed(2);
-
-        const COLS = [
-            { label: '#', sortKey: null },
-            { label: 'Symbol', sortKey: 'symbol', cls: 'symbol', get: r => r.symbol },
-            { label: 'Name', sortKey: 'name', cls: 'name', get: r => r.name },
-            { label: 'Sector', sortKey: 'sector', cls: 'sector', get: r => r.sector },
-            { label: 'Price', sortKey: 'price', get: r => '$' + r.price.toFixed(2) },
-            { label: 'MoS %', sortKey: 'margin_of_safety', get: r => signed(r.margin_of_safety) },
-            { label: 'Earn. Yield', sortKey: 'earnings_yield_pct', get: r => fx(r.earnings_yield_pct, 1, '%') },
-            { label: 'FCF Yield', sortKey: 'fcf_yield_pct', get: r => fx(r.fcf_yield_pct, 1, '%') },
-            { label: 'P/E', sortKey: 'pe', get: r => fx(r.pe) },
-            { label: 'ROIC', sortKey: 'return_on_capital_pct', get: roc },
-            { label: 'F-Score', sortKey: 'fscore', get: fscore },
-            { label: 'Div Yield', sortKey: 'div_yield_pct', get: r => fx(r.div_yield_pct, 2, '%') },
-            { label: 'Sh. Yield', sortKey: 'shareholder_yield_pct', get: r => fx(r.shareholder_yield_pct, 1, '%') },
-            { label: 'Value', sortKey: 'value_score', get: r => group(r.value_score) },
-            { label: 'Quality', sortKey: 'quality_score', get: r => group(r.quality_score) },
-            { label: 'Return', sortKey: 'returns_score', get: r => group(r.returns_score) },
-            { label: 'Score', sortKey: 'score', get: r => pill(r.score) },
+        // ── Model description (labels; weights come from the data file) ──────
+        const PILLARS = [
+            {
+                key: 'value', name: 'Value', color: '242,165,26', question: 'Is it cheap?',
+                blurb: 'What you pay versus the profit and cash the business produces.',
+                metrics: [
+                    ['earnings_yield', 'Earnings yield', 'EBIT ÷ enterprise value — an inverted P/E that also counts debt'],
+                    ['fcf_yield', 'FCF yield', '3-year average free cash flow ÷ enterprise value'],
+                    ['dcf_margin', 'DCF margin of safety', 'How far the price sits below a discounted-cash-flow value'],
+                    ['pe_relative', 'P/E vs sector', 'Lower P/E than sector peers ranks higher'],
+                    ['multiple_relative', 'EV/EBITDA vs sector', 'Same idea; banks, insurers and REITs use P/B'],
+                ],
+            },
+            {
+                key: 'quality', name: 'Quality', color: '95,179,161', question: 'Is it a good business?',
+                blurb: 'Filters out value traps: companies that are cheap because they are getting worse.',
+                metrics: [
+                    ['return_on_capital', 'Return on capital', 'After-tax operating profit ÷ capital invested (ROE for banks)'],
+                    ['balance_sheet', 'Balance sheet', 'Net debt ÷ EBITDA and interest cover, vs sector'],
+                    ['fscore', 'Piotroski F-score', 'Up to 9 yes/no checks: profitable, less debt, no dilution, improving margins'],
+                ],
+            },
+            {
+                key: 'returns', name: 'Shareholder return', color: '122,159,214', question: 'Does cash come back to owners?',
+                blurb: 'Dividends and buybacks count the same, so non-payers are not penalised.',
+                metrics: [
+                    ['shareholder_yield', 'Shareholder yield', 'Dividend yield + net buyback yield (issuance subtracts)'],
+                    ['payout_safety', 'Payout safety', 'Is the dividend covered by free cash flow? No dividend = safe'],
+                ],
+            },
+            {
+                key: 'trend', name: 'Trend', color: '197,138,201', question: 'Has the price stopped falling?',
+                blurb: 'A small nudge to avoid catching falling knives.',
+                metrics: [
+                    ['momentum', 'Momentum', 'Price return over 12 months, skipping the last month'],
+                ],
+            },
         ];
+        const FIN_NA = new Set(['earnings_yield', 'fcf_yield', 'dcf_margin', 'balance_sheet']);
+        const PILLAR_OF = {};
+        PILLARS.forEach(p => p.metrics.forEach(([k]) => PILLAR_OF[k] = p));
+        const LABEL = Object.fromEntries(PILLARS.flatMap(p => p.metrics.map(([k, l]) => [k, l])));
 
-        function pill(s) {
-            const sc = scoreColor(s);
-            return `<span class="score-pill" style="background:${sc.bg};color:${sc.text}">${s.toFixed(3)}</span>`;
+        let W = {}, sortCol = 'score', sortAsc = false, currentRows = [], openSym = null;
+
+        // ── Formatting helpers ───────────────────────────────────────────────
+        const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+        const NA = '<span class="na">–</span>';
+        const fx = (v, d = 1, suf = '') => v == null ? null : v.toFixed(d) + suf;
+        const signed = (v, d = 0) => v == null ? null
+            : `<span class="${v >= 0 ? 'pos' : 'neg'}">${v > 0 ? '+' : ''}${v.toFixed(d)}%</span>`;
+        const usesPB = r => r.is_financial || r.sector === 'Real Estate';
+        const excluded = (r, k) => r.is_financial && FIN_NA.has(k);
+
+        // Raw value shown next to each metric
+        function rawValue(r, k) {
+            switch (k) {
+                case 'earnings_yield': return fx(r.earnings_yield_pct, 1, '%');
+                case 'fcf_yield': return fx(r.fcf_yield_pct, 1, '%');
+                case 'dcf_margin': return r.margin_of_safety == null ? null
+                    : signed(r.margin_of_safety) + (r.intrinsic_dcf ? ` <span class="dim">(value $${r.intrinsic_dcf.toFixed(0)})</span>` : '');
+                case 'pe_relative': return r.pe == null ? null : 'P/E ' + r.pe.toFixed(1);
+                case 'multiple_relative': return usesPB(r) ? (r.pb == null ? null : 'P/B ' + r.pb.toFixed(2))
+                    : (r.ev_ebitda == null ? null : 'EV/EBITDA ' + r.ev_ebitda.toFixed(1));
+                case 'return_on_capital': return r.return_on_capital_pct == null ? null
+                    : r.return_on_capital_pct.toFixed(0) + '% ' + (r.is_financial ? 'ROE' : 'ROIC');
+                case 'balance_sheet': {
+                    const a = r.net_debt_ebitda == null ? null : (r.net_debt_ebitda < 0 ? 'net cash' : r.net_debt_ebitda.toFixed(1) + '× debt/EBITDA');
+                    const b = r.interest_coverage == null ? null : (r.interest_coverage >= 100 ? 'no interest' : r.interest_coverage.toFixed(0) + '× cover');
+                    return [a, b].filter(Boolean).join(', ') || null;
+                }
+                case 'fscore': return r.fscore == null ? null : `${r.fscore} of ${r.fscore_max}`;
+                case 'shareholder_yield': return r.shareholder_yield_pct == null ? null
+                    : `${r.shareholder_yield_pct.toFixed(1)}% <span class="dim">(div ${(r.div_yield_pct ?? 0).toFixed(1)} + buyback ${(r.buyback_yield_pct ?? 0).toFixed(1)})</span>`;
+                case 'payout_safety': return !r.div_yield_pct ? 'no dividend'
+                    : (r.div_coverage != null ? r.div_coverage.toFixed(1) + '× FCF cover' : 'payout ratio based');
+                case 'momentum': return signed(r.momentum_pct);
+            }
         }
+
+        // Each pillar's share of the composite score (sums to r.score)
+        function contributions(r) {
+            let den = 0;
+            for (const k in W) if (!excluded(r, k)) den += W[k];
+            return PILLARS.map(p => {
+                let c = 0, max = 0;
+                for (const [k] of p.metrics) {
+                    if (excluded(r, k)) continue;
+                    c += W[k] * (r.sub_scores[k] ?? 0);
+                    max += W[k];
+                }
+                return { p, value: c / den, max: max / den };
+            });
+        }
+
+        function tint(r, k, html, cls = '') {
+            if (!k) return `<td class="mcell${cls}">${html ?? NA}</td>`;
+            if (excluded(r, k)) return `<td class="mcell${cls}" title="Not used for banks/insurers"><span class="na">n/a</span></td>`;
+            const s = r.sub_scores[k];
+            const p = PILLAR_OF[k];
+            const bg = s == null ? 'transparent' : `rgba(${p.color},${(0.04 + 0.42 * s * s).toFixed(3)})`;
+            const tip = `${LABEL[k]}: ${s == null ? 'missing (scores 0)' : Math.round(s * 100) + ' / 100'}`;
+            return `<td class="mcell${cls}" style="background:${bg}" title="${tip}">${html ?? NA}</td>`;
+        }
+
+        function scoreBar(r, wide) {
+            const segs = contributions(r).map(({ p, value }) =>
+                `<i style="width:${(value * 100).toFixed(1)}%;background:rgb(${p.color})" title="${p.name}: +${(value * 100).toFixed(0)}"></i>`).join('');
+            return `<div class="scorebar${wide ? ' wide' : ''}"><div class="scorebar-track">${segs}</div><b>${Math.round(r.score * 100)}</b></div>`;
+        }
+
+        // ── Desktop table ───────────────────────────────────────────────────
+        const COLS = [
+            { g: 'company', label: '#' },
+            { g: 'company', label: 'Company', sortKey: 'symbol' },
+            { g: 'value', label: 'MoS', sortKey: 'margin_of_safety', k: 'dcf_margin', get: r => signed(r.margin_of_safety) },
+            { g: 'value', label: 'Earn. yield', sortKey: 'earnings_yield_pct', k: 'earnings_yield', get: r => fx(r.earnings_yield_pct, 1, '%') },
+            { g: 'value', label: 'FCF yield', sortKey: 'fcf_yield_pct', k: 'fcf_yield', get: r => fx(r.fcf_yield_pct, 1, '%') },
+            { g: 'value', label: 'P/E', sortKey: 'pe', k: 'pe_relative', get: r => fx(r.pe) },
+            { g: 'quality', label: 'ROIC', sortKey: 'return_on_capital_pct', k: 'return_on_capital', get: r => fx(r.return_on_capital_pct, 0, '%') },
+            { g: 'quality', label: 'Debt/EBITDA', sortKey: 'net_debt_ebitda', k: 'balance_sheet', get: r => r.net_debt_ebitda == null ? null : r.net_debt_ebitda < 0 ? 'cash' : r.net_debt_ebitda.toFixed(1) + '×' },
+            { g: 'quality', label: 'F-score', sortKey: 'fscore', k: 'fscore', get: r => r.fscore == null ? null : `${r.fscore}/${r.fscore_max}` },
+            { g: 'returns', label: 'Dividend', sortKey: 'div_yield_pct', k: null, get: r => r.div_yield_pct ? r.div_yield_pct.toFixed(1) + '%' : '<span class="dim">none</span>' },
+            { g: 'returns', label: 'Sh. yield', sortKey: 'shareholder_yield_pct', k: 'shareholder_yield', get: r => fx(r.shareholder_yield_pct, 1, '%') },
+            { g: 'trend', label: '12-1m', sortKey: 'momentum_pct', k: 'momentum', get: r => signed(r.momentum_pct) },
+            { g: 'score', label: 'Score', sortKey: 'score' },
+        ];
+        const GROUP_HEAD = [
+            { g: 'company', label: '', sortKey: null },
+            ...PILLARS.map(p => ({ g: p.key, label: p.name, sortKey: p.key + '_score', color: p.color })),
+            { g: 'score', label: 'Contribution by pillar', sortKey: null },
+        ];
 
         function sortedRows() {
             return [...currentRows].sort((a, b) => {
@@ -185,78 +295,105 @@
             });
         }
 
+        function thSort(key) {
+            if (!key) return '';
+            const cls = key === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : '';
+            return ` class="sortable${cls}" onclick="setSort('${key}')"`;
+        }
+
         function renderTable() {
-            const thead = COLS.map(c => {
-                const cls = c.sortKey === sortCol ? (sortAsc ? 'sorted-asc' : 'sorted-desc') : '';
-                const onclick = c.sortKey ? `onclick="setSort('${c.sortKey}')"` : '';
-                return `<th class="${cls}" ${onclick}>${c.label}</th>`;
+            const span = g => COLS.filter(c => c.g === g).length;
+            const head1 = GROUP_HEAD.map(h => {
+                const style = h.color ? ` style="--pc:${h.color}"` : '';
+                const title = h.sortKey ? ` title="Sort by ${h.label} pillar score"` : '';
+                return `<th colspan="${span(h.g)}" class="ghead g-${h.g}${h.sortKey && h.sortKey === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : ''}"${style}${title}${h.sortKey ? ` onclick="setSort('${h.sortKey}')"` : ''}>${h.label}</th>`;
+            }).join('');
+            const head2 = COLS.map((c, i) => {
+                const first = i > 0 && COLS[i - 1].g !== c.g ? ' gstart' : '';
+                const cls = c.sortKey ? `sortable${c.sortKey === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : ''}` : '';
+                const pc = PILLARS.find(p => p.key === c.g);
+                const style = pc ? ` style="--pc:${pc.color}"` : '';
+                const tip = c.k ? ` title="${LABEL[c.k]}"` : '';
+                return `<th class="${cls}${first}${pc ? ' mhead' : ''}"${style}${tip}${c.sortKey ? ` onclick="setSort('${c.sortKey}')"` : ''}>${c.label}</th>`;
             }).join('');
 
-            const tbody = sortedRows().map((r, i) => '<tr>' + COLS.map(c => {
-                if (!c.get) return `<td class="rank">${i + 1}</td>`;
-                const v = c.get(r);
-                const title = c.cls === 'name' ? ` title="${r.name}"` : '';
-                return `<td class="${c.cls || ''}"${title}>${v ?? NA}</td>`;
-            }).join('') + '</tr>').join('');
+            const body = sortedRows().map((r, i) => {
+                const cells = COLS.map((c, ci) => {
+                    const first = ci > 0 && COLS[ci - 1].g !== c.g ? ' gstart' : '';
+                    if (c.label === '#') return `<td class="rank">${i + 1}</td>`;
+                    if (c.label === 'Company') return `<td class="company"><span class="symbol">${esc(r.symbol)}</span><span class="cname" title="${esc(r.name)}">${esc(r.name)}</span><span class="sector">${esc(r.sector)}</span></td>`;
+                    if (c.g === 'score') return `<td class="gstart">${scoreBar(r)}</td>`;
+                    return tint(r, c.k, c.get(r), first);
+                }).join('');
+                const open = openSym === r.symbol;
+                return `<tr class="row${open ? ' open' : ''}" onclick="toggleRow('${r.symbol}')">${cells}</tr>` +
+                    (open ? `<tr class="detail-row"><td colspan="${COLS.length}">${detail(r, i + 1)}</td></tr>` : '');
+            }).join('');
 
-            return `<div class="table-wrapper"><table><thead><tr>${thead}</tr></thead><tbody>${tbody}</tbody></table></div>`;
+            return `<div class="table-wrapper"><table><thead><tr>${head1}</tr><tr>${head2}</tr></thead><tbody>${body}</tbody></table></div>`;
         }
 
-        function setSort(col) {
-            sortAsc = sortCol === col ? !sortAsc : (col === 'symbol' || col === 'name' || col === 'sector');
-            sortCol = col;
-            render();
+        // ── "Why it ranks here" breakdown (shared by desktop + mobile) ───────
+        function detail(r, rank) {
+            const parts = contributions(r);
+            const scored = Object.keys(W).filter(k => !excluded(r, k));
+            const best = scored.filter(k => (r.sub_scores[k] ?? 0) >= 0.8)
+                .sort((a, b) => r.sub_scores[b] - r.sub_scores[a]).slice(0, 4).map(k => LABEL[k].toLowerCase());
+            const worst = scored.filter(k => (r.sub_scores[k] ?? 0) <= 0.25)
+                .sort((a, b) => (r.sub_scores[a] ?? 0) - (r.sub_scores[b] ?? 0)).slice(0, 3).map(k => LABEL[k].toLowerCase());
+
+            const pillars = parts.map(({ p, value, max }) => {
+                const ps = r[p.key + '_score'];
+                const rows = p.metrics.map(([k, label]) => {
+                    if (excluded(r, k)) return `<div class="m skip"><span>${label}</span><span class="dim">not used for banks/insurers</span></div>`;
+                    const s = r.sub_scores[k];
+                    const pct = s == null ? 0 : Math.round(s * 100);
+                    return `<div class="m">
+                        <span class="m-label">${label}</span>
+                        <span class="m-bar"><i style="width:${pct}%;background:rgb(${p.color})"></i></span>
+                        <span class="m-score">${s == null ? '<span class="neg">0</span>' : pct}</span>
+                        <span class="m-raw">${rawValue(r, k) ?? '<span class="dim">no data</span>'}</span>
+                    </div>`;
+                }).join('');
+                return `<div class="dp" style="--pc:${p.color}">
+                    <div class="dp-head"><span class="dp-name">${p.name}</span>
+                      <span class="dp-score">${ps == null ? '–' : Math.round(ps * 100)}<small>/100</small></span></div>
+                    <div class="dp-sub">adds <b>${Math.round(value * 100)}</b> of a possible ${Math.round(max * 100)} points</div>
+                    ${rows}
+                </div>`;
+            }).join('');
+
+            const why = [
+                best.length ? `<span class="pos">Strong:</span> ${best.join(', ')}.` : '',
+                worst.length ? `<span class="neg">Weak:</span> ${worst.join(', ')}.` : '',
+                r.is_financial ? '<span class="dim">Bank/insurer — EV, FCF, DCF and debt metrics skipped.</span>' : '',
+            ].filter(Boolean).join(' ');
+
+            return `<div class="detail">
+                <div class="detail-head">
+                  <div><b>#${rank} ${esc(r.symbol)}</b> <span class="dim">${esc(r.name)} · ${esc(r.industry || r.sector)} · $${r.price.toFixed(2)} · $${r.market_cap_b}B</span></div>
+                  ${scoreBar(r, true)}
+                </div>
+                <p class="why">${why}</p>
+                <div class="detail-grid">${pillars}</div>
+                <p class="dim detail-note">Bars show 0–100 rank vs peers (F-score and payout safety are absolute). Pillar contributions add up to the total score.</p>
+            </div>`;
         }
 
-        function toggleCard(el) {
-            el.classList.toggle('open');
-        }
-
+        // ── Mobile cards ────────────────────────────────────────────────────
         function renderMobile() {
-            const cards = sortedRows().map((r, i) => {
-                const metrics = [
-                    ['Price', '$' + r.price.toFixed(2)],
-                    ['Intrinsic (DCF)', r.intrinsic_dcf != null ? '$' + r.intrinsic_dcf.toFixed(2) : null],
-                    ['MoS %', signed(r.margin_of_safety)],
-                    ['Earnings Yield', fx(r.earnings_yield_pct, 1, '%')],
-                    ['FCF Yield', fx(r.fcf_yield_pct, 1, '%')],
-                    ['P/E', fx(r.pe)],
-                    [r.is_financial || r.sector === 'Real Estate' ? 'P/B' : 'EV/EBITDA',
-                        r.is_financial || r.sector === 'Real Estate' ? fx(r.pb, 2) : fx(r.ev_ebitda)],
-                    [r.is_financial ? 'ROE' : 'ROIC', fx(r.return_on_capital_pct, 1, '%')],
-                    ['Net Debt / EBITDA', fx(r.net_debt_ebitda, 1, '×')],
-                    ['Interest Cover', fx(r.interest_coverage, 1, '×')],
-                    ['F-Score', fscore(r)],
-                    ['Div Yield', fx(r.div_yield_pct, 2, '%')],
-                    ['Buyback Yield', fx(r.buyback_yield_pct, 1, '%')],
-                    ['Shareholder Yield', fx(r.shareholder_yield_pct, 1, '%')],
-                    ['Div FCF Cover', fx(r.div_coverage, 1, '×')],
-                    ['Momentum 12-1m', signed(r.momentum_pct)],
-                    ['Value / Quality', `${group(r.value_score) ?? '–'} / ${group(r.quality_score) ?? '–'}`],
-                    ['Return / Trend', `${group(r.returns_score) ?? '–'} / ${group(r.trend_score) ?? '–'}`],
-                    ['Sector', r.sector],
-                    ['Listed (yr)', r.listed_years],
-                ].map(([label, val]) =>
-                    `<div><div class="mobile-metric-label">${label}</div><span class="mobile-metric-val">${val ?? NA}</span></div>`
-                ).join('');
-
-                return `<div class="mobile-card" onclick="toggleCard(this)">
-        <div class="mobile-card-header">
-          <span class="mobile-rank">${i + 1}</span>
-          <div class="mobile-info">
-            <div class="mobile-symbol">${r.symbol}</div>
-            <div class="mobile-name">${r.name}</div>
-          </div>
-          <div class="mobile-right">
-            ${pill(r.score)}
-            <span class="mobile-chevron">▾</span>
-          </div>
-        </div>
-        <div class="mobile-details">${metrics}</div>
-      </div>`;
-            }).join('');
-
-            return `<div class="mobile-list">${cards}</div>`;
+            return `<div class="mobile-list">${sortedRows().map((r, i) => `
+              <div class="mobile-card${openSym === r.symbol ? ' open' : ''}">
+                <div class="mobile-card-header" onclick="toggleRow('${r.symbol}')">
+                  <span class="mobile-rank">${i + 1}</span>
+                  <div class="mobile-info">
+                    <div class="mobile-symbol">${esc(r.symbol)} <span class="dim">${r.div_yield_pct ? r.div_yield_pct.toFixed(1) + '% div' : 'no div'}</span></div>
+                    <div class="mobile-name">${esc(r.name)}</div>
+                  </div>
+                  <div class="mobile-right">${scoreBar(r)}<span class="mobile-chevron">▾</span></div>
+                </div>
+                ${openSym === r.symbol ? `<div class="mobile-details">${detail(r, i + 1)}</div>` : ''}
+              </div>`).join('')}</div>`;
         }
 
         function render() {
@@ -264,36 +401,47 @@
             document.getElementById('mobile-container').innerHTML = renderMobile();
         }
 
-        const WL = {
-            earnings_yield: 'Earnings Yield (EBIT/EV)', fcf_yield: 'FCF Yield', dcf_margin: 'DCF Margin of Safety',
-            pe_relative: 'P/E vs Sector', multiple_relative: 'EV/EBITDA vs Sector', return_on_capital: 'Return on Capital',
-            balance_sheet: 'Balance Sheet', fscore: 'Piotroski F-Score', shareholder_yield: 'Shareholder Yield',
-            payout_safety: 'Payout Safety', momentum: 'Momentum',
-        };
-        const GL = { value: 'Value', quality: 'Quality', returns: 'Shareholder return', trend: 'Trend' };
+        function setSort(col) {
+            sortAsc = sortCol === col ? !sortAsc : ['symbol', 'pe', 'net_debt_ebitda'].includes(col);
+            sortCol = col;
+            render();
+        }
 
-        function renderMethodology(data) {
-            const bar = (label, v, strong) => {
-                const pct = (v * 100).toFixed(0);
-                const l = strong ? `<strong>${label}</strong>` : label;
-                return `<div class="weight-item"><div class="weight-label">${l}</div><div class="weight-bar-track"><div class="weight-bar-fill" style="width:${pct}%"></div></div><div class="weight-pct">${pct}%</div></div>`;
-            };
-            document.getElementById('weights-grid').innerHTML = Object.entries(data.groups).map(([g, keys]) =>
-                bar(GL[g] || g, keys.reduce((s, k) => s + data.weights[k], 0), true) +
-                keys.map(k => bar('&nbsp;&nbsp;' + (WL[k] || k), data.weights[k])).join('')
-            ).join('');
+        function toggleRow(sym) {
+            openSym = openSym === sym ? null : sym;
+            render();
+        }
+
+        // ── Explainer + fine print ──────────────────────────────────────────
+        function renderPillars() {
+            document.getElementById('pillars').innerHTML = PILLARS.map(p => {
+                const total = p.metrics.reduce((s, [k]) => s + (W[k] || 0), 0);
+                const list = p.metrics.map(([k, label, desc]) => `
+                    <li><span class="pm-head"><span class="pm-name"><i class="swatch"></i>${label}</span><b>${Math.round((W[k] || 0) * 100)}%</b></span>
+                    <span class="pm-desc">${desc}</span></li>`).join('');
+                return `<div class="pillar" style="--pc:${p.color}">
+                    <div class="pillar-top"><span class="pillar-name">${p.name}</span><span class="pillar-weight">${Math.round(total * 100)}%</span></div>
+                    <div class="pillar-q">${p.question}</div>
+                    <div class="pillar-bar"><i style="width:${total * 100}%"></i></div>
+                    <p class="pillar-blurb">${p.blurb}</p>
+                    <ul class="pillar-metrics">${list}</ul>
+                </div>`;
+            }).join('');
+        }
+
+        function renderFineprint(data) {
             const m = data.model;
             document.getElementById('model-params').innerHTML = [
-                ['WACC', (m.wacc * 100).toFixed(1) + '%'],
-                ['Terminal Growth', (m.terminal_growth * 100).toFixed(1) + '%'],
-                ['FCF Forecast Years', m.fcf_growth_years],
-                ['FCF Growth Range', m.fcf_growth_range.map(x => (x * 100).toFixed(0) + '%').join(' to ')],
-                ['Min Listed', m.min_listed_years + ' yrs'],
-                ['Min Market Cap', '$' + m.min_market_cap_b + 'B'],
+                ['WACC (discount rate)', (m.wacc * 100).toFixed(1) + '%'],
+                ['Terminal growth', (m.terminal_growth * 100).toFixed(1) + '%'],
+                ['DCF forecast', m.fcf_growth_years + ' years'],
+                ['FCF growth cap', m.fcf_growth_range.map(x => (x * 100).toFixed(0) + '%').join(' to ')],
+                ['Min listed', m.min_listed_years + ' years'],
+                ['Min market cap', '$' + m.min_market_cap_b + 'B'],
             ].map(([l, v]) => `<div class="param"><div class="param-label">${l}</div><div class="param-val">${v}</div></div>`).join('');
             if (data.skipped && data.skipped.length)
                 document.getElementById('skipped-note').textContent =
-                    'Skipped: ' + data.skipped.map(s => `${s.symbol} (${s.reason})`).join(', ');
+                    'Skipped this scan: ' + data.skipped.map(s => `${s.symbol} (${s.reason})`).join(', ');
             document.getElementById('methodology').style.display = '';
         }
 
@@ -316,10 +464,14 @@
             const data = useDaily ? daily : weekly;
             if (!data) return;
 
+            W = data.weights;
             currentRows = data.results;
+            renderPillars();
+
             const when = new Date(data.generated_at).toLocaleDateString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
             document.getElementById('archive-notice').textContent =
                 `Архив. Скенерът не се обновява автоматично. Последно сканиране: ${when}`;
+            document.getElementById('pipe-universe').textContent = `${data.universe_size} large US companies`;
             document.getElementById('badge-scan').innerHTML =
                 `<span class="scan-badge weekly"><span class="dot"></span>${useDaily ? 'Price refresh' : 'Full scan'}: ${fmtDate(data.generated_at)}</span>`;
             document.getElementById('meta-universe').textContent = data.universe_size;
@@ -327,8 +479,59 @@
             document.getElementById('meta-bar').style.display = '';
 
             render();
-            renderMethodology(data);
+            renderFineprint(data);
         }
+
+
+        // ── Learn more links (Investopedia) ─────────────────────────────────
+        const IP = 'https://www.investopedia.com/terms/';
+        const LEARN = [
+            { name: 'The idea', color: null, links: [
+                ['Value investing', 'v/valueinvesting.asp'],
+                ['Value trap', 'v/valuetrap.asp'],
+                ['Enterprise value (EV)', 'e/enterprisevalue.asp'],
+                ['Free cash flow', 'f/freecashflow.asp'],
+            ] },
+            { key: 'value', links: [
+                ['Earnings yield', 'e/earningsyield.asp'],
+                ['Free cash flow yield', 'f/freecashflowyield.asp'],
+                ['Discounted cash flow (DCF)', 'd/dcf.asp'],
+                ['Margin of safety', 'm/marginofsafety.asp'],
+                ['WACC (discount rate)', 'w/wacc.asp'],
+                ['Terminal value', 't/terminalvalue.asp'],
+                ['P/E ratio', 'p/price-earningsratio.asp'],
+                ['EV/EBITDA', 'e/ev-ebitda.asp'],
+                ['Price-to-book (P/B)', 'p/price-to-bookratio.asp'],
+            ] },
+            { key: 'quality', links: [
+                ['Return on invested capital (ROIC)', 'r/returnoninvestmentcapital.asp'],
+                ['Return on equity (ROE)', 'r/returnonequity.asp'],
+                ['Net debt to EBITDA', 'n/net-debt-to-ebitda-ratio.asp'],
+                ['Interest coverage ratio', 'i/interestcoverageratio.asp'],
+                ['Piotroski F-score', 'p/piotroski-score.asp'],
+            ] },
+            { key: 'returns', links: [
+                ['Shareholder yield', 'https://en.wikipedia.org/wiki/Shareholder_yield', 'Wikipedia'],
+                ['Dividend yield', 'd/dividendyield.asp'],
+                ['Share buybacks', 'b/buyback.asp'],
+                ['Dividend payout ratio', 'p/payoutratio.asp'],
+                ['Share dilution', 'd/dilution.asp'],
+            ] },
+            { key: 'trend', links: [
+                ['Momentum investing', 'm/momentum_investing.asp'],
+            ] },
+        ];
+
+        function renderLearn() {
+            document.getElementById('learn-grid').innerHTML = LEARN.map(g => {
+                const p = g.key ? PILLARS.find(x => x.key === g.key) : null;
+                const style = p ? ` style="--pc:${p.color}"` : ' style="--pc:181,160,138"';
+                const items = g.links.map(([label, path, source]) =>
+                    `<li><a href="${path.startsWith('http') ? path : IP + path}" target="_blank" rel="noopener noreferrer">${label}</a>${source ? ` <span class="learn-src">${source}</span>` : ''}</li>`).join('');
+                return `<div class="learn-group"${style}><div class="learn-name"><i class="swatch"></i>${p ? p.name : g.name}</div><ul>${items}</ul></div>`;
+            }).join('');
+        }
+        renderLearn();
 
         loadScans();
     </script>
