@@ -27,7 +27,7 @@
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap" />
     <link rel="stylesheet" href="/style.css">
-    <link rel="stylesheet" href="/stocks/stocks.css?v=20261207d">
+    <link rel="stylesheet" href="/stocks/stocks.css?v=20261207v3">
 </head>
 
 <body>
@@ -61,75 +61,94 @@
 
         <div class="header">
             <h2>Undervalued US Stocks</h2>
-            <p class="subtitle">Cheap, well-run companies that return cash to shareholders — dividends optional</p>
+            <p class="subtitle">Solid companies trading at least <span class="js-mos">30%</span> below what we estimate
+                they're worth.</p>
         </div>
 
+        <nav class="summary" id="summary" aria-label="Results"></nav>
 
-        <div class="meta-bar" id="meta-bar" style="display:none">
-            <span id="badge-scan"></span>
-            <span>Universe: <strong id="meta-universe">—</strong> tickers</span>
-            <span><strong id="meta-count">—</strong> results</span>
-            <span class="legend-inline">
-                <span class="tint-demo"><i style="opacity:.15"></i><i style="opacity:.45"></i><i
-                        style="opacity:.9"></i></span>
-                cell tint = rank vs peers (brighter is better)
-            </span>
-            <span>Click a row for details · <a href="#how-title" class="how-link">How stocks are picked ↓</a></span>
-        </div>
+        <div id="sections"></div>
 
-        <div id="table-container"></div>
-        <div id="mobile-container"></div>
-
-        <!-- ── How it works ─────────────────────────────────────────── -->
+        <!-- ── How we pick stocks ───────────────────────────────────── -->
         <section class="card explainer" aria-labelledby="how-title">
-            <h2 id="how-title">How stocks are picked</h2>
+            <h2 id="how-title">How we pick stocks</h2>
+            <p class="lede">The idea is old-fashioned value investing: work out what a business is worth, and only buy
+                when the market sells it for a lot less. The gap is your <strong>margin of safety</strong> — room for
+                our estimate to be wrong and still not lose money.</p>
 
             <ol class="pipeline">
-                <li><span class="step">1</span><strong>Universe</strong><span id="pipe-universe">Large US
-                        companies</span></li>
-                <li><span class="step">2</span><strong>Filter</strong><span>Over $1B market cap, listed 10+
-                        years</span></li>
-                <li><span class="step">3</span><strong>Score 4 pillars</strong><span>Every metric ranked 0–100
-                        against peers</span></li>
-                <li><span class="step">4</span><strong>Rank</strong><span>Weighted total, best first</span></li>
+                <li><span class="step">1</span><strong>Start wide</strong><span id="pipe-universe">Large, established
+                        US companies</span></li>
+                <li><span class="step">2</span><strong>Estimate the value</strong><span>Three methods; we use the
+                        middle answer</span></li>
+                <li><span class="step">3</span><strong>Demand a discount</strong><span>Price must be <span
+                            class="js-mos">30%</span>+ below that value</span></li>
+                <li><span class="step">4</span><strong>Check for traps</strong><span>Five checks for hidden
+                        problems</span></li>
             </ol>
 
-            <div class="pillars" id="pillars"></div>
+            <div class="how-grid">
+                <div class="how-card" style="--pc:242,165,26">
+                    <h3>Three ways to value a company</h3>
+                    <p class="how-intro">Each method answers a different question. We take the middle answer so one
+                        odd result can't make a stock look cheap.</p>
+                    <dl class="methods">
+                        <dt>Earnings power</dt>
+                        <dd>What is it worth if profits <em>never grow</em> again? The cautious floor.</dd>
+                        <dt>Cash flow (DCF)</dt>
+                        <dd>What is it worth if free cash flow keeps growing at its recent pace (capped at 12% a
+                            year)?</dd>
+                        <dt>Peer price</dt>
+                        <dd>What would it cost if the market priced it like a typical company in its sector?</dd>
+                    </dl>
+                    <p class="how-note">All three use 3-year averages, so one unusually good year can't inflate the
+                        value. Banks and insurers use book value and peer P/E instead. At least 2 of the 3 methods must
+                        put the value above today's price.</p>
+                </div>
 
-            <p class="explainer-foot">
-                <strong>Why percentiles?</strong> A score of 80 means the stock beats 80% of the others on that metric.
-                P/E, EV/EBITDA, P/B and debt are compared only within the same sector, so banks are compared with banks
-                and utilities with utilities. Missing data scores 0, so a gap never helps a stock. Click any row to see
-                why it ranks where it does.
-            </p>
+                <div class="how-card" style="--pc:107,188,138">
+                    <h3>Five safety checks</h3>
+                    <p class="how-intro">A stock can be cheap because the business is in trouble — a "value trap". To
+                        count as <em>safe</em>, it must pass all five:</p>
+                    <ul class="checks-list" id="checks-list"></ul>
+                    <p class="how-note">Cheap stocks that fail a check are still listed, under <em>Cheap, but with a
+                            warning</em>, with the reason shown.</p>
+                </div>
+
+                <div class="how-card" style="--pc:181,160,138">
+                    <h3>Reading the table</h3>
+                    <p class="how-intro">The coloured columns are the evidence behind each pick. Cells are shaded by
+                        how the stock compares with the other stocks — brighter means better.</p>
+                    <ul class="glossary" id="glossary"></ul>
+                </div>
+            </div>
         </section>
 
         <!-- ── Fine print ───────────────────────────────────────────── -->
-        <div class="card fineprint" id="methodology" style="display:none">
+        <section class="card fineprint" id="methodology" style="display:none">
             <h2>Fine print</h2>
             <ul>
-                <li><strong>Banks and insurers</strong> that don't report EBIT skip earnings yield, FCF yield, DCF and
-                    debt — those don't mean much when debt is the raw material. Their weight is spread over the
-                    remaining metrics, and ROE replaces ROIC.</li>
-                <li><strong>DCF:</strong> 3-year average FCF grown at its own historical rate (capped), 5 years plus
-                    terminal value, discounted at WACC, minus net debt. Burning cash, or debt larger than the value of
-                    the cash flows, counts as −100%.</li>
-                <li><strong>Shareholder yield</strong> counts buybacks and dividends the same. Share issuance lowers
-                    it, so a company diluting its owners can score below zero.</li>
-                <li><strong>Payout safety</strong> is an absolute score, not a percentile: dividend covered 2× or more
-                    by free cash flow = 100, 0.5× or less = 0. A company that pays no dividend scores 100.</li>
-                <li><strong>Momentum</strong> is the 12-month price return, skipping the latest month — a small
-                    guard against buying something that is still falling.</li>
+                <li><strong>This is a screen, not advice.</strong> The estimates use past results and simple
+                    assumptions. They can be wrong, especially for companies going through big changes. Treat every
+                    name as a starting point for your own research.</li>
+                <li><strong>Discount</strong> = (fair value − price) ÷ fair value. <strong>Upside</strong> =
+                    how much the price would rise if it reached fair value. A 50% discount means 100% upside.</li>
+                <li><strong>Yield + growth</strong> is a rough yearly return if the price never moves: cash paid to
+                    owners (dividends and buybacks) plus expected growth (capped at 8%). If the price also closes the
+                    gap to fair value, that's extra.</li>
+                <li><strong>Banks and insurers</strong> that don't report operating profit (EBIT) are valued with
+                    book value and earnings instead, and skip the debt check — borrowing is their business.</li>
+                <li><strong>Utilities and REITs</strong> are allowed more debt (up to 6× yearly profit), because their
+                    steady income is designed to carry it.</li>
             </ul>
             <div class="model-params" id="model-params"></div>
             <p id="skipped-note" class="skipped-note"></p>
-        </div>
-
+        </section>
 
         <!-- ── Learn more ───────────────────────────────────────────── -->
         <section class="card learn" aria-labelledby="learn-title">
             <h2 id="learn-title">Learn more</h2>
-            <p class="learn-intro">Plain-language explanations of every idea used on this page, from Investopedia.</p>
+            <p class="learn-intro">Plain-language explanations of every idea on this page, mostly from Investopedia.</p>
             <div class="learn-grid" id="learn-grid"></div>
         </section>
 
@@ -153,141 +172,166 @@
     </footer>
 
     <script>
-        // ── Model description (labels; weights come from the data file) ──────
-        const PILLARS = [
+        // ── Colour groups ───────────────────────────────────────────────────
+        const C = {
+            valuation: '242,165,26',
+            cheap: '232,128,96',
+            quality: '95,179,161',
+            cash: '122,159,214',
+            grade: '181,160,138',
+        };
+        const EVIDENCE = [
             {
-                key: 'value', name: 'Value', color: '242,165,26', question: 'Is it cheap?',
-                blurb: 'What you pay versus the profit and cash the business produces.',
-                metrics: [
-                    ['earnings_yield', 'Earnings yield', 'EBIT ÷ enterprise value — an inverted P/E that also counts debt'],
-                    ['fcf_yield', 'FCF yield', '3-year average free cash flow ÷ enterprise value'],
-                    ['dcf_margin', 'DCF margin of safety', 'How far the price sits below a discounted-cash-flow value'],
-                    ['pe_relative', 'P/E vs sector', 'Lower P/E than sector peers ranks higher'],
-                    ['multiple_relative', 'EV/EBITDA vs sector', 'Same idea; banks, insurers and REITs use P/B'],
-                ],
+                key: 'cheap', name: 'Is it cheap?', color: C.cheap, metrics: [
+                    ['earnings_yield', 'Earnings yield', 'Operating profit ÷ company value (incl. debt). Higher = cheaper.'],
+                    ['fcf_yield', 'Cash yield', 'Free cash flow ÷ company value. Higher = cheaper.'],
+                    ['pe_relative', 'P/E', 'Price ÷ earnings, compared with sector peers. Lower = cheaper.'],
+                    ['multiple_relative', 'EV/EBITDA', 'Another price tag, vs sector peers (P/B for banks and REITs).'],
+                ]
             },
             {
-                key: 'quality', name: 'Quality', color: '95,179,161', question: 'Is it a good business?',
-                blurb: 'Filters out value traps: companies that are cheap because they are getting worse.',
-                metrics: [
-                    ['return_on_capital', 'Return on capital', 'After-tax operating profit ÷ capital invested (ROE for banks)'],
-                    ['balance_sheet', 'Balance sheet', 'Net debt ÷ EBITDA and interest cover, vs sector'],
-                    ['fscore', 'Piotroski F-score', 'Up to 9 yes/no checks: profitable, less debt, no dilution, improving margins'],
-                ],
+                key: 'quality', name: 'Is it a good business?', color: C.quality, metrics: [
+                    ['return_on_capital', 'Return on capital', 'Profit earned on each dollar invested in the business.'],
+                    ['balance_sheet', 'Debt', 'Net debt vs yearly profit, and how easily interest is paid.'],
+                    ['fscore', 'Health score', 'Piotroski F-score: 9 yes/no checks that finances are improving.'],
+                ]
             },
             {
-                key: 'returns', name: 'Shareholder return', color: '122,159,214', question: 'Does cash come back to owners?',
-                blurb: 'Dividends and buybacks count the same, so non-payers are not penalised.',
-                metrics: [
-                    ['shareholder_yield', 'Shareholder yield', 'Dividend yield + net buyback yield (issuance subtracts)'],
-                    ['payout_safety', 'Payout safety', 'Is the dividend covered by free cash flow? No dividend = safe'],
-                ],
-            },
-            {
-                key: 'trend', name: 'Trend', color: '197,138,201', question: 'Has the price stopped falling?',
-                blurb: 'A small nudge to avoid catching falling knives.',
-                metrics: [
-                    ['momentum', 'Momentum', 'Price return over 12 months, skipping the last month'],
-                ],
+                key: 'cash', name: 'Cash to owners', color: C.cash, metrics: [
+                    ['shareholder_yield', 'Total payout', 'Dividends + share buybacks, as % of the company\'s value.'],
+                    ['payout_safety', 'Dividend safety', 'Is the dividend covered by free cash flow? No dividend = nothing to cut.'],
+                ]
             },
         ];
-        const FIN_NA = new Set(['earnings_yield', 'fcf_yield', 'dcf_margin', 'balance_sheet']);
-        const PILLAR_OF = {};
-        PILLARS.forEach(p => p.metrics.forEach(([k]) => PILLAR_OF[k] = p));
-        const LABEL = Object.fromEntries(PILLARS.flatMap(p => p.metrics.map(([k, l]) => [k, l])));
+        const FIN_NA = new Set(['earnings_yield', 'fcf_yield', 'balance_sheet']);
+        const LABEL = Object.fromEntries(EVIDENCE.flatMap(g => g.metrics.map(([k, l]) => [k, l])));
+        const GROUP_OF = Object.fromEntries(EVIDENCE.flatMap(g => g.metrics.map(([k]) => [k, g])));
 
-        let W = {}, sortCol = 'score', sortAsc = false, currentRows = [], openSym = null;
+        const CHECKS = {
+            profitable: ['Makes money and cash', 'Positive profit and free cash flow, averaged over 3 years.'],
+            fscore: ['Finances getting stronger', 'Health score (Piotroski F-score) of at least 5 out of 9.'],
+            debt: ['Debt is manageable', 'Interest covered 3× or more, or debt under 3× yearly profit (EBITDA).'],
+            dilution: ['Not printing new shares', 'Fewer than 2% new shares issued per year.'],
+            falling: ['Price isn\'t in free fall', 'Down less than 40% over the past year.'],
+        };
+        const METHOD_TEXT = {
+            'DCF': 'if cash flow keeps growing',
+            'Earnings power': 'if profits never grow',
+            'Sector multiple': 'if priced like its peers',
+            'Justified P/B': 'from book value and returns',
+            'Sector P/E': 'at a typical bank/insurer P/E',
+        };
+        const METHOD_NAME = { 'DCF': 'Cash flow (DCF)', 'Sector multiple': 'Peer price', 'Sector P/E': 'Peer P/E' };
 
-        // ── Formatting helpers ───────────────────────────────────────────────
+        const SECTIONS = [
+            {
+                tier: 0, id: 'picks', title: 'Undervalued & safe', tone: 'safe',
+                desc: mos => `Trading at least ${mos} below our fair-value estimate, and passing all five safety checks. These are the main picks.`,
+                empty: 'Nothing passes right now. That happens when the market is expensive — waiting is part of value investing.',
+            },
+            {
+                tier: 1, id: 'risky', title: 'Cheap, but with a warning', tone: 'risky',
+                desc: () => 'Just as cheap, but at least one safety check failed — the reason is shown under each name. Stocks like these are often cheap for a reason, so look closely before buying.',
+                empty: 'No cheap stocks with warning signs this time.',
+            },
+            {
+                tier: 2, id: 'rest', title: 'Not cheap enough (yet)', tone: 'rest', collapsible: true,
+                desc: mos => `Everything else we checked, closest to the ${mos} discount first. Worth watching in case the price drops.`,
+                empty: '',
+            },
+        ];
+
+        let DATA = null, rows = [], sortCol = 'margin_of_safety', sortAsc = false, openSym = null, showRest = false;
+
+        // ── Helpers ─────────────────────────────────────────────────────────
         const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
         const NA = '<span class="na">–</span>';
         const fx = (v, d = 1, suf = '') => v == null ? null : v.toFixed(d) + suf;
-        const signed = (v, d = 0) => v == null ? null
+        const money = v => v == null ? null : '$' + (v >= 1000 ? Math.round(v).toLocaleString('en-US') : v.toFixed(2));
+        const pctSigned = (v, d = 0) => v == null ? null
             : `<span class="${v >= 0 ? 'pos' : 'neg'}">${v > 0 ? '+' : ''}${v.toFixed(d)}%</span>`;
-        const usesPB = r => r.is_financial || r.sector === 'Real Estate';
         const excluded = (r, k) => r.is_financial && FIN_NA.has(k);
+        const usesPB = r => r.is_financial || r.sector === 'Real Estate';
+        const mosLabel = () => Math.round((DATA?.model?.mos_threshold ?? 0.3) * 100) + '%';
 
-        // Raw value shown next to each metric
         function rawValue(r, k) {
             switch (k) {
                 case 'earnings_yield': return fx(r.earnings_yield_pct, 1, '%');
                 case 'fcf_yield': return fx(r.fcf_yield_pct, 1, '%');
-                case 'dcf_margin': return r.margin_of_safety == null ? null
-                    : signed(r.margin_of_safety) + (r.intrinsic_dcf ? ` <span class="dim">(value $${r.intrinsic_dcf.toFixed(0)})</span>` : '');
                 case 'pe_relative': return r.pe == null ? null : 'P/E ' + r.pe.toFixed(1);
                 case 'multiple_relative': return usesPB(r) ? (r.pb == null ? null : 'P/B ' + r.pb.toFixed(2))
                     : (r.ev_ebitda == null ? null : 'EV/EBITDA ' + r.ev_ebitda.toFixed(1));
                 case 'return_on_capital': return r.return_on_capital_pct == null ? null
                     : r.return_on_capital_pct.toFixed(0) + '% ' + (r.is_financial ? 'ROE' : 'ROIC');
                 case 'balance_sheet': {
-                    const a = r.net_debt_ebitda == null ? null : (r.net_debt_ebitda < 0 ? 'net cash' : r.net_debt_ebitda.toFixed(1) + '× debt/EBITDA');
-                    const b = r.interest_coverage == null ? null : (r.interest_coverage >= 100 ? 'no interest' : r.interest_coverage.toFixed(0) + '× cover');
+                    const a = r.net_debt_ebitda == null ? null : (r.net_debt_ebitda < 0 ? 'more cash than debt' : r.net_debt_ebitda.toFixed(1) + '× yearly profit');
+                    const b = r.interest_coverage == null ? null : (r.interest_coverage >= 100 ? 'no interest' : 'interest covered ' + r.interest_coverage.toFixed(0) + '×');
                     return [a, b].filter(Boolean).join(', ') || null;
                 }
                 case 'fscore': return r.fscore == null ? null : `${r.fscore} of ${r.fscore_max}`;
                 case 'shareholder_yield': return r.shareholder_yield_pct == null ? null
-                    : `${r.shareholder_yield_pct.toFixed(1)}% <span class="dim">(div ${(r.div_yield_pct ?? 0).toFixed(1)} + buyback ${(r.buyback_yield_pct ?? 0).toFixed(1)})</span>`;
-                case 'payout_safety': return !r.div_yield_pct ? 'no dividend'
-                    : (r.div_coverage != null ? r.div_coverage.toFixed(1) + '× FCF cover' : 'payout ratio based');
-                case 'momentum': return signed(r.momentum_pct);
+                    : `${r.shareholder_yield_pct.toFixed(1)}% <span class="dim">(dividend ${(r.div_yield_pct ?? 0).toFixed(1)} + buybacks ${(r.buyback_yield_pct ?? 0).toFixed(1)})</span>`;
+                case 'payout_safety': return !r.div_yield_pct ? 'pays no dividend'
+                    : (r.div_coverage != null ? 'covered ' + r.div_coverage.toFixed(1) + '× by cash flow' : 'based on payout ratio');
             }
         }
 
-        // Each pillar's share of the composite score (sums to r.score)
-        function contributions(r) {
-            let den = 0;
-            for (const k in W) if (!excluded(r, k)) den += W[k];
-            return PILLARS.map(p => {
-                let c = 0, max = 0;
-                for (const [k] of p.metrics) {
-                    if (excluded(r, k)) continue;
-                    c += W[k] * (r.sub_scores[k] ?? 0);
-                    max += W[k];
-                }
-                return { p, value: c / den, max: max / den };
-            });
+        function badge(r) {
+            if (r.safe) return `<span class="badge ok" title="Passes all five safety checks">✓ Safe</span>`;
+            const n = r.risks.length;
+            return `<span class="badge warn" title="${esc(r.risks.join(' · '))}">⚠ ${n} warning${n > 1 ? 's' : ''}</span>`;
         }
 
         function tint(r, k, html, cls = '') {
             if (!k) return `<td class="mcell${cls}">${html ?? NA}</td>`;
-            if (excluded(r, k)) return `<td class="mcell${cls}" title="Not used for banks/insurers"><span class="na">n/a</span></td>`;
+            if (excluded(r, k)) return `<td class="mcell${cls}" title="Not used for banks and insurers"><span class="na">n/a</span></td>`;
             const s = r.sub_scores[k];
-            const p = PILLAR_OF[k];
-            const bg = s == null ? 'transparent' : `rgba(${p.color},${(0.04 + 0.42 * s * s).toFixed(3)})`;
-            const tip = `${LABEL[k]}: ${s == null ? 'missing (scores 0)' : Math.round(s * 100) + ' / 100'}`;
+            const g = GROUP_OF[k];
+            const bg = s == null ? 'transparent' : `rgba(${g.color},${(0.04 + 0.42 * s * s).toFixed(3)})`;
+            const tip = `${LABEL[k]}: ${s == null ? 'no data' : 'better than ' + Math.round(s * 100) + '% of stocks'}`;
             return `<td class="mcell${cls}" style="background:${bg}" title="${tip}">${html ?? NA}</td>`;
         }
 
-        function scoreBar(r, wide) {
-            const segs = contributions(r).map(({ p, value }) =>
-                `<i style="width:${(value * 100).toFixed(1)}%;background:rgb(${p.color})" title="${p.name}: +${(value * 100).toFixed(0)}"></i>`).join('');
-            return `<div class="scorebar${wide ? ' wide' : ''}"><div class="scorebar-track">${segs}</div><b>${Math.round(r.score * 100)}</b></div>`;
+        // Discount bar: 0–80% scale with the threshold marked
+        function discount(r, big) {
+            const m = r.margin_of_safety;
+            const thr = (DATA.model.mos_threshold || 0.3) * 100;
+            const w = m == null ? 0 : Math.max(0, Math.min(m, 80)) / 80 * 100;
+            const txt = m == null ? 'n/a' : m <= -100 ? 'far above' : m < 0 ? `${Math.round(-m)}% above` : `${Math.round(m)}%`;
+            const cls = m == null || m < 0 ? 'neg' : m >= thr ? 'hit' : '';
+            return `<div class="disc${big ? ' big' : ''}" title="${m == null ? '' : m < 0 ? 'Price is above our fair-value estimate' : `Price is ${Math.round(m)}% below our fair-value estimate`}">
+                <div class="disc-track"><i style="width:${w.toFixed(1)}%"></i><span class="disc-mark" style="left:${thr / 80 * 100}%"></span></div>
+                <b class="${cls}">${txt}</b></div>
+                <div class="agree">${dots(r)} ${r.methods_agree} of ${r.methods_total} methods</div>`;
         }
+        const dots = r => Array.from({ length: r.methods_total }, (_, i) => `<i class="${i < r.methods_agree ? 'on' : ''}"></i>`).join('');
 
-        // ── Desktop table ───────────────────────────────────────────────────
+        // ── Table ───────────────────────────────────────────────────────────
         const COLS = [
             { g: 'company', label: '#' },
             { g: 'company', label: 'Company', sortKey: 'symbol' },
-            { g: 'value', label: 'MoS', sortKey: 'margin_of_safety', k: 'dcf_margin', get: r => signed(r.margin_of_safety) },
-            { g: 'value', label: 'Earn. yield', sortKey: 'earnings_yield_pct', k: 'earnings_yield', get: r => fx(r.earnings_yield_pct, 1, '%') },
-            { g: 'value', label: 'FCF yield', sortKey: 'fcf_yield_pct', k: 'fcf_yield', get: r => fx(r.fcf_yield_pct, 1, '%') },
-            { g: 'value', label: 'P/E', sortKey: 'pe', k: 'pe_relative', get: r => fx(r.pe) },
-            { g: 'quality', label: 'ROIC', sortKey: 'return_on_capital_pct', k: 'return_on_capital', get: r => fx(r.return_on_capital_pct, 0, '%') },
-            { g: 'quality', label: 'Debt/EBITDA', sortKey: 'net_debt_ebitda', k: 'balance_sheet', get: r => r.net_debt_ebitda == null ? null : r.net_debt_ebitda < 0 ? 'cash' : r.net_debt_ebitda.toFixed(1) + '×' },
-            { g: 'quality', label: 'F-score', sortKey: 'fscore', k: 'fscore', get: r => r.fscore == null ? null : `${r.fscore}/${r.fscore_max}` },
-            { g: 'returns', label: 'Dividend', sortKey: 'div_yield_pct', k: null, get: r => r.div_yield_pct ? r.div_yield_pct.toFixed(1) + '%' : '<span class="dim">none</span>' },
-            { g: 'returns', label: 'Sh. yield', sortKey: 'shareholder_yield_pct', k: 'shareholder_yield', get: r => fx(r.shareholder_yield_pct, 1, '%') },
-            { g: 'trend', label: '12-1m', sortKey: 'momentum_pct', k: 'momentum', get: r => signed(r.momentum_pct) },
-            { g: 'score', label: 'Score', sortKey: 'score' },
+            { g: 'valuation', label: 'Price', sortKey: 'price', tip: 'Latest share price', get: r => money(r.price) },
+            { g: 'valuation', label: 'Fair value', sortKey: 'fair_value', tip: 'Our estimate of what one share is worth (middle of three methods)', get: r => money(r.fair_value) },
+            { g: 'valuation', label: 'Discount', sortKey: 'margin_of_safety', tip: 'How far the price is below fair value. The tick marks the 30% line.', special: 'disc' },
+            { g: 'valuation', label: 'Yield + growth', sortKey: 'expected_return_pct', tip: 'Rough yearly return if the price never moves: cash paid to owners + expected growth', get: r => fx(r.expected_return_pct, 0, '%') },
+            { g: 'cheap', label: 'Earnings yield', sortKey: 'earnings_yield_pct', k: 'earnings_yield', get: r => fx(r.earnings_yield_pct, 1, '%') },
+            { g: 'cheap', label: 'Cash yield', sortKey: 'fcf_yield_pct', k: 'fcf_yield', get: r => fx(r.fcf_yield_pct, 1, '%') },
+            { g: 'cheap', label: 'P/E', sortKey: 'pe', k: 'pe_relative', get: r => fx(r.pe) },
+            { g: 'quality', label: 'Return on capital', sortKey: 'return_on_capital_pct', k: 'return_on_capital', get: r => fx(r.return_on_capital_pct, 0, '%') },
+            { g: 'quality', label: 'Debt', sortKey: 'net_debt_ebitda', k: 'balance_sheet', get: r => r.net_debt_ebitda == null ? null : r.net_debt_ebitda < 0 ? 'net cash' : r.net_debt_ebitda.toFixed(1) + '×' },
+            { g: 'quality', label: 'Health', sortKey: 'fscore', k: 'fscore', get: r => r.fscore == null ? null : `${r.fscore}/${r.fscore_max}` },
+            { g: 'cash', label: 'Dividend', sortKey: 'div_yield_pct', get: r => r.div_yield_pct ? r.div_yield_pct.toFixed(1) + '%' : '<span class="dim">none</span>' },
+            { g: 'cash', label: 'Total payout', sortKey: 'shareholder_yield_pct', k: 'shareholder_yield', get: r => fx(r.shareholder_yield_pct, 1, '%') },
+            { g: 'grade', label: 'Quality grade', sortKey: 'grade', tip: '0–100: business quality + cash returned, vs all stocks', special: 'grade' },
         ];
-        const GROUP_HEAD = [
-            { g: 'company', label: '', sortKey: null },
-            ...PILLARS.map(p => ({ g: p.key, label: p.name, sortKey: p.key + '_score', color: p.color })),
-            { g: 'score', label: 'Contribution by pillar', sortKey: null },
+        const GROUPS = [
+            ['company', ''], ['valuation', 'Valuation'], ['cheap', 'Is it cheap?'],
+            ['quality', 'Is it a good business?'], ['cash', 'Cash to owners'], ['grade', ''],
         ];
+        const ASC_DEFAULT = ['symbol', 'pe', 'net_debt_ebitda', 'price'];
 
-        function sortedRows() {
-            return [...currentRows].sort((a, b) => {
+        function sorted(list) {
+            return [...list].sort((a, b) => {
                 const va = a[sortCol] ?? (sortAsc ? Infinity : -Infinity);
                 const vb = b[sortCol] ?? (sortAsc ? Infinity : -Infinity);
                 if (typeof va === 'string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
@@ -295,160 +339,246 @@
             });
         }
 
-        function thSort(key) {
-            if (!key) return '';
-            const cls = key === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : '';
-            return ` class="sortable${cls}" onclick="setSort('${key}')"`;
-        }
-
-        function renderTable() {
+        function tableHtml(list, sec) {
             const span = g => COLS.filter(c => c.g === g).length;
-            const head1 = GROUP_HEAD.map(h => {
-                const style = h.color ? ` style="--pc:${h.color}"` : '';
-                const title = h.sortKey ? ` title="Sort by ${h.label} pillar score"` : '';
-                return `<th colspan="${span(h.g)}" class="ghead g-${h.g}${h.sortKey && h.sortKey === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : ''}"${style}${title}${h.sortKey ? ` onclick="setSort('${h.sortKey}')"` : ''}>${h.label}</th>`;
+            const head1 = GROUPS.map(([g, label]) => {
+                const style = C[g] && label ? ` style="--pc:${C[g]}"` : '';
+                return `<th colspan="${span(g)}" class="ghead${label ? ' labelled' : ''}"${style}>${label}</th>`;
             }).join('');
             const head2 = COLS.map((c, i) => {
                 const first = i > 0 && COLS[i - 1].g !== c.g ? ' gstart' : '';
-                const cls = c.sortKey ? `sortable${c.sortKey === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : ''}` : '';
-                const pc = PILLARS.find(p => p.key === c.g);
-                const style = pc ? ` style="--pc:${pc.color}"` : '';
-                const tip = c.k ? ` title="${LABEL[c.k]}"` : '';
-                return `<th class="${cls}${first}${pc ? ' mhead' : ''}"${style}${tip}${c.sortKey ? ` onclick="setSort('${c.sortKey}')"` : ''}>${c.label}</th>`;
+                const sorted = c.sortKey === sortCol ? (sortAsc ? ' sorted-asc' : ' sorted-desc') : '';
+                const style = C[c.g] && c.g !== 'company' ? ` style="--pc:${C[c.g]}"` : '';
+                const tip = c.tip || (c.k ? GROUP_OF[c.k].metrics.find(m => m[0] === c.k)[2] : '');
+                return `<th class="${c.sortKey ? 'sortable' : ''}${sorted}${first}${style ? ' mhead' : ''}"${style}${tip ? ` title="${esc(tip)}"` : ''}${c.sortKey ? ` onclick="setSort('${c.sortKey}')"` : ''}>${c.label}</th>`;
             }).join('');
 
-            const body = sortedRows().map((r, i) => {
+            const body = list.map((r, i) => {
                 const cells = COLS.map((c, ci) => {
                     const first = ci > 0 && COLS[ci - 1].g !== c.g ? ' gstart' : '';
                     if (c.label === '#') return `<td class="rank">${i + 1}</td>`;
-                    if (c.label === 'Company') return `<td class="company"><span class="symbol">${esc(r.symbol)}</span><span class="cname" title="${esc(r.name)}">${esc(r.name)}</span><span class="sector">${esc(r.sector)}</span></td>`;
-                    if (c.g === 'score') return `<td class="gstart">${scoreBar(r)}</td>`;
+                    if (c.label === 'Company') return `<td class="company">
+                        <span class="symbol">${esc(r.symbol)}</span><span class="cname" title="${esc(r.name)}">${esc(r.name)}</span>
+                        <span class="sector">${esc(r.sector)}</span>${badge(r)}
+                        ${sec.tier === 1 ? `<span class="risk-note">⚠ ${esc(r.risks.join(' · '))}</span>` : ''}</td>`;
+                    if (c.special === 'disc') return `<td class="disc-cell${first}">${discount(r)}</td>`;
+                    if (c.special === 'grade') return `<td class="gstart">${grade(r)}</td>`;
+                    if (!c.k) return `<td class="mcell${first}">${c.get(r) ?? NA}</td>`;
                     return tint(r, c.k, c.get(r), first);
                 }).join('');
                 const open = openSym === r.symbol;
-                return `<tr class="row${open ? ' open' : ''}" onclick="toggleRow('${r.symbol}')">${cells}</tr>` +
-                    (open ? `<tr class="detail-row"><td colspan="${COLS.length}">${detail(r, i + 1)}</td></tr>` : '');
+                return `<tr class="row${open ? ' open' : ''}" onclick="toggleRow('${r.symbol}')" title="Click for the full breakdown">${cells}</tr>` +
+                    (open ? `<tr class="detail-row"><td colspan="${COLS.length}">${detail(r)}</td></tr>` : '');
             }).join('');
-
             return `<div class="table-wrapper"><table><thead><tr>${head1}</tr><tr>${head2}</tr></thead><tbody>${body}</tbody></table></div>`;
         }
 
-        // ── "Why it ranks here" breakdown (shared by desktop + mobile) ───────
-        function detail(r, rank) {
-            const parts = contributions(r);
-            const scored = Object.keys(W).filter(k => !excluded(r, k));
-            const best = scored.filter(k => (r.sub_scores[k] ?? 0) >= 0.8)
-                .sort((a, b) => r.sub_scores[b] - r.sub_scores[a]).slice(0, 4).map(k => LABEL[k].toLowerCase());
-            const worst = scored.filter(k => (r.sub_scores[k] ?? 0) <= 0.25)
-                .sort((a, b) => (r.sub_scores[a] ?? 0) - (r.sub_scores[b] ?? 0)).slice(0, 3).map(k => LABEL[k].toLowerCase());
-
-            const pillars = parts.map(({ p, value, max }) => {
-                const ps = r[p.key + '_score'];
-                const rows = p.metrics.map(([k, label]) => {
-                    if (excluded(r, k)) return `<div class="m skip"><span>${label}</span><span class="dim">not used for banks/insurers</span></div>`;
-                    const s = r.sub_scores[k];
-                    const pct = s == null ? 0 : Math.round(s * 100);
-                    return `<div class="m">
-                        <span class="m-label">${label}</span>
-                        <span class="m-bar"><i style="width:${pct}%;background:rgb(${p.color})"></i></span>
-                        <span class="m-score">${s == null ? '<span class="neg">0</span>' : pct}</span>
-                        <span class="m-raw">${rawValue(r, k) ?? '<span class="dim">no data</span>'}</span>
-                    </div>`;
-                }).join('');
-                return `<div class="dp" style="--pc:${p.color}">
-                    <div class="dp-head"><span class="dp-name">${p.name}</span>
-                      <span class="dp-score">${ps == null ? '–' : Math.round(ps * 100)}<small>/100</small></span></div>
-                    <div class="dp-sub">adds <b>${Math.round(value * 100)}</b> of a possible ${Math.round(max * 100)} points</div>
-                    ${rows}
-                </div>`;
-            }).join('');
-
-            const why = [
-                best.length ? `<span class="pos">Strong:</span> ${best.join(', ')}.` : '',
-                worst.length ? `<span class="neg">Weak:</span> ${worst.join(', ')}.` : '',
-                r.is_financial ? '<span class="dim">Bank/insurer — EV, FCF, DCF and debt metrics skipped.</span>' : '',
-            ].filter(Boolean).join(' ');
-
-            return `<div class="detail">
-                <div class="detail-head">
-                  <div><b>#${rank} ${esc(r.symbol)}</b> <span class="dim">${esc(r.name)} · ${esc(r.industry || r.sector)} · $${r.price.toFixed(2)} · $${r.market_cap_b}B</span></div>
-                  ${scoreBar(r, true)}
-                </div>
-                <p class="why">${why}</p>
-                <div class="detail-grid">${pillars}</div>
-                <p class="dim detail-note">Bars show 0–100 rank vs peers (F-score and payout safety are absolute). Pillar contributions add up to the total score.</p>
-            </div>`;
+        function grade(r) {
+            if (r.grade == null) return NA;
+            const g = Math.round(r.grade * 100);
+            return `<div class="gradebar" title="Quality grade ${g}/100"><div class="gradebar-track"><i style="width:${g}%"></i></div><b>${g}</b></div>`;
         }
 
         // ── Mobile cards ────────────────────────────────────────────────────
-        function renderMobile() {
-            return `<div class="mobile-list">${sortedRows().map((r, i) => `
+        function cardsHtml(list, sec) {
+            return `<div class="mobile-list">${list.map((r, i) => `
               <div class="mobile-card${openSym === r.symbol ? ' open' : ''}">
                 <div class="mobile-card-header" onclick="toggleRow('${r.symbol}')">
                   <span class="mobile-rank">${i + 1}</span>
                   <div class="mobile-info">
-                    <div class="mobile-symbol">${esc(r.symbol)} <span class="dim">${r.div_yield_pct ? r.div_yield_pct.toFixed(1) + '% div' : 'no div'}</span></div>
-                    <div class="mobile-name">${esc(r.name)}</div>
+                    <div class="mobile-symbol">${esc(r.symbol)} ${badge(r)}</div>
+                    <div class="mobile-name">${esc(r.name)} · ${money(r.price)} → ${money(r.fair_value) ?? '?'}</div>
+                    ${sec.tier === 1 ? `<div class="risk-note">⚠ ${esc(r.risks.join(' · '))}</div>` : ''}
                   </div>
-                  <div class="mobile-right">${scoreBar(r)}<span class="mobile-chevron">▾</span></div>
+                  <div class="mobile-right">
+                    <div class="mobile-disc ${r.margin_of_safety != null && r.margin_of_safety >= 0 ? '' : 'neg'}">
+                      <b>${r.margin_of_safety == null ? '–' : r.margin_of_safety < 0 ? 'over' : Math.round(r.margin_of_safety) + '%'}</b>
+                      <small>${r.margin_of_safety != null && r.margin_of_safety >= 0 ? 'discount' : 'valued'}</small>
+                    </div>
+                    <span class="mobile-chevron">▾</span>
+                  </div>
                 </div>
-                ${openSym === r.symbol ? `<div class="mobile-details">${detail(r, i + 1)}</div>` : ''}
+                ${openSym === r.symbol ? `<div class="mobile-details">${detail(r)}</div>` : ''}
               </div>`).join('')}</div>`;
         }
 
-        function render() {
-            document.getElementById('table-container').innerHTML = renderTable();
-            document.getElementById('mobile-container').innerHTML = renderMobile();
+        // ── Breakdown ───────────────────────────────────────────────────────
+        function verdict(r) {
+            const m = r.margin_of_safety, fv = money(r.fair_value), p = money(r.price);
+            const agree = `${r.methods_agree === r.methods_total ? 'All' : r.methods_agree + ' of'} ${r.methods_total} methods say it's worth more than the price`;
+            if (r.tier === 0) return `<p class="verdict ok"><b>${esc(r.name)}</b> trades at ${p}, about <b>${Math.round(m)}% below</b> our fair-value estimate of ${fv}. If the price rose to fair value, that's a <b>${Math.round(r.upside_pct)}% gain</b>. ${agree}, and it passes all five safety checks.</p>`;
+            if (r.tier === 1) return `<p class="verdict warn"><b>${esc(r.name)}</b> trades at ${p}, about <b>${Math.round(m)}% below</b> our estimate of ${fv} (${Math.round(r.upside_pct)}% upside). ${agree}. <b>But it fails a safety check:</b> ${esc(r.risks.join('; '))}. Find out why before trusting the discount.</p>`;
+            const warn = r.safe ? '' : ` It also fails a safety check: ${esc(r.risks.join('; '))}.`;
+            if (m == null) return `<p class="verdict">We couldn't estimate a fair value for <b>${esc(r.name)}</b> — not enough data.${warn}</p>`;
+            if (m < 0) {
+                const over = m <= -100 ? 'at least double' : `${Math.round(-m)}% above`;
+                return `<p class="verdict">${esc(r.name)} trades at ${p}, which is ${over} our fair-value estimate of ${fv}. No margin of safety here.${warn}</p>`;
+            }
+            if (m >= DATA.model.mos_threshold * 100) return `<p class="verdict">${esc(r.name)} looks ${Math.round(m)}% cheap on the middle estimate, but only ${r.methods_agree} of ${r.methods_total} methods agree — not convincing enough.${warn}</p>`;
+            return `<p class="verdict">${esc(r.name)} trades at ${p}, ${Math.round(m)}% below our estimate of ${fv} — a discount, but short of the ${mosLabel()} we require.${warn}</p>`;
         }
 
-        function setSort(col) {
-            sortAsc = sortCol === col ? !sortAsc : ['symbol', 'pe', 'net_debt_ebitda'].includes(col);
-            sortCol = col;
-            render();
+        function valueChart(r) {
+            if (!r.fair_values.length) return '<p class="dim">No fair-value estimate available.</p>';
+            const max = Math.max(r.price, ...r.fair_values.map(m => m.value)) * 1.08;
+            const pos = v => (v / max * 100).toFixed(1) + '%';
+            const lines = r.fair_values.map(m => `
+                <div class="vc-row${Math.abs(m.value - r.fair_value) < 0.01 ? ' mid' : ''}">
+                  <div class="vc-label"><b>${METHOD_NAME[m.method] || m.method}</b><span>${METHOD_TEXT[m.method] || ''}</span></div>
+                  <div class="vc-track"><i style="width:${pos(m.value)}"></i><span class="vc-price" style="left:${pos(r.price)}"></span></div>
+                  <div class="vc-val">${money(m.value)}</div>
+                </div>`).join('');
+            return `<div class="vc">${lines}
+                <div class="vc-legend"><span class="vc-key price"></span> today's price ${money(r.price)}
+                · <span class="vc-key mid"></span> middle answer = our fair value ${money(r.fair_value)}</div></div>`;
         }
 
-        function toggleRow(sym) {
-            openSym = openSym === sym ? null : sym;
-            render();
+        function checklist(r) {
+            return `<ul class="checklist">${r.checks.map(c => {
+                const [title] = CHECKS[c.check] || [c.check];
+                if (c.skipped) return `<li class="skip"><span class="ck">–</span><span>${title}<small>not checked for banks and insurers</small></span></li>`;
+                return `<li class="${c.ok ? 'ok' : 'bad'}"><span class="ck">${c.ok ? '✓' : '✗'}</span><span>${title}${c.note ? `<small>${esc(c.note)}</small>` : ''}</span></li>`;
+            }).join('')}</ul>`;
         }
 
-        // ── Explainer + fine print ──────────────────────────────────────────
-        function renderPillars() {
-            document.getElementById('pillars').innerHTML = PILLARS.map(p => {
-                const total = p.metrics.reduce((s, [k]) => s + (W[k] || 0), 0);
-                const list = p.metrics.map(([k, label, desc]) => `
-                    <li><span class="pm-head"><span class="pm-name"><i class="swatch"></i>${label}</span><b>${Math.round((W[k] || 0) * 100)}%</b></span>
-                    <span class="pm-desc">${desc}</span></li>`).join('');
-                return `<div class="pillar" style="--pc:${p.color}">
-                    <div class="pillar-top"><span class="pillar-name">${p.name}</span><span class="pillar-weight">${Math.round(total * 100)}%</span></div>
-                    <div class="pillar-q">${p.question}</div>
-                    <div class="pillar-bar"><i style="width:${total * 100}%"></i></div>
-                    <p class="pillar-blurb">${p.blurb}</p>
-                    <ul class="pillar-metrics">${list}</ul>
-                </div>`;
+        function evidence(r) {
+            return EVIDENCE.map(g => {
+                const rowsHtml = g.metrics.map(([k, label]) => {
+                    if (excluded(r, k)) return `<div class="m skip"><span>${label}</span><span class="dim">not used for banks and insurers</span></div>`;
+                    const s = r.sub_scores[k];
+                    const pct = s == null ? 0 : Math.round(s * 100);
+                    return `<div class="m">
+                        <span class="m-label">${label}</span>
+                        <span class="m-bar"><i style="width:${pct}%;background:rgb(${g.color})"></i></span>
+                        <span class="m-score">${s == null ? '<span class="neg">0</span>' : pct}</span>
+                        <span class="m-raw">${rawValue(r, k) ?? '<span class="dim">no data</span>'}</span>
+                    </div>`;
+                }).join('');
+                return `<div class="dp" style="--pc:${g.color}"><div class="dp-name">${g.name}</div>${rowsHtml}</div>`;
             }).join('');
         }
 
-        function renderFineprint(data) {
-            const m = data.model;
+        function detail(r) {
+            return `<div class="detail">
+                <div class="detail-head"><b>${esc(r.symbol)}</b> <span class="dim">${esc(r.name)} · ${esc(r.industry || r.sector)} · $${r.market_cap_b}B market value</span></div>
+                ${verdict(r)}
+                <div class="detail-top">
+                  <div class="panel" style="--pc:${C.valuation}"><h4>What is it worth?</h4>${valueChart(r)}</div>
+                  <div class="panel" style="--pc:107,188,138"><h4>Safety checks</h4>${checklist(r)}</div>
+                </div>
+                <h4 class="ev-title">The evidence <span class="dim">— bars show how it ranks against the other stocks (0–100)</span></h4>
+                <div class="detail-grid">${evidence(r)}</div>
+            </div>`;
+        }
+
+        // ── Page ────────────────────────────────────────────────────────────
+        function render() {
+            const mos = mosLabel();
+            document.getElementById('sections').innerHTML = SECTIONS.map(sec => {
+                const list = sorted(rows.filter(r => r.tier === sec.tier));
+                const hidden = sec.collapsible && !showRest;
+                const body = !list.length ? `<p class="empty">${sec.empty}</p>`
+                    : hidden ? `<button class="show-more" onclick="toggleRest()">Show all ${list.length} stocks ▾</button>`
+                        : tableHtml(list, sec) + cardsHtml(list, sec) +
+                        (sec.collapsible ? `<button class="show-more" onclick="toggleRest()">Hide ▴</button>` : '');
+                return `<section class="tier tier-${sec.tone}" id="${sec.id}">
+                    <div class="tier-head"><h3>${sec.title} <span class="count">${list.length}</span></h3>
+                    <p>${sec.desc(mos)}</p>${sec.tier === 0 && list.length ? '<p class="hint">Click any row for the full breakdown. Hover a column name for what it means.</p>' : ''}</div>
+                    ${body}
+                </section>`;
+            }).join('');
+        }
+
+        function setSort(col) {
+            sortAsc = sortCol === col ? !sortAsc : ASC_DEFAULT.includes(col);
+            sortCol = col;
+            render();
+        }
+        function toggleRow(sym) { openSym = openSym === sym ? null : sym; render(); }
+        function toggleRest() { showRest = !showRest; render(); }
+
+        function renderSummary() {
+            const n = t => rows.filter(r => r.tier === t).length;
+            const when = new Date(DATA.generated_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+            document.getElementById('summary').innerHTML = `
+                <a class="stat safe" href="#picks"><b>${n(0)}</b><span>undervalued &amp; safe</span></a>
+                <a class="stat risky" href="#risky"><b>${n(1)}</b><span>cheap, with a warning</span></a>
+                <a class="stat rest" href="#rest" onclick="showRest=true;render()"><b>${n(2)}</b><span>not cheap enough</span></a>
+                <p class="stat-note">${DATA.universe_size} US companies checked · data from ${when} ·
+                  <a href="#how-title">How we pick stocks ↓</a></p>`;
+        }
+
+        function renderHow() {
+            document.getElementById('checks-list').innerHTML = Object.values(CHECKS)
+                .map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join('');
+            document.getElementById('glossary').innerHTML = [
+                ['valuation', 'Valuation', 'Price, our fair-value estimate, the discount, and a rough yearly return.'],
+                ...EVIDENCE.map(g => [g.key, g.name, g.metrics.map(m => m[1]).join(', ') + '.']),
+                ['grade', 'Quality grade', 'One 0–100 number for business quality and cash returned. Used as a tie-breaker, not to pick.'],
+            ].map(([k, t, d]) => `<li style="--pc:${C[k]}"><i class="swatch"></i><span><b>${t}</b> — ${d}</span></li>`).join('');
+        }
+
+        function renderFineprint() {
+            const m = DATA.model;
+            const p = x => (x * 100).toFixed(0) + '%';
             document.getElementById('model-params').innerHTML = [
-                ['WACC (discount rate)', (m.wacc * 100).toFixed(1) + '%'],
-                ['Terminal growth', (m.terminal_growth * 100).toFixed(1) + '%'],
-                ['DCF forecast', m.fcf_growth_years + ' years'],
-                ['FCF growth cap', m.fcf_growth_range.map(x => (x * 100).toFixed(0) + '%').join(' to ')],
-                ['Min listed', m.min_listed_years + ' years'],
-                ['Min market cap', '$' + m.min_market_cap_b + 'B'],
+                ['Discount required', p(m.mos_threshold)],
+                ['Methods that must agree', `${m.min_methods_agree} of 3`],
+                ['Discount rate (WACC)', p(m.wacc)],
+                ['Long-term growth', (m.terminal_growth * 100).toFixed(1) + '%'],
+                ['Growth cap (DCF)', p(m.fcf_growth_range[1])],
+                ['Bank cost of equity', p(m.cost_of_equity)],
+                ['Min. company size', '$' + m.min_market_cap_b + 'B'],
+                ['Min. years listed', m.min_listed_years],
             ].map(([l, v]) => `<div class="param"><div class="param-label">${l}</div><div class="param-val">${v}</div></div>`).join('');
-            if (data.skipped && data.skipped.length)
+            if (DATA.skipped && DATA.skipped.length)
                 document.getElementById('skipped-note').textContent =
-                    'Skipped this scan: ' + data.skipped.map(s => `${s.symbol} (${s.reason})`).join(', ');
+                    'Skipped this scan: ' + DATA.skipped.map(s => `${s.symbol} (${s.reason})`).join(', ');
             document.getElementById('methodology').style.display = '';
         }
 
-        function fmtDate(iso) {
-            return new Date(iso).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }) + ' UTC';
-        }
+        // ── Learn more (Investopedia unless marked) ─────────────────────────
+        const IP = 'https://www.investopedia.com/terms/';
+        const LEARN = [
+            ['The idea', C.grade, [
+                ['Value investing', 'v/valueinvesting.asp'],
+                ['Margin of safety', 'm/marginofsafety.asp'],
+                ['Value trap', 'v/valuetrap.asp'],
+            ]],
+            ['Valuation', C.valuation, [
+                ['Discounted cash flow (DCF)', 'd/dcf.asp'],
+                ['WACC (discount rate)', 'w/wacc.asp'],
+                ['Terminal value', 't/terminalvalue.asp'],
+                ['Enterprise value (EV)', 'e/enterprisevalue.asp'],
+                ['Free cash flow', 'f/freecashflow.asp'],
+            ]],
+            ['Is it cheap?', C.cheap, [
+                ['Earnings yield', 'e/earningsyield.asp'],
+                ['Free cash flow yield', 'f/freecashflowyield.asp'],
+                ['P/E ratio', 'p/price-earningsratio.asp'],
+                ['EV/EBITDA', 'e/ev-ebitda.asp'],
+                ['Price-to-book (P/B)', 'p/price-to-bookratio.asp'],
+            ]],
+            ['Is it a good business?', C.quality, [
+                ['Return on invested capital', 'r/returnoninvestmentcapital.asp'],
+                ['Return on equity', 'r/returnonequity.asp'],
+                ['Net debt to EBITDA', 'n/net-debt-to-ebitda-ratio.asp'],
+                ['Interest coverage', 'i/interestcoverageratio.asp'],
+                ['Piotroski F-score', 'p/piotroski-score.asp'],
+            ]],
+            ['Cash to owners', C.cash, [
+                ['Shareholder yield', 'https://en.wikipedia.org/wiki/Shareholder_yield', 'Wikipedia'],
+                ['Dividend yield', 'd/dividendyield.asp'],
+                ['Share buybacks', 'b/buyback.asp'],
+                ['Dividend payout ratio', 'p/payoutratio.asp'],
+                ['Share dilution', 'd/dilution.asp'],
+            ]],
+        ];
+        document.getElementById('learn-grid').innerHTML = LEARN.map(([name, color, links]) =>
+            `<div class="learn-group" style="--pc:${color}"><div class="learn-name"><i class="swatch"></i>${name}</div><ul>${links.map(([label, path, src]) =>
+                `<li><a href="${path.startsWith('http') ? path : IP + path}" target="_blank" rel="noopener noreferrer">${label}</a>${src ? ` <span class="learn-src">${src}</span>` : ''}</li>`).join('')}</ul></div>`).join('');
 
+        // ── Load ────────────────────────────────────────────────────────────
         async function loadScans() {
             const ts = Date.now();
             const load = async f => {
@@ -461,77 +591,21 @@
             // A daily (--quick) scan carries full rescored rows; use it only if it's newer and the same model.
             const useDaily = daily && weekly && daily.model_version === weekly.model_version
                 && daily.generated_at > weekly.generated_at;
-            const data = useDaily ? daily : weekly;
-            if (!data) return;
+            DATA = useDaily ? daily : weekly;
+            if (!DATA) return;
+            rows = DATA.results;
 
-            W = data.weights;
-            currentRows = data.results;
-            renderPillars();
-
-            const when = new Date(data.generated_at).toLocaleDateString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
+            const when = new Date(DATA.generated_at).toLocaleDateString('bg-BG', { day: 'numeric', month: 'long', year: 'numeric' });
             document.getElementById('archive-notice').textContent =
                 `Архив. Скенерът не се обновява автоматично. Последно сканиране: ${when}`;
-            document.getElementById('pipe-universe').textContent = `${data.universe_size} large US companies`;
-            document.getElementById('badge-scan').innerHTML =
-                `<span class="scan-badge weekly"><span class="dot"></span>${useDaily ? 'Price refresh' : 'Full scan'}: ${fmtDate(data.generated_at)}</span>`;
-            document.getElementById('meta-universe').textContent = data.universe_size;
-            document.getElementById('meta-count').textContent = currentRows.length;
-            document.getElementById('meta-bar').style.display = '';
+            document.querySelectorAll('.js-mos').forEach(el => el.textContent = mosLabel());
+            document.getElementById('pipe-universe').textContent = `${DATA.universe_size} large, established US companies`;
 
+            renderSummary();
             render();
-            renderFineprint(data);
+            renderHow();
+            renderFineprint();
         }
-
-
-        // ── Learn more links (Investopedia) ─────────────────────────────────
-        const IP = 'https://www.investopedia.com/terms/';
-        const LEARN = [
-            { name: 'The idea', color: null, links: [
-                ['Value investing', 'v/valueinvesting.asp'],
-                ['Value trap', 'v/valuetrap.asp'],
-                ['Enterprise value (EV)', 'e/enterprisevalue.asp'],
-                ['Free cash flow', 'f/freecashflow.asp'],
-            ] },
-            { key: 'value', links: [
-                ['Earnings yield', 'e/earningsyield.asp'],
-                ['Free cash flow yield', 'f/freecashflowyield.asp'],
-                ['Discounted cash flow (DCF)', 'd/dcf.asp'],
-                ['Margin of safety', 'm/marginofsafety.asp'],
-                ['WACC (discount rate)', 'w/wacc.asp'],
-                ['Terminal value', 't/terminalvalue.asp'],
-                ['P/E ratio', 'p/price-earningsratio.asp'],
-                ['EV/EBITDA', 'e/ev-ebitda.asp'],
-                ['Price-to-book (P/B)', 'p/price-to-bookratio.asp'],
-            ] },
-            { key: 'quality', links: [
-                ['Return on invested capital (ROIC)', 'r/returnoninvestmentcapital.asp'],
-                ['Return on equity (ROE)', 'r/returnonequity.asp'],
-                ['Net debt to EBITDA', 'n/net-debt-to-ebitda-ratio.asp'],
-                ['Interest coverage ratio', 'i/interestcoverageratio.asp'],
-                ['Piotroski F-score', 'p/piotroski-score.asp'],
-            ] },
-            { key: 'returns', links: [
-                ['Shareholder yield', 'https://en.wikipedia.org/wiki/Shareholder_yield', 'Wikipedia'],
-                ['Dividend yield', 'd/dividendyield.asp'],
-                ['Share buybacks', 'b/buyback.asp'],
-                ['Dividend payout ratio', 'p/payoutratio.asp'],
-                ['Share dilution', 'd/dilution.asp'],
-            ] },
-            { key: 'trend', links: [
-                ['Momentum investing', 'm/momentum_investing.asp'],
-            ] },
-        ];
-
-        function renderLearn() {
-            document.getElementById('learn-grid').innerHTML = LEARN.map(g => {
-                const p = g.key ? PILLARS.find(x => x.key === g.key) : null;
-                const style = p ? ` style="--pc:${p.color}"` : ' style="--pc:181,160,138"';
-                const items = g.links.map(([label, path, source]) =>
-                    `<li><a href="${path.startsWith('http') ? path : IP + path}" target="_blank" rel="noopener noreferrer">${label}</a>${source ? ` <span class="learn-src">${source}</span>` : ''}</li>`).join('');
-                return `<div class="learn-group"${style}><div class="learn-name"><i class="swatch"></i>${p ? p.name : g.name}</div><ul>${items}</ul></div>`;
-            }).join('');
-        }
-        renderLearn();
 
         loadScans();
     </script>

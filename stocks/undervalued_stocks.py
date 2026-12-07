@@ -1,34 +1,40 @@
 #!/usr/bin/env python3
 """
-Undervalued US Stock Screener (model v2)
-========================================
-Value + quality + shareholder return. Dividends are no longer required:
-a company that returns cash through buybacks, or retains it, can score fully.
+Undervalued US Stock Screener (model v3 — value investing)
+==========================================================
+Goal: find companies trading well below what they are worth, without
+buying value traps. Dividends are not required.
 
-Scoring model weights (sum to 1.0):
-  Value (55%)
-    - Earnings yield (EBIT / EV)            15%
-    - FCF yield (3y avg FCF / EV)            15%
-    - DCF margin of safety                   10%
-    - P/E vs sector                          10%
-    - EV/EBITDA vs sector (P/B for fin/REIT)  5%
-  Quality (25%)
-    - Return on capital (ROIC; ROE for fin)  10%
-    - Balance sheet (net debt/EBITDA, interest cover, vs sector)  8%
-    - Piotroski F-score                       7%
-  Shareholder return (15%)
-    - Shareholder yield (dividend + net buyback)  10%
-    - Payout safety (non-payers score 1.0)         5%
-  Trend (5%)
-    - 12-1 month price momentum               5%
+1. Universe filter
+     Market cap ≥ $1B, listed ≥ 10 years.
 
-Scoring method:
-  Each metric is turned into a 0-1 percentile rank across the universe
-  (or within the sector for P/E, EV/EBITDA, P/B and balance sheet).
-  Metrics that do not apply (EV/FCF/DCF/leverage for banks and insurers)
-  are left out and the remaining weights rescaled. Metrics that should
-  exist but are missing score 0, so missing data never helps a stock.
-  Companies listed for under MIN_LISTED_YEARS are filtered out.
+2. Fair value per share — three independent estimates, take the median
+     Operating companies:
+       - DCF               3y avg FCF grown at its own (capped) rate, 5y + terminal, minus net debt
+       - Earnings power    3y avg after-tax EBIT ÷ WACC, minus net debt (no growth: the floor)
+       - Sector multiple   sector median EV/EBIT × 3y avg EBIT, minus net debt
+     Banks / insurers (no EBIT):
+       - Justified P/B     book × (ROE − g) ÷ (cost of equity − g)
+       - Sector P/E        median P/E of financials × EPS
+   Margin of safety = (fair value − price) ÷ fair value.
+
+3. Valuation label
+     Undervalued   MoS ≥ 30% and at least 2 methods value it above the price
+     Fair          0 ≤ MoS < 30% (or methods disagree)
+     Overvalued    MoS < 0
+
+4. Safety checks (all must pass, else the stock is flagged "risky")
+     - Positive 3-year average earnings and free cash flow
+     - Piotroski F-score ≥ 5/9
+     - Interest cover ≥ 3× or net debt ≤ 3× EBITDA (6×/2× for utilities and REITs)
+     - Net share issuance under 2% a year
+     - Price not down more than 40% over 12 months (falling knife)
+
+5. Ranking
+     Undervalued & safe first, then undervalued but risky, then the rest;
+     each group sorted by margin of safety.
+   A 0–100 business grade (quality + shareholder return percentiles) is
+   shown alongside as supporting evidence.
 
 Runs:
   Full scan (statements + prices, slow):
@@ -42,6 +48,7 @@ import datetime
 import json
 import math
 import os
+import statistics
 import sys
 import time
 import warnings
@@ -57,7 +64,7 @@ try:
 except ImportError as e:
     sys.exit(f"Missing dependency: {e}. Run: pip3 install yfinance pandas numpy tabulate")
 
-MODEL_VERSION = 2
+MODEL_VERSION = 3
 
 # ── Configuration ────────────────────────────────────────────────────────────
 
@@ -91,39 +98,42 @@ TICKER_UNIVERSE = [
     "VZ","T","CMCSA","DIS","NFLX","CHTR","TMUS","LUMN",
 ]
 
-# DCF assumptions
+# Valuation
 WACC = 0.09
 TERMINAL_GROWTH = 0.025
 FCF_GROWTH_YEARS = 5
 FCF_GROWTH_MIN, FCF_GROWTH_MAX, FCF_GROWTH_DEFAULT = -0.05, 0.12, 0.03
+COST_OF_EQUITY = 0.10     # banks / insurers
+BANK_GROWTH = 0.03
+ROE_CAP = 0.25            # don't let one great year make a bank look priceless
+MOS_THRESHOLD = 0.30      # margin of safety needed to call a stock undervalued
+MIN_METHODS_AGREE = 2
 
+# Safety checks
+MIN_FSCORE_RATIO = 5 / 9
+MIN_INTEREST_COVER, MAX_NET_DEBT_EBITDA = 3.0, 3.0
+HEAVY_DEBT_SECTORS = {"Utilities", "Real Estate"}       # debt-funded by design
+MIN_INTEREST_COVER_HEAVY, MAX_NET_DEBT_EBITDA_HEAVY = 2.0, 6.0
+MAX_DILUTION = -0.02          # net buyback yield floor (−2%/yr = issuing shares)
+MIN_RETURN_12M = -0.40        # falling knife
+EXPECTED_GROWTH_RANGE = (0.0, 0.08)
+
+# Universe filter
 MIN_MARKET_CAP = 1e9
 MIN_LISTED_YEARS = 10
-SECTOR_MIN_PEERS = 4   # below this, sector-relative metrics fall back to universe rank
+SECTOR_MIN_PEERS = 4   # below this, sector comparisons fall back to the whole universe
 
-WEIGHTS = {
-    "earnings_yield":    0.15,
-    "fcf_yield":         0.15,
-    "dcf_margin":        0.10,
-    "pe_relative":       0.10,
-    "multiple_relative": 0.05,
-    "return_on_capital": 0.10,
-    "balance_sheet":     0.08,
-    "fscore":            0.07,
-    "shareholder_yield": 0.10,
-    "payout_safety":     0.05,
-    "momentum":          0.05,
-}
-GROUPS = {
+# Supporting evidence: percentile metrics (used for cell tints) and the business grade
+EVIDENCE = {
     "value":   ["earnings_yield", "fcf_yield", "dcf_margin", "pe_relative", "multiple_relative"],
     "quality": ["return_on_capital", "balance_sheet", "fscore"],
     "returns": ["shareholder_yield", "payout_safety"],
-    "trend":   ["momentum"],
 }
-# Metrics that don't apply to banks/insurers (no EBIT, debt is their raw material)
+GRADE_WEIGHTS = {
+    "return_on_capital": 0.10, "balance_sheet": 0.08, "fscore": 0.07,
+    "shareholder_yield": 0.10, "payout_safety": 0.05,
+}
 FINANCIAL_NA = {"earnings_yield", "fcf_yield", "dcf_margin", "balance_sheet"}
-
-assert abs(sum(WEIGHTS.values()) - 1.0) < 1e-9
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -161,8 +171,12 @@ def mean(xs):
     return sum(xs) / len(xs) if xs else None
 
 
-def clip01(x):
-    return max(0.0, min(1.0, x))
+def clip(x, lo, hi):
+    return max(lo, min(hi, x))
+
+
+def isna(v):
+    return v is None or (isinstance(v, float) and math.isnan(v))
 
 
 def retry(fn, tries=3):
@@ -218,6 +232,8 @@ def fetch_fundamentals(tk):
     inc, bal, cf = tk.financials, tk.balance_sheet, tk.cashflow
 
     ebit = stmt_at(inc, 0, "EBIT", "Operating Income")
+    ebit_avg3 = mean(stmt_series(inc, "EBIT", "Operating Income")[:3])
+    ni_avg3 = mean(stmt_series(inc, "Net Income")[:3])
     tax = stmt_at(inc, 0, "Tax Rate For Calcs")
     tax = min(max(tax, 0.0), 0.35) if tax is not None else 0.21
     interest = stmt_at(inc, 0, "Interest Expense", "Interest Expense Non Operating")
@@ -228,7 +244,7 @@ def fetch_fundamentals(tk):
     fcf_growth = FCF_GROWTH_DEFAULT
     if len(fcf_hist) >= 3 and fcf_hist[0] > 0 and fcf_hist[-1] > 0:
         cagr = (fcf_hist[0] / fcf_hist[-1]) ** (1 / (len(fcf_hist) - 1)) - 1
-        fcf_growth = min(max(cagr, FCF_GROWTH_MIN), FCF_GROWTH_MAX)
+        fcf_growth = clip(cagr, FCF_GROWTH_MIN, FCF_GROWTH_MAX)
 
     divs_paid = mean([abs(x) for x in stmt_series(cf, "Cash Dividends Paid")[:3]])
     repurchase = stmt_series(cf, "Repurchase Of Capital Stock")[:3]
@@ -242,6 +258,8 @@ def fetch_fundamentals(tk):
     return {
         "has_ebit": ebit is not None,
         "ebit": ebit,
+        "ebit_avg3": ebit_avg3,
+        "net_income_avg3": ni_avg3,
         "tax_rate": tax,
         "interest_expense": abs(interest) if interest is not None else None,
         "invested_capital": invested,
@@ -260,12 +278,13 @@ def fetch_market(tk):
     info = tk.info or {}
     price = num(info.get("currentPrice")) or num(info.get("regularMarketPrice")) or num(info.get("previousClose"))
 
-    momentum = None
+    momentum = return_12m = None
     hist = tk.history(period="13mo", auto_adjust=True)
     if hist is not None and len(hist) > 230:
         close = hist["Close"]
         start = close[close.index >= close.index[-1] - pd.Timedelta(days=365)].iloc[0]
-        momentum = float(close.iloc[-22] / start - 1)  # 12-1 month: skip the last month
+        momentum = float(close.iloc[-22] / start - 1)   # 12-1 month: skip the last month
+        return_12m = float(close.iloc[-1] / start - 1)
 
     first_trade = num(info.get("firstTradeDateMilliseconds"))
     listed_years = None
@@ -289,11 +308,14 @@ def fetch_market(tk):
         "shares": num(info.get("sharesOutstanding")),
         "pe": num(info.get("trailingPE")) or num(info.get("forwardPE")),
         "pb": num(info.get("priceToBook")),
+        "eps": num(info.get("trailingEps")),
+        "book_ps": num(info.get("bookValue")),
         "roe": num(info.get("returnOnEquity")),
         "payout_ratio": num(info.get("payoutRatio")),
         "div_yield": (div_rate / price) if price else 0.0,
         "listed_years": listed_years,
         "momentum": momentum,
+        "return_12m": return_12m,
     }
 
 
@@ -325,11 +347,11 @@ def analyse_ticker(symbol, fundamentals=None):
         return None, f"fetch error: {e}"
 
     is_fin = m["sector"] == "Financial Services" and not f["has_ebit"]
-    uses_pb = is_fin or m["sector"] == "Real Estate"
     mc, price = m["market_cap"], m["price"]
     net_debt = m["total_debt"] - m["total_cash"]
     ev = m["ev"] or (mc + net_debt)
     ebitda = m["ebitda_ttm"]
+    ebit_n = f["ebit_avg3"]          # normalised (3y average) EBIT
 
     r = {
         "symbol": symbol,
@@ -345,8 +367,8 @@ def analyse_ticker(symbol, fundamentals=None):
         "ev_ebitda": None,
         "earnings_yield": None,
         "fcf_yield": None,
-        "intrinsic_dcf": None,
-        "margin_of_safety": None,
+        "fv_dcf": None,
+        "dcf_margin": None,
         "fcf_growth": f["fcf_growth"],
         "return_on_capital": None,
         "net_debt_ebitda": None,
@@ -359,26 +381,25 @@ def analyse_ticker(symbol, fundamentals=None):
         "div_coverage": None,
         "payout_safety": None,
         "momentum": m["momentum"],
+        "return_12m": m["return_12m"],
+        # inputs for fair value (used in score())
+        "_ev": ev, "_net_debt": net_debt, "_shares": m["shares"], "_ebit_n": ebit_n,
+        "_eps": m["eps"], "_book_ps": m["book_ps"], "_roe": m["roe"],
+        "_uses_pb": is_fin or m["sector"] == "Real Estate",
     }
 
     if not is_fin:
         if ev and ev > 0:
-            if f["ebit"] is not None:
-                r["earnings_yield"] = f["ebit"] / ev
+            if ebit_n is not None:
+                r["earnings_yield"] = ebit_n / ev
             if f["fcf_avg3"] is not None:
                 r["fcf_yield"] = f["fcf_avg3"] / ev
             if ebitda and ebitda > 0:
                 r["ev_ebitda"] = ev / ebitda
         if f["fcf_avg3"] is not None and m["shares"]:
-            if f["fcf_avg3"] > 0:
-                iv = dcf_per_share(f["fcf_avg3"], f["fcf_growth"], net_debt, m["shares"])
-                if iv > 0:
-                    r["intrinsic_dcf"] = round(iv, 2)
-                    r["margin_of_safety"] = max((iv - price) / iv, -1.0)
-                else:
-                    r["margin_of_safety"] = -1.0   # debt exceeds value of cash flows
-            else:
-                r["margin_of_safety"] = -1.0       # burning cash
+            iv = dcf_per_share(f["fcf_avg3"], f["fcf_growth"], net_debt, m["shares"]) if f["fcf_avg3"] > 0 else 0.0
+            r["fv_dcf"] = max(iv, 0.0)
+            r["dcf_margin"] = max((iv - price) / iv, -1.0) if iv > 0 else -1.0
         if f["ebit"] is not None and f["invested_capital"] and f["invested_capital"] > 0:
             r["return_on_capital"] = f["ebit"] * (1 - f["tax_rate"]) / f["invested_capital"]
         if ebitda and ebitda > 0:
@@ -399,16 +420,15 @@ def analyse_ticker(symbol, fundamentals=None):
     elif not is_fin and f["fcf_avg3"] is not None:
         cov = f["fcf_avg3"] / f["dividends_paid_avg3"]
         r["div_coverage"] = cov
-        r["payout_safety"] = clip01((cov - 0.5) / 1.5)               # 0.5x → 0, 2x+ → 1
+        r["payout_safety"] = clip((cov - 0.5) / 1.5, 0.0, 1.0)            # 0.5x → 0, 2x+ → 1
     elif m["payout_ratio"] is not None:
-        r["payout_safety"] = clip01((1.0 - m["payout_ratio"]) / 0.6)  # ≤40% → 1, 100% → 0
+        r["payout_safety"] = clip((1.0 - m["payout_ratio"]) / 0.6, 0.0, 1.0)  # ≤40% → 1, 100% → 0
 
-    r["_uses_pb"] = uses_pb
     r["fundamentals"] = f
     return r, None
 
 
-# ── Scoring ──────────────────────────────────────────────────────────────────
+# ── Fair value, safety, ranking ──────────────────────────────────────────────
 
 def pct_rank(df, col, higher_better=True, by_sector=False):
     s = pd.to_numeric(df[col], errors="coerce")
@@ -422,75 +442,218 @@ def pct_rank(df, col, higher_better=True, by_sector=False):
     return sector.where(peers >= SECTOR_MIN_PEERS, overall)
 
 
+def peer_median(df, values, mask):
+    """Function sector -> median of `values` among rows in `mask` (sector, else universe)."""
+    v = pd.Series(values, index=df.index)[mask].dropna()
+    overall = v.median() if len(v) else None
+    by_sector = v.groupby(df.loc[v.index, "sector"]).agg(["median", "count"])
+    def get(sector):
+        if sector in by_sector.index and by_sector.at[sector, "count"] >= SECTOR_MIN_PEERS:
+            return float(by_sector.at[sector, "median"])
+        return overall
+    return get
+
+
+def fair_values(df):
+    """Attach fair-value estimates, margin of safety and valuation label to each row."""
+    nonfin = ~df["is_financial"].astype(bool)
+    ev_ebit = [r["_ev"] / r["_ebit_n"] if (not r["is_financial"] and r["_ebit_n"] and r["_ebit_n"] > 0
+                                           and r["_ev"] and r["_ev"] > 0) else None
+               for _, r in df.iterrows()]
+    med_ev_ebit = peer_median(df, ev_ebit, nonfin)
+    fin_pe = [r["pe"] if r["is_financial"] else None for _, r in df.iterrows()]
+    fin_pe_vals = [x for x in fin_pe if not isna(x)]
+    med_fin_pe = statistics.median(fin_pe_vals) if fin_pe_vals else None
+
+    out = {k: [] for k in ["fair_values", "fair_value", "margin_of_safety", "upside",
+                           "methods_agree", "methods_total", "valuation", "sector_ev_ebit"]}
+    for _, r in df.iterrows():
+        price, shares, nd = r["price"], r["_shares"], r["_net_debt"]
+        methods = []
+        if not r["is_financial"]:
+            if not isna(r["fv_dcf"]):
+                methods.append(("DCF", r["fv_dcf"]))
+            ebit_n = r["_ebit_n"]
+            if not isna(ebit_n) and shares:
+                epv = (ebit_n * (1 - r["fundamentals"]["tax_rate"]) / WACC - nd) / shares if ebit_n > 0 else 0.0
+                methods.append(("Earnings power", max(epv, 0.0)))
+                mult = med_ev_ebit(r["sector"])
+                if mult:
+                    mv = (mult * ebit_n - nd) / shares if ebit_n > 0 else 0.0
+                    methods.append(("Sector multiple", max(mv, 0.0)))
+            out["sector_ev_ebit"].append(med_ev_ebit(r["sector"]))
+        else:
+            book, roe, eps = r["_book_ps"], r["_roe"], r["_eps"]
+            if not isna(book) and not isna(roe):
+                roe_c = min(roe, ROE_CAP)
+                pbv = book * (roe_c - BANK_GROWTH) / (COST_OF_EQUITY - BANK_GROWTH)
+                methods.append(("Justified P/B", max(pbv, 0.0)))
+            if not isna(eps) and med_fin_pe:
+                methods.append(("Sector P/E", max(eps, 0.0) * med_fin_pe))
+            out["sector_ev_ebit"].append(None)
+
+        vals = [v for _, v in methods]
+        fv = statistics.median(vals) if vals else None
+        agree = sum(v > price for v in vals)
+        if fv and fv > 0:
+            mos = max((fv - price) / fv, -1.0)   # cap: −100% = "far above fair value"
+            upside = fv / price - 1
+        else:
+            mos = upside = None
+        if mos is not None and mos >= MOS_THRESHOLD and agree >= MIN_METHODS_AGREE:
+            label = "undervalued"
+        elif mos is not None and mos >= 0:
+            label = "fair"
+        else:
+            label = "overvalued"
+
+        out["fair_values"].append([{"method": n, "value": round(v, 2)} for n, v in methods])
+        out["fair_value"].append(fv)
+        out["margin_of_safety"].append(mos)
+        out["upside"].append(upside)
+        out["methods_agree"].append(agree)
+        out["methods_total"].append(len(methods))
+        out["valuation"].append(label)
+    for k, v in out.items():
+        df[k] = v
+    return df
+
+
+def safety_checks(r):
+    """The five safety checks: list of {check, ok, note}. note explains a failure."""
+    f = r["fundamentals"]
+    checks = []
+
+    if r["is_financial"]:
+        ok = not isna(f["net_income_avg3"]) and f["net_income_avg3"] > 0
+        checks.append({"check": "profitable", "ok": ok, "note": None if ok else "Lost money over the last 3 years"})
+    else:
+        prof = not isna(f["net_income_avg3"]) and f["net_income_avg3"] > 0 and not isna(f["ebit_avg3"]) and f["ebit_avg3"] > 0
+        cash = not isna(f["fcf_avg3"]) and f["fcf_avg3"] > 0
+        note = None if prof and cash else ("Not reliably profitable" if not prof else "Burns more cash than it makes")
+        checks.append({"check": "profitable", "ok": prof and cash, "note": note})
+
+    if isna(r["fscore"]):
+        checks.append({"check": "fscore", "ok": False, "note": "Not enough data to check financial health"})
+    else:
+        ok = r["fscore"] / r["fscore_max"] >= MIN_FSCORE_RATIO - 1e-9
+        checks.append({"check": "fscore", "ok": ok,
+                       "note": None if ok else f"Weakening finances (F-score {int(r['fscore'])}/{int(r['fscore_max'])})"})
+
+    if r["is_financial"]:
+        checks.append({"check": "debt", "ok": True, "note": None, "skipped": True})
+    else:
+        heavy = r["sector"] in HEAVY_DEBT_SECTORS
+        cov_min = MIN_INTEREST_COVER_HEAVY if heavy else MIN_INTEREST_COVER
+        nd_max = MAX_NET_DEBT_EBITDA_HEAVY if heavy else MAX_NET_DEBT_EBITDA
+        cov, nd = r["interest_coverage"], r["net_debt_ebitda"]
+        ok = (not isna(cov) and cov >= cov_min) or (not isna(nd) and nd <= nd_max)
+        parts = []
+        if not isna(nd):
+            parts.append(f"debt {nd:.1f}× yearly profit")
+        if not isna(cov):
+            parts.append(f"interest covered {cov:.1f}×")
+        checks.append({"check": "debt", "ok": ok,
+                       "note": None if ok else "Heavy debt" + (f" ({', '.join(parts)})" if parts else "")})
+
+    by = r["buyback_yield"]
+    ok = isna(by) or by >= MAX_DILUTION
+    checks.append({"check": "dilution", "ok": ok,
+                   "note": None if ok else f"Keeps issuing new shares ({-by * 100:.1f}% a year)"})
+
+    r12 = r["return_12m"]
+    ok = isna(r12) or r12 >= MIN_RETURN_12M
+    checks.append({"check": "falling", "ok": ok,
+                   "note": None if ok else f"Price crashing ({r12 * 100:.0f}% in 12 months)"})
+    return checks
+
+
 def score(df):
+    # Percentile evidence (cell tints) — not used for ranking
     sub = pd.DataFrame(index=df.index)
     sub["earnings_yield"] = pct_rank(df, "earnings_yield")
     sub["fcf_yield"] = pct_rank(df, "fcf_yield")
-    sub["dcf_margin"] = pct_rank(df, "margin_of_safety")
+    sub["dcf_margin"] = pct_rank(df, "dcf_margin")
     sub["pe_relative"] = pct_rank(df, "pe", higher_better=False, by_sector=True)
-
     df["_multiple"] = [r["pb"] if r["_uses_pb"] else r["ev_ebitda"] for _, r in df.iterrows()]
     sub["multiple_relative"] = pct_rank(df, "_multiple", higher_better=False, by_sector=True)
-
     sub["return_on_capital"] = pct_rank(df, "return_on_capital")
     lev = pct_rank(df, "net_debt_ebitda", higher_better=False, by_sector=True)
     cov = pct_rank(df, "interest_coverage", by_sector=True)
     sub["balance_sheet"] = pd.concat([lev, cov], axis=1).mean(axis=1, skipna=True)
     sub["fscore"] = pd.to_numeric(df["fscore"], errors="coerce") / df["fscore_max"].replace(0, np.nan)
-
     sub["shareholder_yield"] = pct_rank(df, "shareholder_yield")
     sub["payout_safety"] = pd.to_numeric(df["payout_safety"], errors="coerce")
     sub["momentum"] = pct_rank(df, "momentum")
 
-    def weighted(i, metrics):
+    def weighted(i, keys, weights=None):
         fin = bool(df.at[i, "is_financial"])
-        total, den = 0.0, 0.0
-        for k in metrics:
+        total = den = 0.0
+        for k in keys:
             if fin and k in FINANCIAL_NA:
                 continue
+            w = (weights or {}).get(k, 1.0)
             v = sub.at[i, k]
-            total += WEIGHTS[k] * (0.0 if pd.isna(v) else float(v))
-            den += WEIGHTS[k]
-        return round(total / den, 4) if den else None
+            total += w * (0.0 if pd.isna(v) else float(v))
+            den += w
+        return round(total / den, 3) if den else None
 
-    df["score"] = [weighted(i, WEIGHTS) for i in df.index]
-    for g, metrics in GROUPS.items():
-        df[f"{g}_score"] = [weighted(i, metrics) for i in df.index]
+    df["grade"] = [weighted(i, GRADE_WEIGHTS, GRADE_WEIGHTS) for i in df.index]
+    for g, keys in EVIDENCE.items():
+        df[f"{g}_score"] = [weighted(i, keys) for i in df.index]
     df["sub_scores"] = [
         {k: (None if (df.at[i, "is_financial"] and k in FINANCIAL_NA) or pd.isna(sub.at[i, k])
-             else round(float(sub.at[i, k]), 3)) for k in WEIGHTS}
+             else round(float(sub.at[i, k]), 3)) for k in sub.columns}
         for i in df.index
     ]
-    return df.sort_values("score", ascending=False).reset_index(drop=True)
 
-
-def _na(v):
-    return v is None or (isinstance(v, float) and math.isnan(v))
+    # Fair value, safety, tiers
+    df = fair_values(df)
+    df["checks"] = [safety_checks(r) for _, r in df.iterrows()]
+    df["risks"] = [[c["note"] for c in cs if not c["ok"]] for cs in df["checks"]]
+    df["safe"] = [not x for x in df["risks"]]
+    df["tier"] = [0 if v == "undervalued" and s else 1 if v == "undervalued" else 2
+                  for v, s in zip(df["valuation"], df["safe"])]
+    lo, hi = EXPECTED_GROWTH_RANGE
+    df["expected_return"] = [
+        None if isna(r["shareholder_yield"]) else
+        r["shareholder_yield"] + (BANK_GROWTH if r["is_financial"] else clip(r["fcf_growth"], lo, hi))
+        for _, r in df.iterrows()
+    ]
+    df["_sort_mos"] = [-9.0 if isna(x) else x for x in df["margin_of_safety"]]
+    return df.sort_values(["tier", "_sort_mos"], ascending=[True, False]).reset_index(drop=True)
 
 
 def to_output_rows(df):
-    pct = lambda v, d=2: None if _na(v) else round(float(v) * 100, d)
-    rnd = lambda v, d=2: None if _na(v) else round(float(v), d)
+    pct = lambda v, d=1: None if isna(v) else round(float(v) * 100, d)
+    rnd = lambda v, d=2: None if isna(v) else round(float(v), d)
     rows = []
     for _, r in df.iterrows():
         rows.append({
             "symbol": r["symbol"], "name": r["name"], "sector": r["sector"], "industry": r["industry"],
             "is_financial": bool(r["is_financial"]),
             "price": r["price"], "market_cap_b": r["market_cap_b"],
-            "listed_years": None if _na(r["listed_years"]) else int(r["listed_years"]),
+            "listed_years": None if isna(r["listed_years"]) else int(r["listed_years"]),
+            # valuation
+            "tier": int(r["tier"]), "valuation": r["valuation"], "safe": bool(r["safe"]), "risks": r["risks"], "checks": r["checks"],
+            "fair_value": rnd(r["fair_value"]), "fair_values": r["fair_values"],
+            "margin_of_safety": pct(r["margin_of_safety"]), "upside_pct": pct(r["upside"]),
+            "methods_agree": int(r["methods_agree"]), "methods_total": int(r["methods_total"]),
+            "expected_return_pct": pct(r["expected_return"]),
+            "sector_ev_ebit": rnd(r["sector_ev_ebit"], 1),
+            # evidence
             "pe": rnd(r["pe"], 1), "pb": rnd(r["pb"]), "ev_ebitda": rnd(r["ev_ebitda"], 1),
-            "earnings_yield_pct": pct(r["earnings_yield"]), "fcf_yield_pct": pct(r["fcf_yield"]),
-            "intrinsic_dcf": rnd(r["intrinsic_dcf"]), "margin_of_safety": pct(r["margin_of_safety"]),
-            "fcf_growth_pct": pct(r["fcf_growth"], 1),
-            "return_on_capital_pct": pct(r["return_on_capital"], 1),
+            "earnings_yield_pct": pct(r["earnings_yield"], 2), "fcf_yield_pct": pct(r["fcf_yield"], 2),
+            "dcf_margin_pct": pct(r["dcf_margin"]), "fcf_growth_pct": pct(r["fcf_growth"]),
+            "return_on_capital_pct": pct(r["return_on_capital"]),
             "net_debt_ebitda": rnd(r["net_debt_ebitda"]), "interest_coverage": rnd(r["interest_coverage"], 1),
-            "fscore": None if _na(r["fscore"]) else int(r["fscore"]), "fscore_max": int(r["fscore_max"]),
-            "div_yield_pct": pct(r["div_yield"]), "buyback_yield_pct": pct(r["buyback_yield"]),
-            "shareholder_yield_pct": pct(r["shareholder_yield"]), "div_coverage": rnd(r["div_coverage"]),
-            "momentum_pct": pct(r["momentum"], 1),
+            "fscore": None if isna(r["fscore"]) else int(r["fscore"]), "fscore_max": int(r["fscore_max"]),
+            "div_yield_pct": pct(r["div_yield"], 2), "buyback_yield_pct": pct(r["buyback_yield"], 2),
+            "shareholder_yield_pct": pct(r["shareholder_yield"], 2), "div_coverage": rnd(r["div_coverage"]),
+            "momentum_pct": pct(r["momentum"]), "return_12m_pct": pct(r["return_12m"]),
             "value_score": r["value_score"], "quality_score": r["quality_score"],
-            "returns_score": r["returns_score"], "trend_score": r["trend_score"],
-            "sub_scores": r["sub_scores"], "score": r["score"],
+            "returns_score": r["returns_score"], "grade": r["grade"],
+            "sub_scores": r["sub_scores"],
             "fundamentals": r["fundamentals"],
         })
     return rows
@@ -500,12 +663,12 @@ def to_output_rows(df):
 
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
-    p = argparse.ArgumentParser(description="Undervalued US Stock Screener (model v2)")
+    p = argparse.ArgumentParser(description="Undervalued US Stock Screener (model v3)")
     p.add_argument("--quick", action="store_true",
                    help="Refresh prices only; reuse fundamentals from --base")
     p.add_argument("--base", default=os.path.join(here, "data", "weekly.json"),
                    help="Full-scan JSON to take fundamentals from in --quick mode")
-    p.add_argument("--top", type=int, default=15)
+    p.add_argument("--top", type=int, default=30)
     p.add_argument("--universe", nargs="+", help="Override ticker universe")
     p.add_argument("--output", help="Save full results to JSON (e.g. data/weekly.json)")
     p.add_argument("--workers", type=int, default=4)
@@ -548,19 +711,21 @@ def main():
     df = score(pd.DataFrame(rows))
     out_rows = to_output_rows(df)
 
+    tier_name = {0: "UNDERVALUED", 1: "RISKY", 2: ""}
     def f(v, fmt, mul=1):
-        return "—" if _na(v) else format(float(v) * mul, fmt)
-    table = [[i + 1, r["symbol"], r["name"][:22], r["sector"][:16],
-              f(r["margin_of_safety"], ".0f", 100), f(r["earnings_yield"], ".1f", 100),
-              f(r["fcf_yield"], ".1f", 100), f(r["pe"], ".1f"),
-              f(r["return_on_capital"], ".0f", 100),
-              "—" if _na(r["fscore"]) else f"{int(r['fscore'])}/{int(r['fscore_max'])}",
-              f(r["div_yield"], ".1f", 100), f(r["shareholder_yield"], ".1f", 100),
-              f"{r['score']:.3f}"] for i, (_, r) in enumerate(df.head(args.top).iterrows())]
-    print(tabulate(table, headers=["#", "Sym", "Name", "Sector", "MoS%", "EY%", "FCF%", "P/E",
-                                   "ROIC%", "F", "Div%", "ShY%", "Score"], tablefmt="rounded_outline"))
+        return "—" if isna(v) else format(float(v) * mul, fmt)
+    table = [[i + 1, r["symbol"], r["name"][:22], tier_name[r["tier"]], f(r["price"], ".2f"),
+              f(r["fair_value"], ".2f"), f(r["margin_of_safety"], ".0f", 100),
+              f"{r['methods_agree']}/{r['methods_total']}", f(r["grade"], ".0f", 100),
+              "; ".join(r["risks"])[:48]]
+             for i, (_, r) in enumerate(df.head(args.top).iterrows())]
+    print(tabulate(table, headers=["#", "Sym", "Name", "Tier", "Price", "Fair", "MoS%", "Agree",
+                                   "Grade", "Risks"], tablefmt="rounded_outline"))
+    counts = df["tier"].value_counts().to_dict()
+    print(f"\n  Undervalued & safe: {counts.get(0, 0)}  |  Undervalued but risky: {counts.get(1, 0)}  |  "
+          f"Not undervalued: {counts.get(2, 0)}")
     if skipped:
-        print("\n  Skipped: " + ", ".join(f"{s['symbol']} ({s['reason']})" for s in skipped))
+        print("  Skipped: " + ", ".join(f"{s['symbol']} ({s['reason']})" for s in skipped))
 
     if args.output:
         os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
@@ -569,16 +734,27 @@ def main():
             "model_version": MODEL_VERSION,
             "run_type": "daily" if args.quick else "weekly",
             "universe_size": len(universe),
-            "weights": WEIGHTS,
-            "groups": GROUPS,
+            "grade_weights": GRADE_WEIGHTS,
+            "evidence": EVIDENCE,
             "model": {
+                "mos_threshold": MOS_THRESHOLD,
+                "min_methods_agree": MIN_METHODS_AGREE,
                 "wacc": WACC,
                 "terminal_growth": TERMINAL_GROWTH,
                 "fcf_growth_years": FCF_GROWTH_YEARS,
                 "fcf_growth_range": [FCF_GROWTH_MIN, FCF_GROWTH_MAX],
+                "cost_of_equity": COST_OF_EQUITY,
+                "bank_growth": BANK_GROWTH,
+                "min_fscore": "5/9",
+                "min_interest_cover": MIN_INTEREST_COVER,
+                "max_net_debt_ebitda": MAX_NET_DEBT_EBITDA,
+                "max_dilution": MAX_DILUTION,
+                "min_return_12m": MIN_RETURN_12M,
                 "min_listed_years": MIN_LISTED_YEARS,
                 "min_market_cap_b": MIN_MARKET_CAP / 1e9,
             },
+            "counts": {"undervalued_safe": counts.get(0, 0), "undervalued_risky": counts.get(1, 0),
+                       "not_undervalued": counts.get(2, 0)},
             "skipped": skipped,
             "results": out_rows,
         }
