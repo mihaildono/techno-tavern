@@ -226,7 +226,6 @@ function writeSitemap({ lastUpdated, digests, blogUpdated }) {
     { loc: "/politics/pp/", changefreq: "yearly", priority: "0.2" },
     { loc: "/politics/progresivna-bulgaria/", changefreq: "yearly", priority: "0.2" },
     { loc: "/politics/gerb/", changefreq: "yearly", priority: "0.2" },
-    { loc: "/stocks/", changefreq: "yearly", priority: "0.2" },
   ];
   const urls = pagesList
     .map((p) => `  <url>\n    <loc>${SITE}${p.loc}</loc>\n${p.lastmod ? `    <lastmod>${new Date(p.lastmod).toISOString()}</lastmod>\n` : ""}    <changefreq>${p.changefreq}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`)

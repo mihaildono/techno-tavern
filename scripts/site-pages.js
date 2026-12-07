@@ -159,12 +159,12 @@ ${body}
             <a href="/blog/">Блог</a>
             <a href="/feed.xml">RSS</a>
             <a href="https://masto.bg/@Technotavern" rel="me noopener" target="_blank">Mastodon</a>
+            <a href="https://mihaildono.github.io/bavni-pari/" target="_blank" rel="noopener">Акции ↗</a>
         </nav>
         <nav class="footer-group" aria-label="Архив">
             <h2>Архив</h2>
             <a href="/obzor/">Обзори</a>
             <a href="/politics/">Политика</a>
-            <a href="/stocks/">Акции</a>
         </nav>
     </footer>
 </body>

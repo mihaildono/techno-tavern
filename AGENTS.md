@@ -9,7 +9,8 @@ Techno Tavern (technotavern.com): a Bulgarian news aggregator. Static site on Gi
 | `index.html` | Homepage: evening digest + headline stream. Blocks between `<!--DIGEST:…-->`, `<!--FEED:…-->`, `<!--JSONLD:…-->` are generated. Never edit them by hand. |
 | `obzor/` | Generated. `/obzor/` = archive list, `/obzor/YYYY-MM-DD/` = one page per daily digest. |
 | `blog/` | Mastodon posts; `<!--POSTS:…-->` block is generated. |
-| `about/`, `politics/`, `stocks/` | Hand-written pages. Politics = editorial opinion; stocks = frozen archive. |
+| `about/`, `politics/` | Hand-written pages. Politics = editorial opinion. |
+| `stocks/` | Redirect only. The stock screener lives in the separate `bavni-pari` repo. |
 | `news/sources.json` | Feed list. Add a source here; no code change needed. |
 | `news/fetch-news.js` | Fetches feeds → `news/data/news.json` (live stream) + `news-24h.json` (24h window). |
 | `news/news-daily.js` | Evening digest helper: `digest`, `clean`, `links`, `archive`, `reset`, `discord`. |
