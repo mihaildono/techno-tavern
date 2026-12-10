@@ -1,9 +1,267 @@
 {
   "windowStart": "2026-12-09T16:30:49.406Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-09T22:00:07.606Z",
-  "totalItems": 97,
+  "lastUpdated": "2026-12-10T01:00:08.985Z",
+  "totalItems": 118,
   "items": [
+    {
+      "title": "MacGuineas Says US Is Nearing a Fiscal Tipping Point",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/macguineas-says-us-is-nearing-a-fiscal-tipping-point-video",
+      "pubDate": "2026-12-10T00:52:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Nvidia Says It May Owe Fines, Fed Signals More Hikes, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-10/nvidia-says-it-may-owe-fines-fed-signals-more-hikes-more",
+      "pubDate": "2026-12-10T00:52:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Fed Hikes as Warsh Signals Communication Changes",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/fed-hikes-as-warsh-signals-communication-changes-video",
+      "pubDate": "2026-12-10T00:49:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Sen. Daines: Nvidia Must ‘Tighten Up’ Its Governance",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/sen-daines-nvidia-must-tighten-up-its-governance-video",
+      "pubDate": "2026-12-10T00:48:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
+      "pubDate": "2026-12-10T00:44:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Trump lashes out at Fed after US interest rate hike",
+      "link": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-10T00:39:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Trump administration revokes US bar association's role accrediting law schools in escalating feud",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+      "pubDate": "2026-12-10T00:32:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "US House passes ban on government officials buying stocks",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5",
+      "pubDate": "2026-12-10T00:20:26.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "pubDate": "2026-12-10T00:10:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Естония забранява на руснаци и беларуси да купуват имоти в страната",
+      "link": "https://www.actualno.com/europe/estonija-zabranjava-na-rusnaci-i-belarusi-da-kupuvat-imoti-v-stranata-news_2672255.html",
+      "pubDate": "2026-12-09T23:58:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/cc71446add16344e7eef471251772bca_2672255_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+      "pubDate": "2026-12-09T23:57:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "US Congress backs more money for military, drops plan for closer Israel ties",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+      "pubDate": "2026-12-09T23:54:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "НАТО се подготвя за съвременна война: Започна мащабни учения с дронове в Румъния (ВИДЕО)",
+      "link": "https://www.actualno.com/balkani/nato-se-podgotvja-za-syvremenna-vojna-zapochna-mashtabni-uchenija-s-dronove-v-rumynija-video-news_2672254.html",
+      "pubDate": "2026-12-09T23:42:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/1f3ccbec02811a1334c069148ea87611_2672254_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "\"Неблагодарно изказване\": Рубио е недоволен от Зеленски, призова го да говори с признателност към САЩ",
+      "link": "https://www.actualno.com/america/neblagodarno-izkazvane-rubio-e-nedovolen-ot-zelenski-prizova-go-da-govori-s-priznatelnost-kym-sasht-news_2672252.html",
+      "pubDate": "2026-12-09T23:15:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/04c304fd85473829e0272782caf35a7e_2672252_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Пореден огнен инцидент: Голям пожар избухна в жилищен блок в центъра на София (ВИДЕО)",
+      "link": "https://www.actualno.com/crime/poreden-ognen-incident-goljam-pojar-izbuhna-v-jilishten-blok-v-centyra-na-sofija-video-news_2672253.html",
+      "pubDate": "2026-12-09T23:06:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/bc71bc9ad7391f6598d7e95a17d6fcd5_2672253_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "ООН: Броят на загиналите цивилни в Украйна бележи невиждан ръст",
+      "link": "https://www.actualno.com/europe/oon-brojat-na-zaginalite-civilni-v-ukrajna-beleji-nevijdan-ryst-news_2672251.html",
+      "pubDate": "2026-12-09T23:00:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/b15df809bfa493ebc5af2dedbc43b7ba_2672251_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "САЩ задържат приема на България в ОСИР заради спор с ЕС",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/10/4990308_sasht_zadurjat_priema_na_bulgariia_v_osir_zaradi_spor/?ref=rss",
+      "pubDate": "2026-12-09T22:58:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990309.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "pubDate": "2026-12-09T22:38:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "link": "https://crates.io/crates/zerostack-client-sdk",
+      "pubDate": "2026-12-09T22:15:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "pubDate": "2026-12-09T22:15:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
+    {
+      "title": "Nvidia 10Q",
+      "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "pubDate": "2026-12-09T22:07:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-10T01:00:08.985Z"
+    },
     {
       "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
       "link": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",

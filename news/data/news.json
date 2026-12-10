@@ -1,13 +1,250 @@
 {
   "items": [
     {
-      "title": "Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger",
-      "pubDate": "2026-12-09T21:54:34.000Z",
+      "title": "MacGuineas Says US Is Nearing a Fiscal Tipping Point",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/macguineas-says-us-is-nearing-a-fiscal-tipping-point-video",
+      "pubDate": "2026-12-10T00:52:27.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
         "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Nvidia Says It May Owe Fines, Fed Signals More Hikes, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-10/nvidia-says-it-may-owe-fines-fed-signals-more-hikes-more",
+      "pubDate": "2026-12-10T00:52:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Fed Hikes as Warsh Signals Communication Changes",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/fed-hikes-as-warsh-signals-communication-changes-video",
+      "pubDate": "2026-12-10T00:49:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Sen. Daines: Nvidia Must ‘Tighten Up’ Its Governance",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/sen-daines-nvidia-must-tighten-up-its-governance-video",
+      "pubDate": "2026-12-10T00:48:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-executive-charged-by-us-sold-underwear-before-nvidia-chips",
+      "pubDate": "2026-12-10T00:44:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trump lashes out at Fed after US interest rate hike",
+      "link": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-10T00:39:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trump administration revokes US bar association's role accrediting law schools in escalating feud",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcjZESFpUSjVmRzFuZ1Y2UlJUZ2tDekdUZkpORWJheW14ZHpXWGxzVDZ4R19kd2xYRnltU2xGX2lWck50bTRkQi1UaVU5MHA1Vl9wQmFLOGw2ZEN6N1hEWnd4WWw0UEc5VXhTM0JBb0lxV1R5c3VHdWduRk5PRWZCdl81RXI2MGh3NGNRRk53cHdzX3ZDTDg1OVdpeDRPUVFxZmx4SlZ4VW5mN0RrRDduSGtFd0dlcDA?oc=5",
+      "pubDate": "2026-12-10T00:32:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "US House passes ban on government officials buying stocks",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5",
+      "pubDate": "2026-12-10T00:20:26.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "pubDate": "2026-12-10T00:10:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Storm kills at least 12 in Paraguay, knocks out power across country",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5",
+      "pubDate": "2026-12-10T00:08:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Естония забранява на руснаци и беларуси да купуват имоти в страната",
+      "link": "https://www.actualno.com/europe/estonija-zabranjava-na-rusnaci-i-belarusi-da-kupuvat-imoti-v-stranata-news_2672255.html",
+      "pubDate": "2026-12-09T23:58:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/cc71446add16344e7eef471251772bca_2672255_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
+      "pubDate": "2026-12-09T23:57:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "US Congress backs more money for military, drops plan for closer Israel ties",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+      "pubDate": "2026-12-09T23:54:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "НАТО се подготвя за съвременна война: Започна мащабни учения с дронове в Румъния (ВИДЕО)",
+      "link": "https://www.actualno.com/balkani/nato-se-podgotvja-za-syvremenna-vojna-zapochna-mashtabni-uchenija-s-dronove-v-rumynija-video-news_2672254.html",
+      "pubDate": "2026-12-09T23:42:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/1f3ccbec02811a1334c069148ea87611_2672254_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "\"Неблагодарно изказване\": Рубио е недоволен от Зеленски, призова го да говори с признателност към САЩ",
+      "link": "https://www.actualno.com/america/neblagodarno-izkazvane-rubio-e-nedovolen-ot-zelenski-prizova-go-da-govori-s-priznatelnost-kym-sasht-news_2672252.html",
+      "pubDate": "2026-12-09T23:15:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/04c304fd85473829e0272782caf35a7e_2672252_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Пореден огнен инцидент: Голям пожар избухна в жилищен блок в центъра на София (ВИДЕО)",
+      "link": "https://www.actualno.com/crime/poreden-ognen-incident-goljam-pojar-izbuhna-v-jilishten-blok-v-centyra-na-sofija-video-news_2672253.html",
+      "pubDate": "2026-12-09T23:06:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/bc71bc9ad7391f6598d7e95a17d6fcd5_2672253_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "ООН: Броят на загиналите цивилни в Украйна бележи невиждан ръст",
+      "link": "https://www.actualno.com/europe/oon-brojat-na-zaginalite-civilni-v-ukrajna-beleji-nevijdan-ryst-news_2672251.html",
+      "pubDate": "2026-12-09T23:00:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/b15df809bfa493ebc5af2dedbc43b7ba_2672251_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "САЩ задържат приема на България в ОСИР заради спор с ЕС",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/10/4990308_sasht_zadurjat_priema_na_bulgariia_v_osir_zaradi_spor/?ref=rss",
+      "pubDate": "2026-12-09T22:58:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990309.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "pubDate": "2026-12-09T22:38:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Zerostack Client SDK – the Unix-like library for building agents",
+      "link": "https://crates.io/crates/zerostack-client-sdk",
+      "pubDate": "2026-12-09T22:15:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "link": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "pubDate": "2026-12-09T22:15:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Nvidia 10Q",
+      "link": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+      "pubDate": "2026-12-09T22:07:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
         "lang": "en"
       }
     },
@@ -24,50 +261,6 @@
       }
     },
     {
-      "title": "Australia’s Pension Funds Are Fretting Over Rates, Recession Risks in 2027",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-09/australia-s-pension-funds-are-fretting-over-rates-recession-risks-in-2027",
-      "pubDate": "2026-12-09T21:51:19.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "So Much For Trying to Influence the Fed",
-      "link": "https://www.bloomberg.com/opinion/newsletters/2026-12-09/so-much-for-trying-to-influence-the-fed",
-      "pubDate": "2026-12-09T21:51:01.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates",
-      "pubDate": "2026-12-09T21:48:24.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Nvidia Files Quarterly Report Before Final SEC Deadline",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
-      "pubDate": "2026-12-09T21:44:32.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Техническите преговори за мир в Украйна минават на ежеседмичен режим",
       "link": "https://www.dnevnik.bg/sviat/voinata_v_ukraina/2026/12/09/4990290_tehnicheskite_pregovori_za_mir_v_ukraina_minavat_na/?ref=rss",
       "pubDate": "2026-12-09T21:40:00.000Z",
@@ -80,39 +273,6 @@
       }
     },
     {
-      "title": "Supreme Court seems inclined to allow Trump 'third country' deportations, but may set limits",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
-      "pubDate": "2026-12-09T21:36:42.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Fed raises rates by quarter percentage point, sees multiple hikes next year",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "pubDate": "2026-12-09T21:34:05.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "link": "https://olo-desktop.com/",
-      "pubDate": "2026-12-09T21:29:44.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Яна Титова Архиви",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3TFpRNTBZTkdyakQyeW1sMjBXSlNqR05kV3pIN3l1SUpHdTlmLU0yU1FqOXZQbklBNF83Q3pOV1Zic2VqblNLNjdmSnQwUFYxeGlzdQ?oc=5",
       "pubDate": "2026-12-09T21:24:50.000Z",
@@ -120,119 +280,6 @@
       "source": {
         "name": "Свободна точка",
         "color": "#FF9800"
-      }
-    },
-    {
-      "title": "Русия атакува търговски център в Чернигов, има ранени деца (ВИДЕО)",
-      "link": "https://www.actualno.com/europe/rusija-atakuva-tyrgovski-centyr-v-chernigov-ima-raneni-deca-video-news_2672244.html",
-      "pubDate": "2026-12-09T21:20:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/09/1e2c9abc9009f6adc10ba585bf81aec6_2672244_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "pubDate": "2026-12-09T21:12:15.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
-      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "pubDate": "2026-12-09T21:04:49.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
-      "pubDate": "2026-12-09T21:03:49.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-      "pubDate": "2026-12-09T21:02:59.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "pubDate": "2026-12-09T21:02:22.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Радар за икономика: Най-важните новини на 9 декември 2026 г.",
-      "link": "https://www.actualno.com/economy/radar-za-ikonomika-naj-vajnite-novini-na-9-dekemvri-2026-g-news_2672233.html",
-      "pubDate": "2026-12-09T21:00:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/09/52a51fb94bc22ba074b3f41e099f19f3_2672233_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Storm kills at least 11 in Paraguay, knocks out power across country",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5",
-      "pubDate": "2026-12-09T20:57:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
-      "link": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
-      "pubDate": "2026-12-09T20:56:23.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Окончателно: Парламентът прие на второ четене Законопроекта за бюджета на Здравната каса за догодина",
-      "link": "https://www.actualno.com/finance/okonchatelno-parlamentyt-prie-na-vtoro-chetene-zakonoproekta-za-budjeta-na-zdravnata-kasa-za-dogodina-news_2672246.html",
-      "pubDate": "2026-12-09T20:50:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/09/7aae3a9ceccbd4cdaf7c02d9b7aaded9_2672246_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
       }
     },
     {
@@ -260,30 +307,6 @@
       }
     },
     {
-      "title": "Полицията в Шумен задържа мъж за създаване на паника чрез фалшиви съобщения",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/09/4990212_policiiata_v_shumen_zadurja_muj_za_suzdavane_na_panika/?ref=rss",
-      "pubDate": "2026-12-09T20:40:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990211.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
-      "title": "Над 4 тона нелегален алкохол е задържан при проверки на митнически мобилни екипи през ноември",
-      "link": "https://www.actualno.com/crime/nad-4-tona-nelegalen-alkohol-e-zadyrjan-pri-proverki-na-mitnicheski-mobilni-ekipi-prez-noemvri-news_2672242.html",
-      "pubDate": "2026-12-09T20:22:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/09/3cfa473c558021368f9cbbbcb2ee6fa3_2672242_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
       "title": "Мая Димитрова получи голямата награда „Валя Крушкина“ за журналистика. Видка Атанасова от Свободна точка е сред отличените",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTEhFOXNma3dOVGx0cFFicmZncnZrS0VLUFJFS2hxd0xRRlh4d3N6WmlmNUR5eE50Q1EwVmNKNzh2LTdCbDZReHVENU1tZmUxVFhPS0ZnWk1TMjFhb0tPWG9MRlIxdmExMk14OUdQSzd2QVFKWEdSdU1GWHVkNnRMS3RYb2VFaE9PaGlXbU5KZGlsLVNsREd4TENFQktnckdYUHdMV0JIZVkwbk1Ha09nM3lobGtMemxRaUp5cmtVTFF5M0wzZTJmSW1hazM1MFdBSTRNTHVObWRubnFJNVMzMER0cFg2TjF6ekl0VXlZaDZQNms?oc=5",
       "pubDate": "2026-12-09T20:19:25.000Z",
@@ -291,18 +314,6 @@
       "source": {
         "name": "Свободна точка",
         "color": "#FF9800"
-      }
-    },
-    {
-      "title": "\"Не знаех точно какви са проблемите\": Берлинер с признание след срещата с феновете на Левски",
-      "link": "https://www.actualno.com/bgfootball/ne-znaeh-tochno-kakvi-sa-problemite-berliner-s-priznanie-sled-sreshtata-s-fenovete-na-levski-news_2672240.html",
-      "pubDate": "2026-12-09T20:15:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/09/e167dd2f06267d1d4c2cee10ce59fa78_2672240_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
       }
     },
     {
@@ -526,17 +537,6 @@
       }
     },
     {
-      "title": "AfD government in Saxony-Anhalt: How far-right is it?",
-      "link": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-09T16:42:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
       "title": "- dw.com",
       "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxQaE1kcUdKMHJKTUdJaF8tb0RNMmdrcy1nQnVtWHFpMHd6bU5USGk5cDFxenM3c0tpeWJjeS1yRlB0UjBCbHBLZWpHcmNIOHhjTTR0MUhlN3pFSWJuUGZoNmhsU3hIdFM5WVplYkVOblJDOU5rUnB3NnFJYXBiVDN5d1NpQjVRMTJyQWZJUUlSRVBEMWswXzFJRm9lU3dadlJBTXVvRDBkSEY4OGluNENPM2g3SnhFNlhWRE1wU3FJUXpoMjRMc2pOaWFwRHhhYzh3YU53X3JrWGRYY2gwblJRaW1XcDFQWUUyYm02aUhTQkJSckw4Um5sYmlVdnA2c2JBdUNoc0x6OVlTenRSeXVXbDl5dTYtbTl3Vm5PcUZiNjJtcWJCUTRHcC1QT2NTZ3A3TEtUdWJaRlJXcWw3WENRYmZhQjl4ME11T3c2UFRTYW1ZRmNOMEtIZk9iMjNwb2F2TlZaZUVkZ0JHQ051S3lGWktuYjNJOHRXTHlkOWoxN2M1Z3FoNWxvUnVjaEVOVFBQckJMTVllcU1tZmdMeXEtdmYzbUkzdVdDZ1B4aUJIN19iS0tXd0pHOHdfT3drQVJyUVJ1RXlxYzZZVDdWQzhxcHNaR1dTWXAyVjU4ZE95cWFSSzZsN3lFQUxxLXlsdHdqUndfc19QaXpNUQ?oc=5",
       "pubDate": "2026-12-09T16:16:57.000Z",
@@ -751,5 +751,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-09T22:00:07.602Z"
+  "lastUpdated": "2026-12-10T01:00:08.967Z"
 }
