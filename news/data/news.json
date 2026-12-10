@@ -1,9 +1,21 @@
 {
   "items": [
     {
-      "title": "2. Por qué crecen las dudas sobre las inversiones en IA",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/2-por-que-crecen-las-dudas-sobre-las-inversiones-en-ia",
-      "pubDate": "2026-12-10T15:58:48.000Z",
+      "title": "Силно представяне в биатлона. Три българки се класираха сред първите 25",
+      "link": "https://boulevardbulgaria.bg/articles/silnoo-balgarsko-predstavyane-v-biatlona-tri-balgarki-sred-parvite-25",
+      "pubDate": "2026-12-10T16:25:46.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjY5MTEsInB1ciI6ImJsb2JfaWQifX0=--983c62d9682e14905627b6c92a6278594d65b4e4/%D0%9B%D0%BE%D1%80%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%B0_%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD%D0%BE-%D0%9A%D0%BE%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%B1%D0%B8%D0%B0%D1%82%D0%BB%D0%BE%D0%BD.jpg.webp"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      }
+    },
+    {
+      "title": "Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-s-chief-us-economist-on-new-inflation-tracker-video",
+      "pubDate": "2026-12-10T16:24:02.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
@@ -12,15 +24,269 @@
       }
     },
     {
-      "title": "Изкуствен интелект откри нова планета в Слънчевата система само за 5 часа",
-      "link": "https://www.actualno.com/cosmos/izkustven-intelekt-otkri-nova-planeta-v-slynchevata-sistema-samo-za-5-chasa-news_2672525.html",
-      "pubDate": "2026-12-10T15:56:00.000Z",
+      "title": "Три съседни сгради ще приютят ученици от тясната Хуманитарна гимназия в Пловдив",
+      "link": "https://www.dnevnik.bg/obrazovanie/2026/12/10/4990740_tri_susedni_sgradi_shte_prijutiat_uchenici_ot_tiasnata/?ref=rss",
+      "pubDate": "2026-12-10T16:23:00.000Z",
       "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/97bb02c8c8c968275700a347d24a7d54_2672525_1920x1080.jpg"
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990739.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Кнесетът гласува правителство на Айзенкот, което ще сложи край на ерата Нетаняху",
+      "link": "https://www.mediapool.bg/svyat/knesetat-glasuva-pravitelstvo-na-aizenkot-koeto-shte-slozhi-krai-na-erata-netanyahu/",
+      "pubDate": "2026-12-10T16:22:05.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "India Could Be the Biggest Winner From AI, Morgan Stanley’s Desai Says",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/india-could-be-the-biggest-winner-from-ai-desai-says-video",
+      "pubDate": "2026-12-10T16:21:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Stock Movers: Matthews, CoreWeave, Birkenstock (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-10/stock-movers-matthews-coreweave-birkenstock-podcast",
+      "pubDate": "2026-12-10T16:20:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Нови открития на учените: Какво се крие под църквата „Света София“ в Истанбул",
+      "link": "https://www.actualno.com/interest/novi-otkritija-na-uchenite-kakvo-se-krie-pod-cyrkvata-sveta-sofija-v-istanbul-news_2672543.html",
+      "pubDate": "2026-12-10T16:20:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/9b7925f4fff7ab3c259ed1e574f6780e_2672543_1920x1080.jpg"
       },
       "source": {
         "name": "Actualno",
         "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Студенти излязоха на протест пред Столична община заради липсата на парно и топла вода",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/10/4990741_studenti_izliazoha_na_protest_pred_stolichna_obshtina/?ref=rss",
+      "pubDate": "2026-12-10T16:19:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990746.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Радев иска с еврофондовете да компенсира скъпия ток",
+      "link": "https://www.dnevnik.bg/evropa/2026/12/10/4990716_radev_iska_s_evrofondovete_da_kompensira_skupiia_tok/?ref=rss",
+      "pubDate": "2026-12-10T16:18:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990724.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "EU Countries Seek Emergency Support for Slumping Pork Sector",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/eu-countries-seek-emergency-support-for-slumping-pork-sector",
+      "pubDate": "2026-12-10T16:16:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "НА ЖИВО: Левски - Лилестрьом, срещата на \"Васил Левски\" започва скоро",
+      "link": "https://www.actualno.com/bgfootball/na-jivo-levski-lilestriom-sreshtata-na-vasil-levski-zapochva-skoro-news_2672540.html",
+      "pubDate": "2026-12-10T16:16:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/dceaecc71866b30c7797deb2389c823a_2672540_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+      "pubDate": "2026-12-10T16:15:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Neocloud Operators Drop on Nscale News; Birkenstock Falls on Forecast | Stock Movers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/neocloud-operators-drop-birkenstock-falls-on-forecast-video",
+      "pubDate": "2026-12-10T16:13:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Педиатричната асоциация също иска смяна на терена на детската болница",
+      "link": "https://www.dnevnik.bg/zdrave/2026/12/10/4990730_pediatrichnata_asociaciia_sushto_iska_smiana_na_terena/?ref=rss",
+      "pubDate": "2026-12-10T16:11:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4789282.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Седем пострадали от два пожара в София са постъпили в \"Пирогов\"",
+      "link": "https://www.actualno.com/society/sedem-postradali-ot-dva-pojara-v-sofija-sa-postypili-v-pirogov-news_2672536.html",
+      "pubDate": "2026-12-10T16:11:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/7e8d3a26a477d7887310ba0da4c2f308_2672536_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Тръмп вече е специален агент на ФБР",
+      "link": "https://offnews.bg/sviat/tramp-veche-e-spetcialen-agent-na-fbr-880230.html",
+      "pubDate": "2026-12-10T16:10:15.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/10/880230/phpj72rgu_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Тръмп удължава търговското примирие с Китай преди срещата със Си Дзинпин",
+      "link": "https://frognews.bg/novini/tramp-udaljava-targovskoto-primirie-kitai-predi-sreshtata-sas-dzinpin.html",
+      "pubDate": "2026-12-10T16:10:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/761605ef7_1796918098_6b1acb529ac6a.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "Църковен празник на 11 декември: Поличбата, която вещае лош късмет през цялата година",
+      "link": "https://www.actualno.com/celebrate/cyrkoven-praznik-na-11-dekemvri-polichbata-kojato-veshtae-losh-kysmet-prez-cjalata-godina-news_2672475.html",
+      "pubDate": "2026-12-10T16:07:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/0b8d65024f454799ec29123373fcbe77_2672475_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Платформа на Столична община събира на едно място информацията за авариите, плановите ремонти",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/10/4990727_platforma_na_stolichna_obshtina_subira_na_edno_miasto/?ref=rss",
+      "pubDate": "2026-12-10T16:05:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4990725.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Без аналог в света: Украйна прие бюджета си за 2027 г. с рекордни военни разходи",
+      "link": "https://www.actualno.com/europe/bez-analog-v-sveta-ukrajna-prie-budjeta-si-za-2027-g-s-rekordni-voenni-razhodi-news_2672531.html",
+      "pubDate": "2026-12-10T16:05:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/e7fd911e20e07b46b94ef182fff689ca_2672531_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "716 абонатни станции в София са без топлоподаване – къде и защо няма парно?",
+      "link": "https://frognews.bg/novini/716-abonatni-stantsii-sofiya-bez-toplopodavane-kade-zashto-nyama-parno.html",
+      "pubDate": "2026-12-10T16:00:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/b1cb8c2c5_parno-bgnes.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "И Враца последва София, стотици са без парно",
+      "link": "https://frognews.bg/novini/vratsa-posledva-sofiia-stotitsi-bez-parno.html",
+      "pubDate": "2026-12-10T16:00:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/47a74829a_1796918287_6b1acc0f98d82.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "Chinese executive charged in US Nvidia chip case says company operating normally",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
+      "pubDate": "2026-12-10T15:58:30.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trump says US will extend trade truce with China",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "pubDate": "2026-12-10T15:55:03.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+      "pubDate": "2026-12-10T15:54:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
       }
     },
     {
@@ -113,41 +379,6 @@
       }
     },
     {
-      "title": "Bloomberg Surveillance: Nvidia and Inflation Data (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-10/bloomberg-surveillance-nvidia-and-inflation-data-podcast",
-      "pubDate": "2026-12-10T15:47:46.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Учени: Вътрешното ядро ​​на Земята е започнало да променя формата си",
-      "link": "https://www.actualno.com/cosmos/ucheni-vytreshnoto-jadro-na-zemjata-e-zapochnalo-da-promenja-formata-si-news_2672512.html",
-      "pubDate": "2026-12-10T15:47:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/d61fc5f92869e5d6065981e8e8a10cd3_2672512_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Предупредиха звезда на Реал Мадрид за ролята му в състава на Моуриньо",
-      "link": "https://www.actualno.com/football/preduprediha-zvezda-na-real-madrid-za-roljata-mu-v-systava-na-mourinio-news_2672511.html",
-      "pubDate": "2026-12-10T15:46:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/678742b457726ef37b0824d0c7f091d7_2672511_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
       "title": "UK bans visas for Eritrean nationals over refused migrant returns",
       "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-top-1022-rdf",
       "pubDate": "2026-12-10T15:46:00.000Z",
@@ -155,28 +386,6 @@
       "source": {
         "name": "DW",
         "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "US Firms Plan Tungsten Mines in Uganda, Rwanda as Demand Grows",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/us-firms-plan-tungsten-mines-in-uganda-rwanda-as-demand-grows",
-      "pubDate": "2026-12-10T15:45:12.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
-      "pubDate": "2026-12-10T15:44:10.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
         "lang": "en"
       }
     },
@@ -216,63 +425,6 @@
       }
     },
     {
-      "title": "Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
-      "pubDate": "2026-12-10T15:39:03.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "\"Алтернатива за Германия\" се зае с обществените медии",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/10/4990715_alternativa_za_germaniia_se_zae_s_obshtestvenite_medii/?ref=rss",
-      "pubDate": "2026-12-10T15:37:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990717.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
-      "title": "Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
-      "pubDate": "2026-12-10T15:36:41.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Wall St declines as tech, industrials weigh; rate-hike bets build after data",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-      "pubDate": "2026-12-10T15:31:20.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Фалшиви намаления, разминаване в цената, подвеждаща реклама на Черния петък",
-      "link": "https://offnews.bg/obshtestvo/falshivi-namalenia-razminavane-v-tcenata-podvezhdashta-reklama-na-ch-880222.html",
-      "pubDate": "2026-12-10T15:29:05.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/10/880222/phpyl8ziz_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
-      }
-    },
-    {
       "title": "Пропагандни послания, заплахи и още: пресконференцията на Путин",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWl1TkdsNEoxM2ZlM256MFJXYWtwdFF6TjhVVklZa2lEcGRXS3NQTEJUX0Y3OTIxT3FRTm9pRnF1SzRZbjUtM0VmOG5mWDdnNXdaSmdwenVYYTBwZG9YZXVNVmFGMG1tYUFrQ0trdnRoZms4ZU1LcUhSWThXSW43UXRDUnlaMDdoOENLVEZEZXJaSkcxTlBaendR0gGaAUFVX3lxTFBodXVmZk5aM1d3TkhjRXFaQVdyNTZjWXFqOU9Yc3pfMmc0VWFKbjBPRzl3MElLejZFT0k3dVd5RWpidXJEOUczZHY0NlU4YkdUcl9ZNDlzVnNoN1VrMmVJS0JEdFZ1d2hKSU9MUmxjT1kwX0JxSFdIaGJwdzBDSkVzMEVDVnYwM3FFVWlRSnN3cGNjblhLdklERnc?oc=5",
       "pubDate": "2026-12-10T15:28:40.000Z",
@@ -281,18 +433,6 @@
         "name": "DW България",
         "color": "#05B2FF",
         "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Избягалото момиче от интерната в Подем е намерено",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/10/4990703_izbiagaloto_momiche_ot_internata_v_podem_e_namereno/?ref=rss",
-      "pubDate": "2026-12-10T15:28:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990712.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
       }
     },
     {
@@ -320,52 +460,6 @@
       }
     },
     {
-      "title": "Решението за бюджета на ЕС и парите за Украйна се отлага за догодина заради Испания",
-      "link": "https://www.actualno.com/finance/reshenieto-za-budjeta-na-es-i-parite-za-ukrajna-se-otlaga-za-dogodina-zaradi-ispanija-news_2672503.html",
-      "pubDate": "2026-12-10T15:25:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/d46ab9049f806e0e33bc92496979ced9_2672503_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-      "pubDate": "2026-12-10T15:24:50.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEtNam5GV3NtWDN2ZmJQd0RwS0U0enlfYWlVdW1WNUJ3TWt2QzkyVGlncWptWEZ2Wlowb1Z3VWFEZ2dEYjRMRUhnOE9meEl6cmU0UG1yN1Q3cVZET0w3RkxiRzQ5d2ctdGdDMGM1VDJaZ29CYXFmRWZnVDE0MnRSQnhSU1N4QnVkOGduRnF2d041YVh4bjUxS250SlpjWWtja01sZDZ4c2tXMTdxRWU4MzY5VVdGdFZBREw2TWMwUElFUVhyU0g5RVI2SzM?oc=5",
-      "pubDate": "2026-12-10T15:24:33.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Излагации: Путин забрави химна, Рубио забрави как го наричаше \"касапин\" (ВИДЕО)",
-      "link": "https://www.actualno.com/europe/izlagacii-putin-zabravi-himna-rubio-zabravi-kak-go-narichashe-kasapin-video-news_2672500.html",
-      "pubDate": "2026-12-10T15:23:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/f795ad7679a13d67be5b33af5b5f9487_2672500_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
       "title": "Съдът в Страсбург спря депортирането на саудитски дисидент от България",
       "link": "https://www.mediapool.bg/bulgaria/sadat-v-strasburg-sprya-deportiraneto-na-sauditski-disident-ot-bulgaria/",
       "pubDate": "2026-12-10T15:22:05.000Z",
@@ -376,15 +470,15 @@
       }
     },
     {
-      "title": "25 министри, 5 политически формации: Айзенкот дава ключови министерства на ултраортодоксалните",
-      "link": "https://frognews.bg/novini/25-ministri-5-politicheski-formatsii-aizenkot-dava-kliuchovi-ministerstva-ultraortodoksalnite.html",
-      "pubDate": "2026-12-10T15:20:00.000Z",
+      "title": "Константин Проданов е „омерзен“ от реакцията срещу филма за Лили Иванова: Това е една чистосърдечна инициатива",
+      "link": "https://boulevardbulgaria.bg/articles/konstantin-prodanov-e-omerzen-ot-reaktsiyata-sreshtu-filma-za-lili-ivanova-tova-e-edna-chistosardechna-initsiativa",
+      "pubDate": "2026-12-10T15:21:33.000Z",
       "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/bcf7db374_1796916012_6b1ac32c6b894.webp"
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3MTc5LCJwdXIiOiJibG9iX2lkIn19--aeb56db550f42956337f6d3d8c05346228d23f8f/%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%20.png"
       },
       "source": {
-        "name": "FrogNews",
-        "color": "#795548"
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
       }
     },
     {
@@ -400,18 +494,6 @@
       }
     },
     {
-      "title": "България блокира санкции на ЕС, пак спасява руснаци",
-      "link": "https://www.dnevnik.bg/evropa/2026/12/10/4990646_bulgariia_blokira_sankcii_na_es_pak_brani_rusnaci/?ref=rss",
-      "pubDate": "2026-12-10T15:19:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990688.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
       "title": "България с възражения за новите санкции срещу Русия. \"Основните резерви\" са заради АЕЦ \"Козлодуй\"",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQkJ4S1VQTjdDS0M2TG1yZGFORXZmZXlIaFhUdE8wREtHckhyY1NkNnREVDdjYTNjTjcxbDdDNmFYTWJIQ2RKRElkaEt6aXdxcTlSVFVxWTQ0dnJodU8xTzQ3enl1SG9aTlk0OFMzbTNEVDhFS0NmdVNOWVB3UTZaRWVQb0FPVnV1TzRId0djTGF1VjNPZ29TYlJHUXVkZWlJTXFUYWNXRkZGcmxWQ05PX3lfNXhNUktOcFVjNGVGX2tFMWhSeFNTVVRscnVadHc?oc=5",
       "pubDate": "2026-12-10T15:16:14.000Z",
@@ -419,6 +501,17 @@
       "source": {
         "name": "Свободна точка",
         "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Мими Шишкова: Искахме алтернатива на корупцията. Но не я получихме.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbE1jNHRsS2xWdXJLdUFFZTQ1VVNvbHZHV0dFQjAwY1REZWZpRnAzclQ5UEtjSjZkdkY4RFhwVmxYaHdFUWNDR19feWwzTi1JMnVqWXBKblVRaFN1djZSTU84UmRwZmpLYlNuNXR2U1F6UWRhbWNyb2kteV9CTldMQUNQdUM2YzE2SEYwWlVrVdIBjwFBVV95cUxNVDhuc3c2VDlhTzZESGpSbVdBaHZVSVlweGFKX3lMOWJWU1I4WDhUMGR0by1ndmxmSjRIbkxQZ05xY2FuaDNRUXAzZ054QURGVEM1RXhSbmppUnpwM2dicTJhWURSWnd6QlVmdlZFd2UxV2oyNE5pd3NlYXVTQUFIaUFOX2gtdzAxREpfMERKYw?oc=5",
+      "pubDate": "2026-12-10T15:13:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
       }
     },
     {
@@ -433,18 +526,6 @@
       }
     },
     {
-      "title": "ДБ настоява за държавни дружества на борсата, за да не ги спасява държавата",
-      "link": "https://www.dnevnik.bg/bulgaria/2026/12/10/4990687_db_nastoiava_za_durjavni_drujestva_na_borsata_za_da_ne/?ref=rss",
-      "pubDate": "2026-12-10T15:06:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990633.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
       "title": "Годишната пресконференция на Путин: Журналисти само с отрицателни тестове за коронавирус и грип",
       "link": "https://www.mediapool.bg/svyat/godishnata-preskonferentsiya-na-putin-zhurnalisti-samo-s-otritsatelni-testove-za-koronavirus-i-grip/",
       "pubDate": "2026-12-10T15:05:29.000Z",
@@ -452,30 +533,6 @@
       "source": {
         "name": "Mediapool",
         "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Светият Синод определи 11 кандидати за нов Ловчански митрополит",
-      "link": "https://frognews.bg/novini/svetiiat-sinod-opredeli-11-kandidati-nov-lovchanski-mitropolit.html",
-      "pubDate": "2026-12-10T15:05:00.000Z",
-      "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/2a68c3343_sv-sinod-2.webp"
-      },
-      "source": {
-        "name": "FrogNews",
-        "color": "#795548"
-      }
-    },
-    {
-      "title": "От Калигула до съвременния човек – хилядолетната история на безсънието",
-      "link": "https://frognews.bg/novini/kaligula-savremenniia-chovek--hiliadoletnata-istoriia-bezsanieto.html",
-      "pubDate": "2026-12-10T15:05:00.000Z",
-      "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/006b17544_1796915002_6b1abf3a5d8e3.webp"
-      },
-      "source": {
-        "name": "FrogNews",
-        "color": "#795548"
       }
     },
     {
@@ -488,28 +545,6 @@
       "source": {
         "name": "Капитал",
         "color": "#009688"
-      }
-    },
-    {
-      "title": "Христо Ковачки: Състоянието на \"Топлофикация София\" е безобразно, но нямам отношение",
-      "link": "https://www.mediapool.bg/bulgaria/hristo-kovachki-sastoyanieto-na-toplofikatsiya-sofiya-e-bezobrazno-no-nyamam-otnoshenie/",
-      "pubDate": "2026-12-10T15:03:52.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Как всеки сам да сметне сумата, която \"Топлофикация\" му дължи за дните без парно и топла вода (видео)",
-      "link": "https://www.dnevnik.bg/bulgaria/2026/12/10/4990671_kak_vseki_sam_da_smetne_sumata_koiato_toplofikaciia_mu/?ref=rss",
-      "pubDate": "2026-12-10T15:01:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4990658.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
       }
     },
     {
@@ -530,6 +565,18 @@
       "pubDate": "2026-12-10T14:58:44.000Z",
       "thumbnail": {
         "link": "https://clubz.bg149/gadi-aizenkot-kneset-ap-bta~1.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "Дебатът за бюджета: ;Да беше дошъл ;Дойче бан;. В парламента спорят кой е виновен за ;Ивкони Експрес;",
+      "link": "https://clubz.bg/182933",
+      "pubDate": "2026-12-10T14:55:46.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/konstantin-prodanov-bta~3.jpeg"
       },
       "source": {
         "name": "Club Z",
@@ -629,18 +676,6 @@
       }
     },
     {
-      "title": "Барак Обама избра любимите си филми за 2026 г.",
-      "link": "https://boulevardbulgaria.bg/articles/barak-obama-izbra-lyubimite-si-filmi-za-2026-g",
-      "pubDate": "2026-12-10T14:01:41.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3MDc0LCJwdXIiOiJibG9iX2lkIn19--83205cbcb7fb8ef0ad24a5934453557d5f20cf74/barak%20obama%20.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      }
-    },
-    {
       "title": "\"Най-големи уважения\". Радев защити отпускането на 1 млн. евро за филма за Лили Иванова",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ3B1bWFqc2VsUE53dnpfbF9KX0ZQQWhObmlPWHhPeUZzdVZwdDNvdHBDS2g4NVVSVENRQUJKVzBMekZzS1R5Q01jSFNHc1J6WXgyTDB0OFZ6Q2VZNGdFamV1bU51VHZYaXo0bWJJLUdpb3dWclJLaGh4VUpsMzU5ZVQtdTN0ckhuZ2xYVEdSYVZfeGxlUVFoYU9Fd2t2VFNQZmdDVXF1bS1YVnZZNG5xaDV6Mm1aemZaMm5idG1B?oc=5",
       "pubDate": "2026-12-10T13:50:59.000Z",
@@ -660,18 +695,6 @@
       "source": {
         "name": "Капитал",
         "color": "#009688"
-      }
-    },
-    {
-      "title": "Руски разследващ журналист от „Новая газета“ получи близо 6 години затвор",
-      "link": "https://clubz.bg/182930",
-      "pubDate": "2026-12-10T13:26:10.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg149/b25e22765bfd4fe0893f8118b86b92f6.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
       }
     },
     {
@@ -730,18 +753,6 @@
       }
     },
     {
-      "title": "Kaufland откри концепцията си “Тукашни продукти. Отгледани наблизо.” в подкрепа на българските производители",
-      "link": "https://boulevardbulgaria.bg/articles/kaufland-otkri-kontseptsiyata-si-tukashni-produkti-otgledani-nablizo-v-podkrepa-na-balgarskite-proizvoditeli",
-      "pubDate": "2026-12-10T12:34:15.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg3MDM0LCJwdXIiOiJibG9iX2lkIn19--9bf502794b6dc09e68516c5171613a17f864d2ca/Kaufland_NAM.jpeg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      }
-    },
-    {
       "title": "Unpatched Critical Vulnerabilities in Orjson",
       "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "pubDate": "2026-12-10T12:32:16.000Z",
@@ -783,18 +794,7 @@
         "name": "Свободна точка",
         "color": "#FF9800"
       }
-    },
-    {
-      "title": "Колко радикално е правителството на АзГ в Саксония-Анхалт",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDEwUmZuX3VMb3QxTmZtdTNRby1kMmYwTmRhT0JsNFg1dExMd0hIbWdxOGQyZ1Q2THRoaHJCQjdmQ0txMEFXekc5aXgzVXRiNWY5bEhQZmE5ME1GOHlZNUhiRzctZnYweW5fTFQxQUNBMXJBM0VsaTFna1hTeUhKWFd1Tk9Zb1pKWTZ1N2t1X0d5czjSAZMBQVVfeXFMUEtDVmI4TXBEaGRlUW1LMHVPMGZkaWl2dXRpVWZxVHFsUV9ES0VtWG1rb3hwSHktbzhXUk1aYzZNSGxfcEtSbHpST3VTa0ZwemFBRUVUS09zaWhuZmtXaXpTOGZpSE5VaGlkMzhLOTlySjNxMEFrajczWnZBV3FRVXFGbmlpN2NIYS1makxta28zcmxz?oc=5",
-      "pubDate": "2026-12-10T11:39:57.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
-      }
     }
   ],
-  "lastUpdated": "2026-12-10T16:00:07.625Z"
+  "lastUpdated": "2026-12-10T16:30:08.580Z"
 }
