@@ -1,9 +1,425 @@
 {
   "windowStart": "2026-12-12T16:30:47.428Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-12T19:00:07.427Z",
-  "totalItems": 68,
+  "lastUpdated": "2026-12-12T22:00:07.646Z",
+  "totalItems": 102,
   "items": [
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "link": "https://science.caseyhandmer.com/alzheimers/",
+      "pubDate": "2026-12-12T21:44:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Trump and Xi to Meet after G20, US Government Shutdown Averted",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-12/trump-and-xi-to-meet-after-g20-us-government-shutdown-averted",
+      "pubDate": "2026-12-12T21:38:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "pubDate": "2026-12-12T21:35:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Ванс към американски бизнесмени: Да обявим глобализма за приключен",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/12/4991393_vans_kum_amerikanski_biznesmeni_da_obiavim_globalizma/?ref=rss",
+      "pubDate": "2026-12-12T21:18:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991391.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "pubDate": "2026-12-12T21:13:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "link": "https://100toolkit.com/blog/uvb-76/",
+      "pubDate": "2026-12-12T21:12:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "link": "https://claude.com/pricing",
+      "pubDate": "2026-12-12T21:12:15.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+      "pubDate": "2026-12-12T21:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Водни оръдия след ескалация в Рим на протест за жизнения стандарт. Протест в Берлин срещу \"Алтернатива за Германия\" (ВИДЕО)",
+      "link": "https://www.actualno.com/europe/vodni-orydija-sled-eskalacija-v-rim-na-protest-za-jiznenija-standart-protest-v-berlin-sreshtu-alternativa-za-germanija-video-news_2673540.html",
+      "pubDate": "2026-12-12T20:58:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/12/4758ccc790364f90d811ed8897539872_2673540_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+      "link": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-12T20:46:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+      "pubDate": "2026-12-12T20:45:47.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+      "pubDate": "2026-12-12T20:37:38.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "1770 ранени, 11 починали. Мощни експлозии \"почерниха\" сръбския град Обреновац",
+      "link": "https://www.mediapool.bg/balkani/1770-raneni-11-pochinali-moshtni-eksplozii-pocherniha-srabskiya-grad-obrenovats/",
+      "pubDate": "2026-12-12T20:35:47.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Руски дрон взриви автобус и изби десетки хора, Тръмп повтаря познато клише като матрьошка и не иска да иде в Украйна сега (ВИДЕО)",
+      "link": "https://www.actualno.com/america/ruski-dron-vzrivi-avtobus-i-izbi-desetki-hora-trymp-povtarja-poznato-klishe-kato-matrioshka-i-ne-iska-da-ide-v-ukrajna-sega-video-news_2673535.html",
+      "pubDate": "2026-12-12T20:35:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/12/2cbf28c9b8707606a7b3d987a67fd7ef_2673535_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Васил Терзиев: Взехме си поуки от първия сняг, променяме организацията на работа",
+      "link": "https://www.mediapool.bg/bulgaria/vasil-terziev-vzehme-si-pouki-ot-parviya-snyag-promenyame-organizatsiyata-na-rabota/",
+      "pubDate": "2026-12-12T20:31:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Копейкин - основна фигура в атентата, убил четирима висши украински военни",
+      "link": "https://www.actualno.com/europe/kopejkin-osnovna-figura-v-atentata-ubil-chetirima-visshi-ukrainski-voenni-news_2673533.html",
+      "pubDate": "2026-12-12T20:13:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/12/8a050743b4d74f49a7f157cd97c2fdb2_2673533_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Тръмп поискал Зеленски да \"отиде в Москва\" и бързо да постигне споразумение с Путин",
+      "link": "https://www.mediapool.bg/voina-v-ukraina/tramp-poiskal-zelenski-da-otide-v-moskva-i-barzo-da-postigne-sporazumenie-s-putin/",
+      "pubDate": "2026-12-12T20:09:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Mexico Audit Office Seeks Freeze on Two Governors’ Bank Accounts",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/mexico-audit-office-seeks-freeze-on-two-governors-bank-accounts",
+      "pubDate": "2026-12-12T20:09:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Trump and Xi to Dine after G20, Government Shutdown Averted,More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-12/trump-and-xi-to-dine-after-g20-government-shutdown-averted-more",
+      "pubDate": "2026-12-12T20:07:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Иван, Андрей, Лили и фермата за патриотичен бизнес",
+      "link": "https://www.dnevnik.bg/analizi/2026/12/12/4991379_ivan_andrei_lili_i_fermata_za_patriotichen_biznes/?ref=rss",
+      "pubDate": "2026-12-12T20:02:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991384.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+      "pubDate": "2026-12-12T20:00:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Какво разкрива нашият нос за предците ни: Науката обяснява как формата зависи от климата",
+      "link": "https://www.actualno.com/interest/kakvo-razkriva-nashijat-nos-za-predcite-ni-naukata-objasnjava-kak-formata-zavisi-ot-klimata-news_2672333.html",
+      "pubDate": "2026-12-12T19:56:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/10/711226165e61fdbd49999e462e51a568_2672333_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "\"Отличен 6\" за Барселона! Каталунците се развихриха над последния в Испания",
+      "link": "https://www.actualno.com/football/otlichen-6-za-barselona-kataluncite-se-razvihriha-nad-poslednija-v-ispanija-news_2673529.html",
+      "pubDate": "2026-12-12T19:53:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/12/aa244c72aff59d11794ca192a62f935a_2673529_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Върховният лидер на Иран отказа най-висшата титла в шиитския ислям",
+      "link": "https://offnews.bg/sviat/varhovniat-lider-na-iran-otkaza-naj-visshata-titla-v-shiitskia-isliam-880357.html",
+      "pubDate": "2026-12-12T19:50:08.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/12/880357/phpprmwft_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "\"Левски\" ще обжалва решение на УЕФА за служебна победа срещу \"Олимпик\"",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/12/4991382_levski_shte_objalva_reshenie_na_uefa_za_slujebna/?ref=rss",
+      "pubDate": "2026-12-12T19:45:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991381.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "От Земун до Барич – три десетилетия на взривове, жертви и съдебни битки",
+      "link": "https://frognews.bg/novini/zemun-barich--tri-desetiletiia-vzrivove-jertvi-sadebni-bitki.html",
+      "pubDate": "2026-12-12T19:40:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/c9bffb85e_1797107583_6b1daf7f298e5.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "БДЖ вече продава билети за влак с Дядо Коледа",
+      "link": "https://offnews.bg/obshtestvo/bdzh-veche-prodava-bileti-za-vlak-s-diado-koleda-880356.html",
+      "pubDate": "2026-12-12T19:32:50.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/12/880356/phpjbgdwc_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Божидар Божанов: Би било грешка ДБ и ПП да се явяваме с отделни кандидати за кмет в София и големите градове",
+      "link": "https://www.mediapool.bg/bulgaria/bozhidar-bozhanov-bi-bilo-greshka-db-i-pp-da-se-yavyavame-s-otdelni-kandidati-za-kmet-v-sofiya-i-golemite-gradove/",
+      "pubDate": "2026-12-12T19:21:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Mexico moves to freeze accounts of governors in corruption probe",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBvOFMycXlzLTFFb1R6MlBPNW1jdnE3UUM2U3EtVFBSWjhhdW15a2ZGZm0wZ084VVdvUU1RTUpQRHFiNUJxWmxuei0yYUxjbWIxVjVZZ0V6WUtibVdreUkxVjAyWENCREJTY2xsR1FmMVlNTHhSQnFrV09Sdl9xaEZiYVNFV01wSlYwOWxMV3lyN3ZsYjhuSlNfTjJlN3VUdHNLTTI3VldDQQ?oc=5",
+      "pubDate": "2026-12-12T19:18:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Ukrainian drone kills man in Russia's Belgorod region",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGF1bmRMQm9zRUU4aF96OVNtVUE1Z1Ffb0Y1RzZnRUVvRVY2NmxhVEVPZzJ2TzJmZVVxQTFhWU55ak5YbnZaSmczejBQeGFKT2pjcENxSURTS3JQOUVQZDQ3cUVqeXVvNzlSeVcwRW15NXgwMC1ndHh4QmZYaU55Q3hvVUNkelJxN1RkRUluY21EQk52aXc?oc=5",
+      "pubDate": "2026-12-12T19:12:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "link": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-12T19:03:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Елен пропадна в ледено езеро край Русе, организираха спасителна акция",
+      "link": "https://offnews.bg/obshtestvo/elen-propadna-v-ledeno-ezero-kraj-ruse-organiziraha-spasitelna-aktcia-880355.html",
+      "pubDate": "2026-12-12T18:55:16.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/12/880355/phpbtybeq_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Сърбия потъна в траур – 11 загинали, стотици разрушени домове и близо 1800 ранени",
+      "link": "https://frognews.bg/novini/sarbiia-potana-traur--11-zaginali-stotitsi-razrusheni-domove-blizo-1800-raneni.html",
+      "pubDate": "2026-12-12T16:17:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/0bd43a89b_1797092665_6b1d7539c783f.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
+    {
+      "title": "Основни факти за военния завод в Сърбия, отнел животи и ранил стотици",
+      "link": "https://www.mediapool.bg/balkani/osnovni-fakti-za-voenniya-zavod-v-sarbiya-otnel-zhivoti-i-ranil-stotitsi/",
+      "pubDate": "2026-12-12T15:51:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-12T22:00:07.646Z"
+    },
     {
       "title": "ВИДЕО: Елен пропадна в ледено езеро край Русе, организираха спасителна акция",
       "link": "https://offnews.bg/obshtestvo/video-elen-propadna-v-ledeno-ezero-kraj-ruse-organiziraha-spasitelna-880355.html",
