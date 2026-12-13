@@ -1,9 +1,235 @@
 {
   "windowStart": "2026-12-12T16:30:47.428Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-12T22:00:07.646Z",
-  "totalItems": 102,
+  "lastUpdated": "2026-12-13T01:00:08.111Z",
+  "totalItems": 121,
   "items": [
+    {
+      "title": "Cat Petting Simulator – Astra 6.3 Edition",
+      "link": "https://dthree.github.io/cat-petting-simluator-2-0/",
+      "pubDate": "2026-12-13T00:35:14.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Крагуевац Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sZFhPcWl4SC1BUk9tZnl0bUxPbXVRcllLbVhubm9sNElUenJScXdkbVlqa09wLU5zTWFwY25SOVYyYWVfUHI5ZmQ4VjJpM2prenhR?oc=5",
+      "pubDate": "2026-12-13T00:34:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "pubDate": "2026-12-13T00:21:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Trump & Xi Will Dine After G20, Trump Rails About Rates, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-13/trump-xi-will-dine-after-g20-trump-rails-about-rates-more",
+      "pubDate": "2026-12-13T00:17:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-albanese-to-discuss-cyberattacks-with-ai-leaders",
+      "pubDate": "2026-12-13T00:07:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Hong Kong Restaurant Review: Canton Library Has Best Views, Local Food",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/hong-kong-restaurant-review-canton-library-has-best-views-local-food",
+      "pubDate": "2026-12-13T00:00:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "'Era of globalism is over,' Vance tells CEOs ahead of G20",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+      "pubDate": "2026-12-12T23:43:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+      "link": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-12T23:35:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Trump & Xi to Dine After G20, Trump Rails About Rates, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-12/trump-xi-to-dine-after-g20-trump-rails-about-rates-more",
+      "pubDate": "2026-12-12T23:01:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUU01UWF6MDdDQWNHMnlJQkxWRWVlM0xORGNJdzV5RTdSbV96WmJpMXJBZU56R21TTk9GZ1FjblZ5NUJaZ0QxaWhjVTQyQk9aYXdaRmZ5SE51N3B5YXJmNWxqUGhQYnNQZWMwWHNRMlNFSm1JUXI1aVFxVDBrMTkxTUhtVzhNNFVidENJX05NMngtZGxkTHZPeTJTYmM2RGxoR1pRWlBoNVBuUQ?oc=5",
+      "pubDate": "2026-12-12T22:51:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "link": "https://math.mit.edu/~drew/erh/",
+      "pubDate": "2026-12-12T22:48:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "pubDate": "2026-12-12T22:26:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "India, Canada end trade talks to cut tariffs, Carney says",
+      "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-12T22:24:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Providence buries Butler with huge second half",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejVIdU9MT09ycDhPWmRnTzVpTF9rU2dpdWVwRFV0RE42T0tMQXpwTU1qc3lWb1VYNnJuWGV1RWl2cGxfcUtyTWtxZ1A1NDc0NVUybUlnRC0wTF82QTJxcW5CSFptUW9qZ3Q4UU5WLV9HbmZQS2RhNlJ6dWZQRTd4bjJxSUZ3V3QzQ1RpTzZPVzdxR2ZZSXJaUUNLNjVDWGpIbGxzczdPS1c?oc=5",
+      "pubDate": "2026-12-12T22:19:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "BMDS – Bare Metal Do Stuff",
+      "link": "https://github.com/jthwho/bmds",
+      "pubDate": "2026-12-12T22:17:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Como close in on Serie A leaders with comeback win over Bologna",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVTFKcTRqbk9wdFg5YmJPaUZCT2dBU01LaW04VjVndEhDNHlvSll1REFzZnR5QVllZkR3SUZWTU5vektkVWtNaXpFdzZGWHhXa1pyVlVTUWFvc0psYk8xMGlfQ3dFaWx5M3N0eER4dzFrSXVad3l6RFUyODJ0YXN6bDktT0U1dklQRTl0dmU3ejhVTjlBeFExS2o4cmUzX010WGVBNXBHTEE?oc=5",
+      "pubDate": "2026-12-12T22:16:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Единайсет жертви и над 1600 ранени при експлозиите в Сърбия",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGRkRUpGcm14T1JRekF0RFVjUlpGTUVVeGFZRVN0RjQ1dmNLZGlnc1dwR1REZjNqV3M3ZHFBQlNXQkNmZEc1R3Z2T0FmZDBUc1dDZVJWcU81cG9qWEhLMUZCejBMWGhOVTdmaUU0U1lCLUJ1QzZnNnF5TVktOFU2a2dxUWFNeFJHM181a2VJbWtDZkh5OFHSAZYBQVVfeXFMTXAycS1qNGdWMXJMYVExNGt3OHIzVHJFV0xkYkR1VGhTQW44Y0tzWmlRaEMxMDlBeXc5WkdQWEF1NFU3U2RHMlRoTEtsazdGUEd6RVEwZVJFS2pNdDNBZkxpQWdnc0E3NTYtV2UyZTc2dm5IVGZaWGFjNTNMUEJBcU1TOVdINHZJRGdYQ3ludWJmQldvZkJn?oc=5",
+      "pubDate": "2026-12-12T13:55:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
+    {
+      "title": "Барич Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSGwwWTZONHVmUzJkWDQyZUc1X25fMDNZdTVDVHlyTHQtUEVZMjZ1NW5GTEZ5Z1RtQWFQeVFQbVBiVTd4cXl1clRXVzFydw?oc=5",
+      "pubDate": "2026-12-12T13:41:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-13T01:00:08.111Z"
+    },
     {
       "title": "I found re-used images in Alzheimer's papers",
       "link": "https://science.caseyhandmer.com/alzheimers/",
