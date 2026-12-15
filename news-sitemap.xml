@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.technotavern.com/obzor/2026-12-15/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Techno Tavern</news:name>
+        <news:language>bg</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:30:56.690Z</news:publication_date>
+      <news:title>Новините за 15 декември 2026: Срещата на Г-20 беше доминирана от войната в Украйна и регулацията на изкуствения интелект</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.technotavern.com/obzor/2026-12-14/</loc>
     <news:news>
       <news:publication>
@@ -9,17 +20,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:32:37.991Z</news:publication_date>
       <news:title>Новините за 14 декември 2026: Взривове в завод в Барич, Сърбия: жертвите достигнаха 14</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.technotavern.com/obzor/2026-12-13/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Techno Tavern</news:name>
-        <news:language>bg</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T16:30:38.308Z</news:publication_date>
-      <news:title>Новините за 13 декември 2026: Взривове в сръбски завод за боеприпаси причиниха жертви и рани</news:title>
     </news:news>
   </url>
 </urlset>
