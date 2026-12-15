@@ -1,9 +1,406 @@
 {
   "windowStart": "2026-12-15T16:30:58.155Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-15T19:00:08.674Z",
-  "totalItems": 67,
+  "lastUpdated": "2026-12-15T22:00:07.580Z",
+  "totalItems": 99,
   "items": [
+    {
+      "title": "Bitcoin Holders Move Tokens to Reduce Exposure to Quantum Attack",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-holders-move-tokens-to-reduce-exposure-to-quantum-attack",
+      "pubDate": "2026-12-15T21:50:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Activist hedge fund Oasis says Vail Resorts shareholders vote to elect Chapek to board",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGNHTGlGc0VteVJOWUhzbjlWYmlfeEVHMV90M3Z4Sl9HSVZhd1NMNnBCRDB3bndaMWVtVnNmal9yV1BRQm9Fa1RMYnk1TXdDRlMzM09oSEJCTzhQZE1xSXRKdS04a1NPNEFGdVp0TjJoYkNPRV9JSEpkUWozTFYwYUhVRUl0cW5KM2JpMUsyWEhtODBsWXVEMU5ucUFuT3RPZFM3V2pmajdLV0hGZEs5bVAyTXZJOUd2Sy1MWjhvMEI?oc=5",
+      "pubDate": "2026-12-15T21:48:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Българското предложение за \"Оскар\" влезе в краткия списък за най-добър международен филм",
+      "link": "https://www.dnevnik.bg/kultura/2026/12/15/4992476_bulgarskoto_predlojenie_za_oskar_vleze_v_kratkiia/?ref=rss",
+      "pubDate": "2026-12-15T21:43:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4992475.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+      "pubDate": "2026-12-15T21:35:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Frustrated With Trump, Canada and Mexico Turn to Each Other",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/frustrated-with-trump-canada-and-mexico-turn-to-each-other",
+      "pubDate": "2026-12-15T21:33:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "US Expects China Tariff Truce Extension as G20 Trade Talks Continue",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/us-expects-china-tariff-truce-extension-as-g20-trade-talks-continue",
+      "pubDate": "2026-12-15T21:32:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
+      "pubDate": "2026-12-15T21:32:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Oracle jumps but US stocks close down as energy shares weigh",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+      "pubDate": "2026-12-15T21:31:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Why Falling Wholesale Food Prices May Not Ease Grocery Bills",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-falling-wholesale-food-prices-may-not-ease-grocery-bills",
+      "pubDate": "2026-12-15T21:30:26.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Прокуратурата прекрати разследването за полетите на Пеевски",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/15/4992473_prokuraturata_prekrati_razsledvaneto_za_poletite_na/?ref=rss",
+      "pubDate": "2026-12-15T21:21:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4971576.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Computing an inverse modulo a power of two",
+      "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "pubDate": "2026-12-15T21:20:18.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Васил Терзиев провери работата по газификацията на пет студентски общежития",
+      "link": "https://www.actualno.com/sofia/vasil-terziev-proveri-rabotata-po-gazifikacijata-na-pet-studentski-obshtejitija-news_2675212.html",
+      "pubDate": "2026-12-15T21:14:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/15/45783cb5b6e2cf244f96f470ed2642be_2675212_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "pubDate": "2026-12-15T21:04:11.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Радар за икономика: Най-важните новини на 15 декември 2026 г.",
+      "link": "https://www.actualno.com/economy/radar-za-ikonomika-naj-vajnite-novini-na-15-dekemvri-2026-g-news_2675115.html",
+      "pubDate": "2026-12-15T21:00:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/15/652a9956b7bda6af3a156691bb16a263_2675115_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Русия подпали части от Киев, убити и ранени при атаки и срещу други украински градове (ВИДЕО)",
+      "link": "https://www.actualno.com/europe/rusija-podpali-chasti-ot-kiev-ubiti-i-raneni-pri-ataki-i-sreshtu-drugi-ukrainski-gradove-video-news_2675276.html",
+      "pubDate": "2026-12-15T20:50:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/15/d9bd6e6c2a86f99d528d0fae7907fea7_2675276_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "link": "https://www.health100.com/phr_privacy_policy",
+      "pubDate": "2026-12-15T20:48:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "BYD challenges design rights to JLR's Defender in UK court",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHNZd0FSUDY3cThjWG9sYndjNnJKSEFGa2UzeWJKamVVLXVhdVItZ0haM1UwNC1iNm44M19pc2RpeXp1QjhJYTlqMEVfdTFnX3B3LVpYZzh4MUUtVnVVcF9LLUszcHBlcFM0MnI1dC10RTR6em55NzJ0bkZwbk5wVmExdnVWRk9DUnc1U3FTd0ZKQnhmSDY5QVUwak54ZHhRSVdSNGQyUQ?oc=5",
+      "pubDate": "2026-12-15T20:43:07.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "link": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "pubDate": "2026-12-15T20:34:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Британският премиер заклейми руската пропаганда на Г-20",
+      "link": "https://www.actualno.com/europe/britanskijat-premier-zaklejmi-ruskata-propaganda-na-g-20-news_2675262.html",
+      "pubDate": "2026-12-15T20:28:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/15/544dfddbd7f52b72576836d797bb8454_2675262_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Вземе ли Борисов пак властта, отменя \"безумията\" на Радев и връща цените на тока и горивата",
+      "link": "https://www.dnevnik.bg/politika/2026/12/15/4992464_vzeme_li_borisov_pak_vlastta_otmenia_bezumiiata_na/?ref=rss",
+      "pubDate": "2026-12-15T20:11:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4992463.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Руснаците набират наемници за Украйна с изкуствен интелект",
+      "link": "https://www.dnevnik.bg/sviat/voinata_v_ukraina/2026/12/15/4992451_rusnacite_nabirat_naemnici_za_ukraina_s_izkustven/?ref=rss",
+      "pubDate": "2026-12-15T20:09:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4992455.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Българското предложение за \"Оскар\" е в краткия списък за \"Най-добър чуждестранен филм\"",
+      "link": "https://boulevardbulgaria.bg/articles/balgarskoto-predlozhenie-za-oskar-e-v-kratkiya-spisak-za-nay-dobar-chuzhdestranen-film",
+      "pubDate": "2026-12-15T20:02:07.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg4NzIyLCJwdXIiOiJibG9iX2lkIn19--49ad26d52db18376ac38126e9c5a59f40997af4a/The-Dreamed-Adventure-e1779375928965.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Най-важните новини за деня: 15 декември 2026 г.",
+      "link": "https://www.actualno.com/society/naj-vajnite-novini-za-denja-15-dekemvri-2026-g-news_2675236.html",
+      "pubDate": "2026-12-15T20:00:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/15/870a60353f1327e913f83172989dd503_2675236_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Не сме тук да правим политически изявления: Посредниците на Тръмп увъртат за руската инвазия",
+      "link": "https://frognews.bg/novini/sme-tuk-pravim-politicheski-iziavleniia-posrednitsite-tramp-uvartat-ruskata-invaziia.html",
+      "pubDate": "2026-12-15T19:55:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/0e12c0bde_1797364265_6b219a293e103.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Pwned Rewind",
+      "link": "https://rewind.haveibeenpwned.com/",
+      "pubDate": "2026-12-15T19:52:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+      "link": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-15T19:52:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "\"Фич\" се фокусира върху това какво прави правителството след 2027 г.",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/15/4992456_fich_se_fokusira_vurhu_tova_kakvo_pravi_pravitelstvoto/?ref=rss",
+      "pubDate": "2026-12-15T19:40:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4992457.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Жители на ''Младост'' подариха студен радиатор на Терзиев заради липсата на парно",
+      "link": "https://offnews.bg/obshtestvo/zhiteli-na-mladost-podariha-studen-radiator-na-terziev-zaradi-lips-880563.html",
+      "pubDate": "2026-12-15T19:31:06.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/15/880563/phpmviuno_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "Европа започва подготовка за собствена пилотирана космическа програма за 10 млрд. евро",
+      "link": "https://frognews.bg/novini/evropa-zapochva-podgotovka-sobstvena-pilotirana-kosmicheska-programa-10-mlrd-evro.html",
+      "pubDate": "2026-12-15T19:30:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/daa127bec_1797362501_6b2193454959c.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "How Germany wants to attract more people to voluntary service",
+      "link": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-15T19:15:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "- DW.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxNQzJtWTUwVkI3UXZtb3BYOVB5dkswSlk3SDdXdlphVW5OdDM3MG9ZWW1hS19VUzVRQ250MGllbnE2WDN6Nl96Ti0zNjVKQ3ZIY3pJMkhzV1JvQkQ4enBHZGx6cEg0VUVsQTV0X0d2MGZPcm9USTd2M2xBTU50bmhibnJtaWRoekg4T3VqdHFmamV6RFlMWWQtSGc3ZjFvNGNEa0tQcE9OV3NNcWdkWXlyc2Etb3l6eXFBNlgwQ2VzNUJVLXBXWmI5TUs2U1ltY2NYeUVwOEJGLXg4UmhMSlJ6OEFqQXVQOGIxVUM0eGZUYS1fbmY2VVBnTDRxOE9hZ2VrZWxCRjFiYklwZmthTjVudWgyLTdSUnduNWRJeXhiRzV6eVpIc0k1T0hvcW5iMld4N2t6X3RnN0hyeDNaRE55QTJxb3B4eHFzem9aRkRKLVhxQXlCd0pHdFBsUTB5ZFdxRlZVc1FlOEZ5UTVUc3JfUlZBNG1VdnNNQ09DRkhNcmRabUNUZXozX1ZlTklXOUo1MHRGTXhFRFFnVUdYYlhUSXRwSFpmdWVzYkZGaDM5YUdlLWdNbDlkNl9US1hhajZPQy0ycHlHejVJRjlDUUhGU1pGMXVPUzdjNnRBeHAtLXVqbE0?oc=5",
+      "pubDate": "2026-12-15T19:00:42.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
+    {
+      "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
+      "link": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-15T17:16:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T22:00:07.580Z"
+    },
     {
       "title": "Владислав Панев: ПП и ДБ задължително трябва да имаме единна кандидатура за кмет на София",
       "link": "https://www.actualno.com/politics/vladislav-panev-pp-i-db-zadyljitelno-trjabva-da-imame-edinna-kandidatura-za-kmet-na-sofija-news_2675229.html",
