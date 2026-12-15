@@ -1,9 +1,247 @@
 {
   "windowStart": "2026-12-14T16:32:39.448Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-15T01:00:08.962Z",
-  "totalItems": 119,
+  "lastUpdated": "2026-12-15T04:00:07.832Z",
+  "totalItems": 139,
   "items": [
+    {
+      "title": "Важните събития в България и по света днес",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/15/4991829_vajnite_subitiia_v_bulgariia_i_po_sveta_dnes/?ref=rss",
+      "pubDate": "2026-12-15T04:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991828.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Кой има имен ден днес, 15 декември 2026 г. Честито!",
+      "link": "https://www.actualno.com/society/koj-ima-imen-den-dnes-15-dekemvri-2026-g-chestito-news_2674486.html",
+      "pubDate": "2026-12-15T03:55:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/14/247bd7b9e7eefffac34ff7ed1526eeb4_2674486_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Australia Hit by Wave of Cyberattacks",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/australia-hit-by-wave-of-cyberattacks-video",
+      "pubDate": "2026-12-15T03:51:34.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "грузинци Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZa3E0cXZOWnVwUG1ra2dpZDlBVU51SnRFTmRPcU1CX1Q0VU54SGRoWHl1SWE1RzR5OEpkRmQ4WVhjb3JZOHdqUi1QNVpFMnQ1NEE?oc=5",
+      "pubDate": "2026-12-15T03:47:55.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "екатерина захариева Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tbEtIbkFmQnhVVlM2N3BMc3pPWnRzdGd5eXBfUVFtWHBfTkpfTjVjQl9KWHdPaTM0UHVUeThkWVM4bGlKZjN2Ul9Sd2ZjdWFaOFV3QzNKaE41bjJyN3B3?oc=5",
+      "pubDate": "2026-12-15T03:47:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "заведения Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcVVjT0tXT2QxQTU0QTBoNldNaEdpWUpHcnVRUF83UDJuU2ZibVcxR2FYUlVMYkVzTUsyWENRcWZ1R1pMdjhIWlpfUGd0LXVobkc4?oc=5",
+      "pubDate": "2026-12-15T03:47:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "енергиен сектор Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01eFdMejE5VEpKNVpQMWE3Wmo1dmN0aHRRVFhpYUlfdld1UlJ0SVg0WEVnbnJYdmxESzJQaEdKZlJVR1hjUnJOV0QwdDF4VUJraFFJMGh5UjM1Zw?oc=5",
+      "pubDate": "2026-12-15T03:47:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+      "pubDate": "2026-12-15T03:26:39.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Thailand Courts Locals With $3 Deals to Counter Tourism Slump",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/thailand-courts-locals-with-3-deals-to-counter-tourism-slump",
+      "pubDate": "2026-12-15T03:26:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Teen pleads not guilty to murder of Chinese immigrant in New York",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUZWQzd1eWp0VXp6WU5kaGFEdjVIRW1tUkgydkpWNFBRTk1VREQwS1FERGVEcVBneDAyTDRGa0UySHhOLVRVc2JqVlduYVBELXVVNEJJbE9wUUM4dkh2bl9ZUGl5MnpvbVk5aWJjZWoxMlQ4Vk04VEZvbzFMS05FYUx4bXRiVkhUbWtYUlBfQXJiTnZKTWpPR2o1eHNxNG9RWkI0TUdRdnE5MmczZldRTkt6WmFVMjUtZHV6VnExU2NLNFQtNFhHdUhR?oc=5",
+      "pubDate": "2026-12-15T03:15:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "In rare move, Australia's central bank pares gold reserves as others buy",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+      "pubDate": "2026-12-15T03:08:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Turkey Wins F-35 Pledge From Trump, Oracle Revenue Beats, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-15/turkey-wins-f-35-pledge-from-trump-oracle-revenue-beats-more",
+      "pubDate": "2026-12-15T02:55:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "LS Corp. Unit Supplies Gold for BOK’s Reserve Diversification",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/ls-corp-unit-supplies-gold-for-bok-s-reserve-diversification",
+      "pubDate": "2026-12-15T02:45:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Xi Arrives for G20 Banquet Dinner at Mar-a-Lago",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/xi-arrives-for-g20-banquet-dinner-at-mar-a-lago-video",
+      "pubDate": "2026-12-15T02:42:18.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "link": "https://taggart-tech.com/edge/",
+      "pubDate": "2026-12-15T01:44:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "pubDate": "2026-12-15T01:41:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Vaught's Conjecture Is False",
+      "link": "https://hexagonmath.org/2612.01919v1",
+      "pubDate": "2026-12-15T00:42:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "pubDate": "2026-12-15T00:41:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+      "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-14T20:58:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
+    {
+      "title": "Защо в Гърция окупират празни жилища",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05aUk4UjRYNTQ3ZUx3djQ3ZEI3ZkJDUW84Snp2ZGE3bnViNWtBMjVhdUtwQ1VFQjVyZVFDUERXRUE1SnZrR09PQndmR0FjT0I0R0YtR3R3bzZGTHhPT3M0Sk5sZnBpUDhwZWpPYmMzZmRwcnBWc3dn0gF3QVVfeXFMUFZwN3kxYnlWd2lNMWRpU0NHRXUwajgtRnFEX041OXNCQWNtNWpsRUxvTVVCRXU5Z0E2blp2d2QzUG1wV1ZhaFQ1WUtzdjRjZVdiZkRYSHQtaWdtUHBjUHQ2d1VxZzh1emlXU2x4T1BRS19JY01UaGs?oc=5",
+      "pubDate": "2026-12-14T15:48:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-15T04:00:07.832Z"
+    },
     {
       "title": "US judge blocks Trump administration's election, immigration conditions on counterterrorism grants",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT2hmNDN5Y1FyV2dqdlFYMFBMNm9KcWd3bXNIZW5kbHlYV2hsbXdlRzZfdTVTM3MtdlNlZW9SOHZ3X1A1NFRqd0Z1dW8teXNUN1RnSVVyZzF4OTVYX3FIVWpYQVJQR0hQdENobEVRNHAxMWFqVjhvdVV4Q0FJUjk1ZXIzQW1IRG1pTkVxX3hmSERKTFl3NTkzSmdzOUtieEhwVDhSQUFNS1RmWnFuNUthNUtoaWNMNEw4UER3c2xTMA?oc=5",
