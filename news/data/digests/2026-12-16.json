@@ -1,0 +1,130 @@
+{
+  "updatedAt": "2026-12-16T16:32:43.427Z",
+  "overview": "Денят бе белязан от търговското споразумение между ЕС и Индия, най-голямата размяна на военнопленници между Русия и Украйна и руските ракетни удари по Киев. В България продължава скандалът с онколекарствата в Пловдив, а разследване и скандал около Nvidia привлякоха вниманието.",
+  "stories": [
+    {
+      "category": "Икономика",
+      "headline": "ЕС и Индия подписаха мащабно споразумение за свободна търговия",
+      "summary": "ЕС и Индия подписаха мащабно споразумение за свободна търговия, което премахва или намалява митата за 96,6% от европейските стоки. Сделката е представена като знак за отдалечаване от Тръмп.",
+      "ids": [
+        14,
+        41,
+        45,
+        69
+      ],
+      "link": "https://offnews.bg/sviat/es-i-india-podpisaha-mashtabno-sporazumenie-za-svobodna-targovia-880643.html",
+      "sources": [
+        "DW",
+        "OffNews",
+        "Bloomberg",
+        "Club Z",
+        "Dnevnik"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Русия и Украйна размениха по 502 военнопленници",
+      "summary": "Размяната е най-голямата досега и се проведе в присъствието на специални пратеници на САЩ. Защитници на Азовстал се завърнаха в Украйна след повече от четири години плен.",
+      "ids": [
+        49,
+        72,
+        73,
+        143,
+        300,
+        352,
+        371,
+        380
+      ],
+      "link": "https://offnews.bg/sviat/zashtitnitci-na-azovstal-se-zavarnaha-v-ukrajna-sled-poveche-ot-4-godi-880629.html",
+      "sources": [
+        "FrogNews",
+        "OffNews",
+        "Mediapool",
+        "DW",
+        "Actualno",
+        "Reuters",
+        "Dnevnik"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Руски ракетни удари по Киев убиха най-малко седем души",
+      "summary": "При атаките има и ранени, сред които четири деца. Удари са нанесени и по други украински градове.",
+      "ids": [
+        124,
+        196,
+        236,
+        251,
+        319
+      ],
+      "link": "https://www.mediapool.bg/voina-v-ukraina/sedem-zaginali-v-kiev-pri-ruski-raketen-udar/",
+      "sources": [
+        "Mediapool",
+        "DW България",
+        "Dnevnik",
+        "FrogNews",
+        "Actualno"
+      ]
+    },
+    {
+      "category": "Здравеопазване",
+      "headline": "Схема с онколекарства в Пловдив: деветима задържани и щети за 3 млн. евро",
+      "summary": "Над 200 пациенти са получавали вливания с неясно съдържание, а лекарствата са изнасяни в чужбина. Прокуратурата и ДБ говорят за покровителство и за ощетени онкоболни деца.",
+      "ids": [
+        51,
+        147,
+        153,
+        162,
+        163,
+        185,
+        194,
+        198,
+        212,
+        219,
+        228,
+        235,
+        254,
+        349,
+        360,
+        366
+      ],
+      "link": "https://offnews.bg/zdrave/shema-s-onkolekarstva-za-3-mln-evro-nad-200-patcienti-sa-poluchavali-880560.html",
+      "sources": [
+        "FrogNews",
+        "Свободна точка",
+        "Dnevnik",
+        "DW",
+        "Actualno",
+        "OffNews",
+        "Mediapool",
+        "Club Z",
+        "Boulevard Bulgaria"
+      ]
+    },
+    {
+      "category": "Технологии",
+      "headline": "Разследване срещу Nvidia и признания на Дженсън Хуанг",
+      "summary": "NY AG откри проверка срещу Nvidia, а главният изпълнителен директор Дженсън Хуанг призна за още извънбрачни връзки. Nvidia спря доставките на няколко AI чипа за Китай.",
+      "ids": [
+        1,
+        7,
+        30,
+        47,
+        90,
+        110,
+        215,
+        218,
+        268,
+        273,
+        274,
+        289
+      ],
+      "link": "https://boulevardbulgaria.bg/articles/shefat-na-nvidia-e-priznal-za-oshte-izvanbrachni-vrazki-sas-slovenka-i-tayvanka",
+      "sources": [
+        "Bloomberg",
+        "Boulevard Bulgaria",
+        "Reuters"
+      ]
+    }
+  ]
+}
