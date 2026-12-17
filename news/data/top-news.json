@@ -1,129 +1,165 @@
 {
-  "updatedAt": "2026-12-16T16:32:43.427Z",
-  "overview": "Денят бе белязан от търговското споразумение между ЕС и Индия, най-голямата размяна на военнопленници между Русия и Украйна и руските ракетни удари по Киев. В България продължава скандалът с онколекарствата в Пловдив, а разследване и скандал около Nvidia привлякоха вниманието.",
+  "updatedAt": "2026-12-17T16:30:40.562Z",
+  "overview": "Денят бе белязан от отхвърленото от Конгреса вето на Тръмп за досиетата „Епстийн“, скандала с онколекарствата в Пловдив и рекордна глоба на ЕК срещу TikTok. ЕЦБ повиши лихвите и избра нов ръководител, а ЕС прие нов пакет санкции срещу Русия.",
   "stories": [
     {
-      "category": "Икономика",
-      "headline": "ЕС и Индия подписаха мащабно споразумение за свободна търговия",
-      "summary": "ЕС и Индия подписаха мащабно споразумение за свободна търговия, което премахва или намалява митата за 96,6% от европейските стоки. Сделката е представена като знак за отдалечаване от Тръмп.",
-      "ids": [
-        14,
-        41,
-        45,
-        69
-      ],
-      "link": "https://offnews.bg/sviat/es-i-india-podpisaha-mashtabno-sporazumenie-za-svobodna-targovia-880643.html",
-      "sources": [
-        "DW",
-        "OffNews",
-        "Bloomberg",
-        "Club Z",
-        "Dnevnik"
-      ]
-    },
-    {
       "category": "Свят",
-      "headline": "Русия и Украйна размениха по 502 военнопленници",
-      "summary": "Размяната е най-голямата досега и се проведе в присъствието на специални пратеници на САЩ. Защитници на Азовстал се завърнаха в Украйна след повече от четири години плен.",
+      "headline": "Конгресът отхвърли ветото на Тръмп за досиетата „Епстийн“",
+      "summary": "Камарата на представителите отхвърли ветото с 415 срещу 5 гласа. Законът за разсекретяване на досиетата влиза в сила.",
       "ids": [
-        49,
-        72,
-        73,
-        143,
-        300,
-        352,
-        371,
-        380
-      ],
-      "link": "https://offnews.bg/sviat/zashtitnitci-na-azovstal-se-zavarnaha-v-ukrajna-sled-poveche-ot-4-godi-880629.html",
-      "sources": [
-        "FrogNews",
-        "OffNews",
-        "Mediapool",
-        "DW",
-        "Actualno",
-        "Reuters",
-        "Dnevnik"
-      ]
-    },
-    {
-      "category": "Свят",
-      "headline": "Руски ракетни удари по Киев убиха най-малко седем души",
-      "summary": "При атаките има и ранени, сред които четири деца. Удари са нанесени и по други украински градове.",
-      "ids": [
-        124,
-        196,
-        236,
+        12,
+        15,
+        20,
+        31,
+        34,
+        37,
+        189,
+        215,
+        221,
+        226,
+        247,
         251,
-        319
+        322
       ],
-      "link": "https://www.mediapool.bg/voina-v-ukraina/sedem-zaginali-v-kiev-pri-ruski-raketen-udar/",
+      "link": "https://frognews.bg/novini/415-sreshtu-5-glasa-kamarata-othvarli-vetoto-tramp-dosietata-epstiin.html",
       "sources": [
-        "Mediapool",
-        "DW България",
-        "Dnevnik",
+        "Actualno",
         "FrogNews",
-        "Actualno"
+        "Club Z",
+        "Bloomberg",
+        "DW",
+        "DW България",
+        "Boulevard Bulgaria",
+        "Reuters"
       ]
     },
     {
       "category": "Здравеопазване",
-      "headline": "Схема с онколекарства в Пловдив: деветима задържани и щети за 3 млн. евро",
-      "summary": "Над 200 пациенти са получавали вливания с неясно съдържание, а лекарствата са изнасяни в чужбина. Прокуратурата и ДБ говорят за покровителство и за ощетени онкоболни деца.",
+      "headline": "Скандал с онколекарства: уволнени директори и повдигнати обвинения",
+      "summary": "Здравният министър освободи директорите на УМБАЛ „Св. Георги“ и УМБАЛ „Пловдив“. Прокуратурата обвини петима за щета на НЗОК от 1,83 млн. евро.",
       "ids": [
-        51,
-        147,
-        153,
-        162,
-        163,
-        185,
-        194,
-        198,
-        212,
-        219,
-        228,
+        3,
+        26,
+        32,
+        44,
+        46,
+        47,
+        61,
+        69,
+        70,
+        79,
+        92,
+        119,
+        133,
+        143,
+        145,
+        159,
+        166,
+        171,
+        178,
+        181,
+        197,
+        199,
+        202,
+        207,
+        218,
+        220,
         235,
-        254,
-        349,
-        360,
-        366
+        242,
+        348,
+        366,
+        376,
+        384
       ],
-      "link": "https://offnews.bg/zdrave/shema-s-onkolekarstva-za-3-mln-evro-nad-200-patcienti-sa-poluchavali-880560.html",
+      "link": "https://boulevardbulgaria.bg/articles/zdravniyat-ministar-osvobozhdava-direktorite-na-umbal-sv-georgi-i-umbal-plovdiv",
       "sources": [
         "FrogNews",
-        "Свободна точка",
-        "Dnevnik",
-        "DW",
         "Actualno",
         "OffNews",
         "Mediapool",
+        "Свободна точка",
         "Club Z",
-        "Boulevard Bulgaria"
+        "Boulevard Bulgaria",
+        "DW България",
+        "Dnevnik",
+        "Капитал"
       ]
     },
     {
       "category": "Технологии",
-      "headline": "Разследване срещу Nvidia и признания на Дженсън Хуанг",
-      "summary": "NY AG откри проверка срещу Nvidia, а главният изпълнителен директор Дженсън Хуанг призна за още извънбрачни връзки. Nvidia спря доставките на няколко AI чипа за Китай.",
+      "headline": "ЕК глоби TikTok с рекордни близо 2 млрд. евро",
+      "summary": "Европейската комисия наложи глоба от 1,91 млрд. евро заради пристрастяващ дизайн, достъпен и за деца.",
       "ids": [
-        1,
-        7,
-        30,
-        47,
-        90,
-        110,
-        215,
-        218,
-        268,
-        273,
-        274,
-        289
+        60,
+        87,
+        89,
+        96,
+        101,
+        136,
+        140
       ],
-      "link": "https://boulevardbulgaria.bg/articles/shefat-na-nvidia-e-priznal-za-oshte-izvanbrachni-vrazki-sas-slovenka-i-tayvanka",
+      "link": "https://offnews.bg/evropa/ek-nalozhi-globa-ot-1-91-mlrd-evro-na-tiktok-zaradi-pristrastiavasht-880712.html",
       "sources": [
-        "Bloomberg",
+        "OffNews",
         "Boulevard Bulgaria",
-        "Reuters"
+        "Свободна точка",
+        "Dnevnik",
+        "Reuters",
+        "FrogNews",
+        "Hacker News",
+        "Капитал"
+      ]
+    },
+    {
+      "category": "Икономика",
+      "headline": "ЕЦБ вдигна лихвите и избра Пабло Ернандес де Кос за наследник на Лагард",
+      "summary": "Европейската централна банка повиши лихвите за последен път през 2026 г. Пабло Ернандес де Кос поема поста от Лагард през февруари 2027 г.",
+      "ids": [
+        71,
+        84,
+        126,
+        239,
+        246,
+        263,
+        284,
+        311
+      ],
+      "link": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/17/4993278_ecb_ochakvano_vdigna_lihvite_za_posleden_put_prez_2026/?ref=rss",
+      "sources": [
+        "DW",
+        "Капитал",
+        "Mediapool",
+        "FrogNews",
+        "Dnevnik",
+        "Club Z",
+        "Bloomberg",
+        "DW България"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "ЕС прие нов пакет санкции срещу Русия и ограничения за руски визи",
+      "summary": "ЕС наложи санкции, засягащи руски спортисти и крипто, и се ангажира да ограничи руските визи. Румен Радев се обяви против пълната забрана за визи за руски граждани.",
+      "ids": [
+        56,
+        88,
+        125,
+        237,
+        262,
+        332,
+        342,
+        343,
+        357
+      ],
+      "link": "https://boulevardbulgaria.bg/articles/radev-brani-demokratsiyata-v-rusiya-kato-se-protivopostavya-na-palnata-zabrana-za-vizi-za-ruski-grazhdani",
+      "sources": [
+        "Reuters",
+        "DW България",
+        "Dnevnik",
+        "Boulevard Bulgaria",
+        "Club Z",
+        "FrogNews",
+        "Bloomberg"
       ]
     }
   ]

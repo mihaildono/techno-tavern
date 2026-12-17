@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.technotavern.com/</loc>
-    <lastmod>2026-12-17T16:00:07.532Z</lastmod>
+    <lastmod>2026-12-17T16:30:10.440Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.technotavern.com/obzor/</loc>
-    <lastmod>2026-12-16T16:32:43.427Z</lastmod>
+    <lastmod>2026-12-17T16:30:40.562Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.technotavern.com/obzor/2026-12-17/</loc>
+    <lastmod>2026-12-17T16:30:40.562Z</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.technotavern.com/obzor/2026-12-16/</loc>
