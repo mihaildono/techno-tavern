@@ -1,9 +1,335 @@
 {
   "windowStart": "2026-12-16T16:32:44.903Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-16T22:00:08.273Z",
-  "totalItems": 102,
+  "lastUpdated": "2026-12-17T01:00:07.997Z",
+  "totalItems": 129,
   "items": [
+    {
+      "title": "шеф на бта Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3N2c2WjdyWEhKRVE5aHBSSGNnM2xHSXAyMndNMWYyV0tnQ3hnVFlnMHRCM0Q0cHN0NjlJVFdsVFViRzIzNHZHR2VWOXMwNTF3Q3JZaw?oc=5",
+      "pubDate": "2026-12-17T00:56:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Lutnick Strikes Combative Tone Ahead of Hearing on Nvidia Chips",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-strikes-combative-tone-ahead-of-hearing-video",
+      "pubDate": "2026-12-17T00:38:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-17T00:38:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Carney Fined $69 for Not Disclosing Friendship With Telesat CEO",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/carney-fined-69-for-not-disclosing-friendship-with-telesat-ceo",
+      "pubDate": "2026-12-17T00:36:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Anthropic Seeks $17 Billion For Nvidia Chips: Sources",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/anthropic-seeks-17-billion-for-nvidia-chips-sources-video",
+      "pubDate": "2026-12-17T00:35:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Australia Unemployment Unexpectedly Falls Despite Rate Hikes",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
+      "pubDate": "2026-12-17T00:31:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Nidec Rises on Profit Outlook Despite Lack of Auditor Sign-Off",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
+      "pubDate": "2026-12-17T00:26:30.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "EU leaders show support for Zelenskiy after Trump's G20 criticism",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE41c3FSNVptcC0xU1dnSFQydEZieWM1VTFiMEJCc2lwZW5CRlBRN2VRMmcxT1BxMFJWdVNHcFByQWY0MjhSY2twZXFLNHNqWmlUdndHN242bG5Vck5Nckdpc1k4Y2VmQUpNRFlHNU9lUEtfeWRzMElvWEFnWG5MS1JRSDRoN2twOUE0SFU4RjUxWW1yMGZCcV9lLWtLdGp3YVIyNQ?oc=5",
+      "pubDate": "2026-12-17T00:18:39.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "pubDate": "2026-12-17T00:15:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Швеция постигна целта за „общество без тютюнев дим“ 14 години преди срока на ЕС",
+      "link": "https://www.actualno.com/europe/shvecija-postigna-celta-za-obshtestvo-bez-tutunev-dim-14-godini-predi-sroka-na-es-news_2676095.html",
+      "pubDate": "2026-12-17T00:15:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/17/5bf0e5fc2294b7006a69a06b3bd02594_2676095_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "pubDate": "2026-12-17T00:04:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "В Холивуд правят филм за Зеленски, ето кой ще изиграе ролята на украинския президент",
+      "link": "https://www.actualno.com/cinema/v-holivud-pravjat-film-za-zelenski-eto-koj-shte-izigrae-roljata-na-ukrainskija-prezident-news_2676096.html",
+      "pubDate": "2026-12-17T00:02:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/17/23a0eb104c8a023e57b2ff9c4ba824cc_2676096_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "pubDate": "2026-12-16T23:45:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "pubDate": "2026-12-16T23:44:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Естония отпуска 4,5 млн. евро за възстановяване на железопътния транспорт в Украйна",
+      "link": "https://www.actualno.com/europe/estonija-otpuska-45-mln-evro-za-vyzstanovjavane-na-jelezopytnija-transport-v-ukrajna-news_2676094.html",
+      "pubDate": "2026-12-16T23:40:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/17/ed5bcbe8e5784f36341ce5296866b9eb_2676094_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "LyondellBasell says fire at Texas Channelview chemicals complex extinguished",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0dCWi02VVc0N1VQV1Zwb2dlU093WUVmVnVFOTRKZlpuRGdwZzA4YWZXYS1EOFJpaV84cElXTjdVbnpnaF9wODF3bWtXcVpObDBYTmF4YXRiWlBVR1ZSWVhac25UUEI4SVNDVC15ZXZqa3RGMzI0Sm5qOHRZSDdCLUpjem1jZEgwX3NqSXZEREdJVnp1ejFSZ0Y0ZVpfLWgxVjZ1X19rTDZrTi1NS3NnSUM5bjFHbDd2ODN4Q01n?oc=5",
+      "pubDate": "2026-12-16T23:30:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Character.AI gets court approval to sell its business for $25 million",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
+      "pubDate": "2026-12-16T23:28:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Муцунски: Историята, езикът и идентичността не трябва да са условия за членство в ЕС",
+      "link": "https://www.actualno.com/balkani/mucunski-istorijata-ezikyt-i-identichnostta-ne-trjabva-da-sa-uslovija-za-chlenstvo-v-es-news_2676090.html",
+      "pubDate": "2026-12-16T23:25:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/17/7f67392b8a740ece7c1613a98f9de78c_2676090_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Разбиха тайна криптоферма с 87 устройства край Берковица",
+      "link": "https://www.actualno.com/crime/razbiha-tajna-kriptoferma-s-87-ustrojstva-kraj-berkovica-news_2676087.html",
+      "pubDate": "2026-12-16T23:11:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/17/c9af2e3a220df64ea98a16e5b074206d_2676087_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Николай Кръстев Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZW8xMFhNY3Y3ajl6T0VuWHhXYzNNWGpJWHVObk1JNWFJa2NUUF9VSmZRcTl5YUQ4WTk1dW5TbjlvLXNKU1I2a3pYclMwamF6cEFPZkZCNXQ5dw?oc=5",
+      "pubDate": "2026-12-16T23:06:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "онколекарства Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XTC1GUDNsS3hOWVZXRXZ3czU5V1VQYVhUcENUMGcyNGQ0Yzlma1M1QXU0cHVyQ2UwOFRkc3hFbjgyTmFnQnNKYUItazE4aUZDU1NFV3NhSQ?oc=5",
+      "pubDate": "2026-12-16T23:05:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "неизплатени задължения Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yNnFmbmpWZ2otaHBRSmgwLXhReGxFNzV3eHFUMDdoVTZlZ3R0cTN6QXZBQjE0STFKX19pOTI2eDJzbnZxdEFsdmV5dHFYX3czVHI2TWMzVkZGMHNIV2FsakJvNFhkZw?oc=5",
+      "pubDate": "2026-12-16T23:05:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "момчил мравов Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03emZSQklsV1VkS2hXZTRfOTdQTGlvbGlHT1hJb3ZmYWlFNS14VUZHbEZHZjBVdU4wT3JQMWVocGJmZGNjaHN2MTRvVTNrRlZUZDNxbkJXbDE?oc=5",
+      "pubDate": "2026-12-16T23:05:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pubDate": "2026-12-16T23:02:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+      "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-16T22:42:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Слънчево и до 12 градуса днес",
+      "link": "https://offnews.bg/obshtestvo/slanchevo-i-do-12-gradusa-dnes-880653.html",
+      "pubDate": "2026-12-16T22:27:29.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/16/880653/phpzoqt8r_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
+    {
+      "title": "Данъкоплатците ще платят над 8.2 млн. евро обезщетение на фирмата \"Еко Трейдинг Къмпани\"",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/17/4992971_danukoplatcite_shte_platiat_nad_82_mln_evro/?ref=rss",
+      "pubDate": "2026-12-16T22:15:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_999535.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-17T01:00:07.997Z"
+    },
     {
       "title": "Ливърпул поведе с 4:0, но трябваше да се бори до края за място на полуфиналите",
       "link": "https://www.actualno.com/football/livyrpul-povede-s-40-no-trjabvashe-da-se-bori-do-kraja-za-mjasto-na-polufinalite-news_2676075.html",
