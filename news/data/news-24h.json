@@ -1,9 +1,628 @@
 {
   "windowStart": "2026-12-18T16:30:52.401Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-19T13:00:16.570Z",
-  "totalItems": 279,
+  "lastUpdated": "2026-12-19T16:00:07.578Z",
+  "totalItems": 319,
   "items": [
+    {
+      "title": "Брак на 14-годишна възраст: В окупираната от Русия част на Запорожка област е позволено по \"закон\"",
+      "link": "https://www.actualno.com/europe/brak-na-14-godishna-vyzrast-v-okupiranata-ot-rusija-chast-na-zaporojka-oblast-e-pozvoleno-po-zakon-news_2677870.html",
+      "pubDate": "2026-12-19T15:56:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/19/b6b5325bf2c3db57bf1d0a7fabfb7dd1_2677870_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Лебед предизвика задръстване на Аспаруховия мост",
+      "link": "https://offnews.bg/obshtestvo/lebed-predizvika-zadrastvane-na-asparuhovia-most-880847.html",
+      "pubDate": "2026-12-19T15:52:11.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/19/880847/php6ijiai_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Украински дронове удариха петролна рафинерия в Краснодарския край",
+      "link": "https://offnews.bg/sviat/ukrainski-dronove-udariha-petrolna-rafineria-v-krasnodarskia-kraj-880846.html",
+      "pubDate": "2026-12-19T15:46:03.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/19/880846/phpjlkejv_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Избраха новия шеф на таекуондото след пет часа скандали и оттегляне на Калоян Бинев",
+      "link": "https://boulevardbulgaria.bg/articles/izbraha-noviya-shef-na-taekuondoto-sled-pet-chasa-skandali-i-otteglyane-na-kaloyan-binev",
+      "pubDate": "2026-12-19T15:43:03.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg5Nzc3LCJwdXIiOiJibG9iX2lkIn19--ffe58fb8677a590a98b0a875c7c4c780e348d4cf/%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%BE%20%D0%B3%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%20.jpeg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Франция е в очакване на безредици в пика на коледния пазар",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/19/4994029_franciia_e_v_ochakvane_na_bezredici_v_pika_na/?ref=rss",
+      "pubDate": "2026-12-19T15:41:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994026.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "След 5-часови дебати, скандали и един отказ: Избраха нов председател на Българската федерация по таекуондо",
+      "link": "https://www.actualno.com/moresport/sled-5-chasovi-debati-skandali-i-edin-otkaz-izbraha-nov-predsedatel-na-bylgarskata-federacija-po-taekuondo-news_2677865.html",
+      "pubDate": "2026-12-19T15:40:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/19/156fea2ec3d136a8c44bb18aa754d7d5_2677865_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Проф. Александрова: Здравеопазването работи за 30-40 фамилии, свързани с фармацевтични компании",
+      "link": "https://offnews.bg/zdrave/prof-aleksandrova-zdraveopazvaneto-raboti-za-30-40-familii-svarzani-880845.html",
+      "pubDate": "2026-12-19T15:37:03.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/19/880845/phpyu3jsi_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Lithuania: Parked Ryanair jet hit by cigarette-smuggling balloon",
+      "link": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-19T15:37:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "FDA clears cancer blood test, but does it save lives?",
+      "link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-19T15:36:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Исторически триумф отвъд Океана! Томас Мюлер спази обещанието си след загубата от Меси през 2025 година",
+      "link": "https://www.actualno.com/moresport/istoricheski-triumf-otvyd-okeana-tomas-muler-spazi-obeshtanieto-si-sled-zagubata-ot-mesi-prez-2025-godina-news_2677852.html",
+      "pubDate": "2026-12-19T15:34:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/19/c7310c93587435e3b5da53383d5778cc_2677852_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Естония завърши огромен проект за укрепване на границата с Русия",
+      "link": "https://www.actualno.com/europe/estonija-zavyrshi-ogromen-proekt-za-ukrepvane-na-granicata-s-rusija-news_2677862.html",
+      "pubDate": "2026-12-19T15:33:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/19/6a4b8a1db03979609024fbff5c8a9e54_2677862_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "„Оперативна некомпетентност“. Полети закъсняха на летището в София. Министър назначи проверка и заплаши с глоби",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQjJHUUtTWEpjVWt0X3ZRZkZNY2U2MUZTRmh3S25lcUhZOXpLbl9HN01hMWdQOURaZ0VzSnNfVzl2YjFXNFFQQjY3bjRONzlkNkxVclVXeENLc3EtTEJ0TkN5cmhaQjBVejBORTBVVFYxNW96Nm55UWtxU1BiTTVqOUthUWx4N3BPdFJuXzdTcmNxVzBXT1hTNVhBTmY5QnVCcmd1MF9yVkxSTkJhTWZHZHFGNXY0a0VrbUpHOTZCZTAxSllfc1VQQUk0b25rVnFTdHNPUEZmcFo1V1dUakN3ZQ?oc=5",
+      "pubDate": "2026-12-19T15:30:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Русия прави голяма промяна на Кримския мост. Гори руска ВВС база (САТЕЛИТНИ СНИМКИ)",
+      "link": "https://www.actualno.com/europe/rusija-pravi-goljama-promjana-na-krimskija-most-gori-ruska-vvs-baza-satelitni-snimki-news_2677859.html",
+      "pubDate": "2026-12-19T15:25:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/19/f93f3f83fd13ce8cd3dcea46422bc373_2677859_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "pubDate": "2026-12-19T15:24:58.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Trump Refers to China as Top Chipmaker (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-refers-to-china-as-top-chipmaker-podcast",
+      "pubDate": "2026-12-19T15:21:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Заработи пързалката в парк Възраждане",
+      "link": "https://offnews.bg/obshtestvo/zaraboti-parzalkata-v-park-vazrazhdane-880844.html",
+      "pubDate": "2026-12-19T15:17:29.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/19/880844/phpvm7nom_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+      "link": "https://m.slashdot.org/story/459730",
+      "pubDate": "2026-12-19T15:15:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Thomas Müller wins 36th career trophy with MLS Cup victory",
+      "link": "https://www.dw.com/en/thomas-m%C3%BCller-wins-36th-career-trophy-with-mls-cup-victory/a-80266482?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-19T15:14:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "АЕЖ следи за продължаващ натиск над журналист",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/19/4994032_aej_sledi_za_produljavasht_natisk_nad_jurnalist/?ref=rss",
+      "pubDate": "2026-12-19T15:11:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994031.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Как да победим руската армия с руска салата",
+      "link": "https://clubz.bg/183274",
+      "pubDate": "2026-12-19T15:07:55.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/053-lola-montesko-68-1~151.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "How Struggling Cities Become Investable Again",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+      "pubDate": "2026-12-19T15:04:35.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Държавата готви безпрецедентна операция за изтегляне на танкера „Кайрос“",
+      "link": "https://clubz.bg/183273",
+      "pubDate": "2026-12-19T15:01:09.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/tanker-15.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Балони, натоварени с контрабандни цигари от Беларус, се удариха в самолет на Райънеър",
+      "link": "https://offnews.bg/sviat/baloni-natovareni-s-kontrabandni-tcigari-ot-belarus-se-udariha-v-sam-880843.html",
+      "pubDate": "2026-12-19T15:00:00.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/19/880843/phpklmlvb_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "pubDate": "2026-12-19T15:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+      "pubDate": "2026-12-19T14:56:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Пийт Хегсет описа MAGA с четири думи: Библии, бебета, граници и куршуми",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/19/4994025_piit_hegset_opisa_maga_s_chetiri_dumi_biblii_bebeta/?ref=rss",
+      "pubDate": "2026-12-19T14:53:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994021.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Пожар във френски завод за авиационно оборудване, четирима пострадаха",
+      "link": "https://www.mediapool.bg/svyat/pozhar-vav-frenski-zavod-za-aviatsionno-oborudvane-chetirima-postradaha/",
+      "pubDate": "2026-12-19T14:42:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Trump Threatens S. Korea Over Trade, US Marines Heading to Cuba",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-19/trump-threatens-s-korea-over-trade-us-marines-heading-to-cuba",
+      "pubDate": "2026-12-19T14:36:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Украйна порази голям руски завод за хеликоптери в Ростов на Дон",
+      "link": "https://www.mediapool.bg/voina-v-ukraina/ukraina-porazi-golyam-ruski-zavod-za-helikopteri-v-rostov-na-don/",
+      "pubDate": "2026-12-19T14:22:08.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Примамка, кола с експлозиви и бягство в чужбина. Украйна повдигна обвинения за взрива в Киев, при който бяха убити военни",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV19DTFBHNXNCdlpzcVVpLThpREVVdGswUDI4LTJRYmR1eXh3NlB2NElWeU1BVkZyZ0VnOG9Za20wZ0F4OFpLRXBuN0JmbUtrS0dnRThkYTNaNGZtUTZYZEx6MlNMZmtUMVo4TVFXdmJndjZfYXhSSnlJYm1XMTJkdHowYWpJMG9KYVNqQWJlY0JERWNsVWFrd3NXSUNqQnYyb1VOLXNteS01NFBGaFotN0pwNzgwZnJWWS1qdDc4VndTT0VjQTdNWk1ISTdxUVZFb1h1cTJaQ2lobFhMeDNwNTVCSWJfX2FiSjBDVlRR?oc=5",
+      "pubDate": "2026-12-19T14:20:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "pubDate": "2026-12-19T14:17:35.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Пожарникари излязоха на протест срещу съкращения, МВР не отстъпва",
+      "link": "https://clubz.bg/183272",
+      "pubDate": "2026-12-19T14:15:22.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/stestvie-14.jpeg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Румънският президент: Дроновете, които удариха 3 търговски кораба в Черно море, са руски",
+      "link": "https://boulevardbulgaria.bg/articles/rumanskiyat-prezident-dronovete-koito-udariha-3-targovski-koraba-v-cherno-more-sa-ruski",
+      "pubDate": "2026-12-19T14:13:59.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg5NzcwLCJwdXIiOiJibG9iX2lkIn19--6110f4ac49c4b13af949588c288fc27ce4a1afa5/dan%20.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Румъния обвини Русия за нападения срещу търговски кораби",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOTFpd2YySXotcE1TUlhPZTUzdTVmU0hSQTBKLVpsd3VuekY5cWxERTJ3alA2MGRFVDVQdmZlWDd1aFUzWVZvOVdGOGt6RTdTem9VckpsUERDZ1hmN3lZWjc5M29HVUttRkZpSEtDZmE5dmQwOVdfaXh6bE5icHBiWENtUy14RkE5cXJGazhILVXSAZABQVVfeXFMT0tzczZ1ZVlzM2hCVzdJelNwNHN2eGZ3SzdHc0ZOd3FCc05Jd3ZnbUhiVS1UTlNqR2xXV2JIRVk5b1BxbkZxVE1UYk9YdTVWeWhsN20wTkd2ZmFPSVRmOTgzalFLMDlJNllqWm1NeUJ5Mm9OQVRYcXdxQ192bnJzWnNTcTZ1TDRMckRpZHhxaENH?oc=5",
+      "pubDate": "2026-12-19T14:13:30.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+      "pubDate": "2026-12-19T14:12:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "pubDate": "2026-12-19T14:06:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "\"Без съмнение\": Руски дронове са ударили търговските кораби в румънски води",
+      "link": "https://www.mediapool.bg/svyat/bez-samnenie-ruski-dronove-sa-udarili-targovskite-korabi-v-rumanski-vodi/",
+      "pubDate": "2026-12-19T13:54:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Япония обеща 3.5 млрд. долара подкрепа за Украйна",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/19/4994006_iaponiia_obeshta_35_mlrd_dolara_podkrepa_za_ukraina/?ref=rss",
+      "pubDate": "2026-12-19T13:47:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4993999.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Банско преговаря за постоянно базиран хеликоптер в града",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/19/4994019_bansko_pregovaria_za_postoianno_baziran_helikopter_v/?ref=rss",
+      "pubDate": "2026-12-19T13:46:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994018.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Оперативна некомпетентност: Проверяват концесионера на софийското летище след новите закъснения",
+      "link": "https://frognews.bg/novini/operativna-nekompetentnost-proveriavat-kontsesionera-sofiiskoto-letishte-sled-novite-zakasneniia.html",
+      "pubDate": "2026-12-19T13:40:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/95d3be638_1797687592_6b268928a43d5.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "pubDate": "2026-12-19T13:39:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "The Wastefulness of Tech",
+      "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "pubDate": "2026-12-19T13:30:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Радев отмени решението на Гюров за изваждане на 1,4 млрд. евро от ББР",
+      "link": "https://clubz.bg/183271",
+      "pubDate": "2026-12-19T13:28:50.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/collage_fotor-opas-12.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "АЕЖ: Журналистката Деси Николова е жертва на тромоз заради работата си",
+      "link": "https://www.mediapool.bg/bulgaria/aezh-zhurnalistkata-desi-nikolova-e-zhertva-na-tromoz-zaradi-rabotata-si/",
+      "pubDate": "2026-12-19T13:25:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Транспортният министър назначи проверка на летището в София заради нови закъснения на полети",
+      "link": "https://boulevardbulgaria.bg/articles/transportniyat-ministar-naznachi-proverka-na-letishteto-v-sofiya-zaradi-novi-zakasneniya-na-poleti",
+      "pubDate": "2026-12-19T13:20:08.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg0NDkyLCJwdXIiOiJibG9iX2lkIn19--f1c510b5328fe780d2d06fdae421344f18c97ff0/%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%20%D0%9F%D0%B5%D0%B5%D0%B2.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "„Няма съмнение“. Руски дронове са ударили трите кораба във водите на Румъния. Изстреляни са от Крим",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNllTT3l0RjJ3NHZ6YXJmaVd5NGdyN2JSaHEzSDdwSHZHUG5OTHdGQl9IU0pVYV9kdDZudlFnNm5obi1XMDl0U3F1S2VBVkdRazRYeXE4RGJ4UUExaFhmaFl4aFBVeVY1SkFKb0QybTFxLVBzUFJnOHVoaEVNOHNwUXhzRkloRU9JRHdLZ1dfbUowSHpKcjdCbldDZ0JBYXU1Y1hDSmJRNjlVQnByaXhVQ0Z4NExmN2Z3X3Y0LXo5RkxTYzhndHBOWHZFM2FsZnBDb0E?oc=5",
+      "pubDate": "2026-12-19T13:07:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Под руски обстрел: как работи украинската икономика",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzBJT2pXTVBJbXQxR3dFUkxTdlhFMUktamhSb0o3ZkJiazR4cG84d3hkd3I1dUtwOFlYZmc3RmJrQWJzLTJKY194aHVMVnRmLXo1VlhnUlc2alU4OUZYbjNnWkhka2ZQOWRoVnpJbXdaTVR5NG5aUDhkNTV3cEpENnJJUlVHNUZpQU1z0gGLAUFVX3lxTE9yOWE5TDgzekZndHVrTmtwR3N4MEp3RXdOdG9Jakg0TC14Y3pnMGdORGRkYUZvTTVwaGZ5ZWFqOUxvNlJCZEFFUGFxd0ZFUkFuRmdQRkRHdXNwZUoyamFaSmhtTmV2ZzhjWHJlTVRMcXRLU1Ixd3BMSk5CY2JRRUticmtOMmpfNFhrWlE?oc=5",
+      "pubDate": "2026-12-19T13:02:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Днешни съюзници, утрешни врагове? Ще се повтори ли афганистанският сценарий в Газа",
+      "link": "https://frognews.bg/novini/dneshni-saiuznitsi-utreshni-vragove-shte-povtori-afganistanskiiat-stsenarii-gaza.html",
+      "pubDate": "2026-12-19T13:00:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/52aa7681b_1797685350_6b2680661fee4.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "„Beef“ се готви за нов конфликт – започна кастингът за трети сезон",
+      "link": "https://boulevardbulgaria.bg/articles/beef-se-gotvi-za-nov-konflikt-zapochna-kastingat-za-treti-sezon",
+      "pubDate": "2026-12-19T12:29:35.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg5NzQ1LCJwdXIiOiJibG9iX2lkIn19--87e865a83d42b02864d03532e2a6436ed4048efe/beef-oscar-isaac-carey-mulligan-032626-d8ae292559cb47ca9f37977c50d96933.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
+    {
+      "title": "Тръмп заплаши Сеул с изтегляне на войските и обяви намерение за среща с Ким Чен-ун",
+      "link": "https://clubz.bg/183270",
+      "pubDate": "2026-12-19T12:25:31.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/tramop-6.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-19T16:00:07.578Z"
+    },
     {
       "title": "Руска салата: оригиналната рецепта и грешките при нея",
       "link": "https://offnews.bg/obshtestvo/ruska-salata-originalnata-retcepta-i-greshkite-pri-neia-880622.html",
@@ -3321,133 +3940,6 @@
       "source": {
         "name": "Club Z",
         "color": "#607D8B"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "Съдът: Сарафов незаконно е управлявал прокуратурата след 21 юли м.г.",
-      "link": "https://www.capital.bg/politika_i_ikonomika/pravo/2026/12/18/4993833_sudut_sarafov_nezakonno_e_upravliaval_prokuraturata/?ref=rss",
-      "pubDate": "2026-12-18T15:58:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4993834.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "Дрон удари в румънски териториални води танкер, пътуващ към Украйна",
-      "link": "https://clubz.bg/183259",
-      "pubDate": "2026-12-18T15:37:03.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg149/korab-5.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
-      "link": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-18T15:35:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "УЕФА наказа \"Олимпик\" (Марсилия) и \"Левски\". Сагата продължава в съда",
-      "link": "https://boulevardbulgaria.bg/articles/uefa-nakaza-olimpik-marsiliya-i-levski-sagata-prodalzhava-v-sada",
-      "pubDate": "2026-12-18T15:26:52.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjgyNTk4LCJwdXIiOiJibG9iX2lkIn19--ddb1b0fbc9c1a92c1acc497077f94332a44b2310/%D1%83%D0%BB%D1%82%D1%80%D0%B0%D1%81%D0%B8%20%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D0%BA%20%D0%9C%D0%B0%D1%80%D1%81%D0%B8%D0%BB%D0%B8%D1%8F%20.png.jpeg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "УЕФА изключи ;Олимпик; (Марсилия) от евротурнирите, но с 2 г. изпитателен срок",
-      "link": "https://clubz.bg/183258",
-      "pubDate": "2026-12-18T15:19:01.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg149/mersilia~4.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "София и Абу Даби ще бъдат домакини на Световния ден на театъра през 2027 г.",
-      "link": "https://boulevardbulgaria.bg/articles/sofiya-i-abu-dabi-shte-badat-domakini-na-svetovniya-den-na-teatara-prez-2027-g",
-      "pubDate": "2026-12-18T15:10:41.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg5NjE0LCJwdXIiOiJibG9iX2lkIn19--71d9f0be97461d25ba2c9713a1b6df8cf91ce392/ITI-Key-Visual-2.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "Berlin Christmas market attack reshaped how Germany tackles terror",
-      "link": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-18T14:59:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-18T14:51:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "Интервю | Деан Тодоров, iBanFirst: Спестили сме над 80 млн. евро на български компании",
-      "link": "https://www.capital.bg/biznes/finansi/2026/12/18/4984935_za_pet_godini_spestihme_nad_80_mln_evro_na_bulgarski/?ref=rss",
-      "pubDate": "2026-12-18T13:54:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4992139.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      },
-      "firstSeen": "2026-12-18T19:00:08.401Z"
-    },
-    {
-      "title": "Подкаст | Сърбия след взрива в Барич",
-      "link": "https://www.capital.bg/podcast/glasat_na_kapital/2026/12/18/4993618_podkast_surbiia_sled_vzriva_v_barich/?ref=rss",
-      "pubDate": "2026-12-18T13:15:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4993703.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
       },
       "firstSeen": "2026-12-18T19:00:08.401Z"
     }
