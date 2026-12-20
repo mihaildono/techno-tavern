@@ -1,138 +1,131 @@
 {
-  "updatedAt": "2026-12-19T16:30:49.867Z",
-  "overview": "Денят е белязан от руските удари с дронове по търговски кораби в румънски води, аферата с онколекарства в Пловдив и закъсненията на летище „Васил Левски“. Сред международните теми са планираната оръжейна сделка на САЩ с Израел и присъдата срещу Луиджи Манджоне.",
+  "updatedAt": "2026-12-20T16:31:10.427Z",
+  "overview": "Денят беше белязан от насилствени протести в Израел и нови украински удари по Кримския мост. В България внимание привлякоха скандалът с онколекарствата, решението за 1,445 млрд. евро в ББР и утвърждаването на Дъглас Холдър за посланик на САЩ.",
   "stories": [
     {
       "category": "Свят",
-      "headline": "Руски дронове удариха търговски кораби в румънски води",
-      "summary": "Румъния обвини Русия, че с дронове е ударила търговски кораби в нейни териториални води, включително танкер под панамски флаг, чийто капитан е ранен. Румъния свали и руски дрон клас „Шахед“ над Черно море.",
+      "headline": "Протести в Израел прераснаха в насилие, Нетаняху призова за падането на правителството на Айзенкот",
+      "summary": "Протести в Тел Авив срещу правителството на Айзенкот прераснаха в насилие, а Нетаняху призова за падането му. Публикациите съобщават за ранени и арестувани, като Айзенкот заяви, че няма да се оттегли.",
       "ids": [
-        7,
-        52,
-        53,
-        56,
-        65,
-        167,
-        322,
-        323
+        3,
+        28,
+        36,
+        113,
+        118,
+        133,
+        137,
+        161,
+        197,
+        199,
+        225
       ],
-      "link": "https://www.actualno.com/balkani/rumynija-svali-ruski-dron-klas-shahed-nad-cherno-more-news_2677848.html",
+      "link": "https://clubz.bg/183283",
       "sources": [
-        "Actualno",
-        "Boulevard Bulgaria",
-        "DW България",
+        "Reuters",
+        "DW",
         "Mediapool",
+        "DW България",
         "Свободна точка",
+        "Dnevnik",
+        "FrogNews",
         "Club Z",
         "OffNews"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Украински удари спряха движението по Кримския мост",
+      "summary": "Украински удари по Кримския мост спряха изцяло движението по него; според Киев мостът е бил ударен над 20 пъти. Русия съобщава за над 200 дрона и ракети, а по моста е имало повредена арка.",
+      "ids": [
+        13,
+        30,
+        31,
+        35,
+        39,
+        74,
+        119,
+        155,
+        156,
+        163
+      ],
+      "link": "https://www.mediapool.bg/voina-v-ukraina/dvizhenieto-po-krimskiya-most-e-spryano-iztsyalo-sled-novi-ukrainskite-udari/",
+      "sources": [
+        "Mediapool",
+        "Свободна точка",
+        "Boulevard Bulgaria",
+        "Actualno",
+        "Reuters",
+        "FrogNews",
+        "Bloomberg",
+        "OffNews",
+        "Club Z"
       ]
     },
     {
       "category": "Здравеопазване",
-      "headline": "Афера с онколекарства в Пловдив: временни директори, арести и протести",
-      "summary": "След аферата с онколекарствата в Пловдив бяха назначени временни директори на УМБАЛ „Св. Георги“, а трима обвинени остават в ареста. Граждани протестираха срещу престъпленията в медицината, при обиски бяха намерени препарирани вълци и златни кюлчета.",
+      "headline": "Скандал с онколекарствата: ВАС оспори твърденията на Демерджиев",
+      "summary": "ВАС оспори твърденията на Демерджиев за участие на магистрат в схема с онколекарства и го призова да не разпространява непроверени твърдения. Фармацевти настояват за промяна в контрола, като според публикациите няма гаранция, че онкоболните получават предписаната доза.",
       "ids": [
-        98,
-        108,
+        89,
+        112,
         115,
-        128,
-        132,
-        137,
-        150,
-        164,
-        276,
-        282,
-        288,
-        290,
-        302,
-        306,
-        324,
-        326
-      ],
-      "link": "https://boulevardbulgaria.bg/articles/preparirani-valtsi-i-zlatni-kyulcheta-sa-namereni-pri-obiski-sled-aferata-s-onkolekarstva-v-plovdiv",
-      "sources": [
-        "Mediapool",
-        "Boulevard Bulgaria",
-        "Капитал",
-        "FrogNews",
-        "OffNews",
-        "Actualno",
-        "Свободна точка",
-        "Dnevnik"
-      ]
-    },
-    {
-      "category": "Общество",
-      "headline": "Закъснения на полетите на летище „Васил Левски“ и проверка на концесионера",
-      "summary": "Полети на летище „Васил Левски“ закъсняха заради повредена техника и мъгла, а транспортният министър назначи проверка на концесионера и заплаши с глоби. Капитанът се извини, след като самолетите закъсняха с над два часа.",
-      "ids": [
-        31,
-        59,
-        64,
-        84,
-        123,
+        124,
+        125,
         126,
-        130,
-        163,
-        165,
-        166,
-        187
+        173,
+        286
       ],
-      "link": "https://www.actualno.com/society/kapitanyt-se-izvinjava-samoletite-zakysnjavat-s-nad-2-chasa-nov-haos-na-letishte-vasil-levski-news_2677645.html",
+      "link": "https://www.dnevnik.bg/zdrave/2026/12/20/4994096_vas_prizova_demerdjiev_da_ne_razprostraniava/?ref=rss",
       "sources": [
-        "Свободна точка",
-        "FrogNews",
-        "Boulevard Bulgaria",
-        "Actualno",
         "Mediapool",
-        "Club Z",
+        "Boulevard Bulgaria",
+        "Dnevnik",
+        "FrogNews",
+        "Actualno",
         "OffNews"
       ]
     },
     {
-      "category": "Свят",
-      "headline": "САЩ планират оръжейна сделка за Израел за почти 7 млрд. долара",
-      "summary": "Вашингтон иска да изпрати офанзивни оръжия за почти 7 млрд. долара на Израел, което създава ново напрежение между Тръмп и Конгреса. Администрацията на Тръмп е предприела ход за изпращане на оръжия за 7 млрд. долара.",
+      "category": "Икономика",
+      "headline": "Кабинетът „Радев“ остави 1,445 млрд. евро в ББР",
+      "summary": "Кабинетът „Радев“ остави 1,445 млрд. евро в Българската банка за развитие, промени контрола върху тях и премахна задължението за редовни отчети. Критици нарекоха решението „подарък за олигархията“.",
       "ids": [
-        1,
-        5,
-        215
+        79,
+        92,
+        136,
+        141
       ],
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/19/4994036_vashington_iska_da_izprati_ofanzivni_orujiia_za_pochti/?ref=rss",
+      "link": "https://boulevardbulgaria.bg/articles/podarak-za-oligarhiyata-radev-ostavi-1-445-mlrd-evro-v-bbr-i-premahna-zadalzhenieto-za-redovni-otcheti",
       "sources": [
-        "Dnevnik",
-        "FrogNews",
-        "Reuters"
+        "Boulevard Bulgaria",
+        "Свободна точка",
+        "Mediapool",
+        "Club Z",
+        "Actualno"
       ]
     },
     {
-      "category": "Свят",
-      "headline": "Луиджи Манджоне е осъден на 35 години затвор за убийството на директора на UnitedHealthcare",
-      "summary": "Луиджи Манджоне получи 35 години затвор за убийството на директора на UnitedHealthcare. Съпругата на Брайън Томпсън заяви пред съда, че той заслужава доживотен затвор.",
+      "category": "Политика",
+      "headline": "Дъглас Холдър е утвърден за посланик на САЩ в България",
+      "summary": "Сенатът на САЩ утвърди Дъглас Холдър за нов посланик на САЩ в България.",
       "ids": [
-        135,
-        174,
-        211,
-        219,
-        221,
-        227,
-        234,
-        251,
-        253,
-        259,
-        260,
-        261,
-        304,
-        317
+        46,
+        62,
+        71,
+        78,
+        94,
+        98,
+        101
       ],
-      "link": "https://boulevardbulgaria.bg/articles/luidzhi-mandzhone-beshe-osaden-na-35-godini-zatvor-za-ubiystvoto-na-direktora-na-unitedhealthcare",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXB3N0RtalVDMjlYcnZjN0ZhQ3o3RXR0WVhFWVlaTl9TY0I4OGVQY3U3UzUzc1NXQm54dlBYRGV6dWxJWjlDZWY5U2NIVEI0NHpYczBSRVdtbmFVZmZhd0I4VmhMN0hyTElDR2lQNnAydG0yT0padGxvOExINDZ1ajBNODA1bXBxUWlwM1Vxb1Y4Y0ZZS0E?oc=5",
       "sources": [
-        "FrogNews",
         "Boulevard Bulgaria",
-        "Bloomberg",
-        "DW",
-        "Hacker News",
-        "Reuters"
+        "Свободна точка",
+        "Actualno",
+        "OffNews",
+        "FrogNews",
+        "Mediapool",
+        "Club Z"
       ]
     }
   ]

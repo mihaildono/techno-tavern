@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.technotavern.com/obzor/2026-12-20/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Techno Tavern</news:name>
+        <news:language>bg</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:31:10.427Z</news:publication_date>
+      <news:title>Новините за 20 декември 2026: Протести в Израел прераснаха в насилие, Нетаняху призова за падането на правителството на Айзенкот</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.technotavern.com/obzor/2026-12-19/</loc>
     <news:news>
       <news:publication>
@@ -9,17 +20,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T16:30:49.867Z</news:publication_date>
       <news:title>Новините за 19 декември 2026: Руски дронове удариха търговски кораби в румънски води</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.technotavern.com/obzor/2026-12-18/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Techno Tavern</news:name>
-        <news:language>bg</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:30:50.941Z</news:publication_date>
-      <news:title>Новините за 18 декември 2026: УЕФА наказа Олимпик Марсилия и Левски след ексцесиите</news:title>
     </news:news>
   </url>
 </urlset>
