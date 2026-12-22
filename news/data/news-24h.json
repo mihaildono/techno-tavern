@@ -1,9 +1,584 @@
 {
   "windowStart": "2026-12-21T16:30:41.978Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-22T04:00:08.481Z",
-  "totalItems": 144,
+  "lastUpdated": "2026-12-22T07:00:10.960Z",
+  "totalItems": 190,
   "items": [
+    {
+      "title": "Месечни новини за агробизнес и финансиране",
+      "link": "https://www.capital.bg/biznes/zemedelie/2026/12/22/4994594_mesechni_novini_za_agrobiznes_i_finansirane/?ref=rss",
+      "pubDate": "2026-12-22T07:00:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4565450.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "ЕС ще отмени или манали митата върху почти всички продукти от Венецуела",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/22/4994669_es_shte_otmeni_ili_manali_mitata_vurhu_pochti_vsichki/?ref=rss",
+      "pubDate": "2026-12-22T06:55:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Bloomberg Daybreak Europe: US Chip Curbs Backlash (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-daybreak-europe-us-chip-curbs-backlash-podcast-mxyciwv8",
+      "pubDate": "2026-12-22T06:51:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "US Chip Curbs Targeting China Draw EU Backlash",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/us-chip-curbs-targeting-china-draw-eu-backlash",
+      "pubDate": "2026-12-22T06:45:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "US Congress approves restrictions on chip exports",
+      "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-22T06:45:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Мълчанието на хакнатите",
+      "link": "https://www.actualno.com/actualno/mylchanieto-na-haknatite-news_2679049.html",
+      "pubDate": "2026-12-22T06:43:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/22/548cf2bab0ae7a21306148067f88c13b_2679049_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Israel's Eisenkot to Meet Trump at Mar-a-Lago",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-at-mar-a-lago-video",
+      "pubDate": "2026-12-22T06:42:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "\"Спейс Екс\" тества първата си ракета за многократна употреба",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/22/4994680_speis_eks_testva_purvata_si_raketa_za_mnogokratna/?ref=rss",
+      "pubDate": "2026-12-22T06:42:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994678.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "US Clears $12 Billion Sale of Missile Warning Systems to Saudis",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-clears-12-billion-sale-of-missile-warning-systems-to-saudis",
+      "pubDate": "2026-12-22T06:41:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Вдовицата на Мартин Божанов: Убедена съм на 1100%, че Филипов няма касателство към убийството",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/22/4994681_vdovicata_na_martin_bojanov_ubedena_sum_na_1100_che/?ref=rss",
+      "pubDate": "2026-12-22T06:39:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4736205.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Революционната гвардия пое отговорност за атака в база в Кувейт",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/22/4994671_revoljucionnata_gvardiia_poe_otgovornost_za_ataka_v/?ref=rss",
+      "pubDate": "2026-12-22T06:38:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994670.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "OpenAI ще даде на определени компании достъп до неиздадените си AI модели срещу заплащане",
+      "link": "https://www.actualno.com/company/openai-shte-dade-na-opredeleni-kompanii-dostyp-do-neizdadenite-si-ai-modeli-sreshtu-zaplashtane-news_2679057.html",
+      "pubDate": "2026-12-22T06:38:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/22/41832ac27e6ff7691b4ed878d460f660_2679057_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Пращат кашици да разпънат едно руско знаме - все едно са завладели територията. После дронът ги убива...",
+      "link": "https://clubz.bg/183347",
+      "pubDate": "2026-12-22T06:37:57.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/dron~2.jpeg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "София ще прави музей на комунизма под бившия мавзолей на Георги Димитров",
+      "link": "https://www.mediapool.bg/bulgaria/sofiya-shte-pravi-muzei-na-komunizma-pod-bivshiya-mavzolei-na-georgi-dimitrov/",
+      "pubDate": "2026-12-22T06:30:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Вдовицата на Нотариуса проговори от Тайланд: Застана зад обвинения Николай Филипов и заговори за натиск от МВР",
+      "link": "https://www.actualno.com/crime/vdovicata-na-notariusa-progovori-ot-tajland-zastana-zad-obvinenija-nikolaj-filipov-i-zagovori-za-natisk-ot-mvr-news_2679056.html",
+      "pubDate": "2026-12-22T06:30:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/22/c0da1b3ac86a0db40dab062f86cd128b_2679056_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Социално такси и да няма \"златен ключ\" в ТЕЛК-овете: Управляващите с нови идеи",
+      "link": "https://www.actualno.com/politics/socialno-taksi-i-da-njama-zlaten-kluch-v-telk-ovete-upravljavashtite-s-novi-idei-news_2679054.html",
+      "pubDate": "2026-12-22T06:28:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/22/71aaff5dc48496e3972a147ffa9ae21e_2679054_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Тръмп обяви акции в SpaceX за всяко американско дете",
+      "link": "https://www.mediapool.bg/svyat/tramp-obyavi-aktsii-v-spacex-za-vsyako-amerikansko-dete/",
+      "pubDate": "2026-12-22T06:26:54.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Малка предколедна PR-акция: оказа се, че МВР изобщо не е разкрило поръчитреля на Нотариуса",
+      "link": "https://www.capital.bg/politika_i_ikonomika/bulgaria/2026/12/22/4994591_malka_predkoledna_pr-akciia_okaza_se_che_mvr_izobshto/?ref=rss",
+      "pubDate": "2026-12-22T06:26:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4994590.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "\"Дано не вземат да осъвременяват и системите на БНБ\": Според Христанов НСИ е пометен от хакерска атака",
+      "link": "https://www.actualno.com/society/dano-ne-vzemat-da-osyvremenjavat-i-sistemite-na-bnb-spored-hristanov-nsi-e-pometen-ot-hakerska-ataka-news_2679051.html",
+      "pubDate": "2026-12-22T06:25:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/22/e58903c384af899eec74119f2c054cee_2679051_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Напрежение около Куба: САЩ с военни учения до Гуантанамо, Хавана засилва отбраната си",
+      "link": "https://frognews.bg/novini/naprejenie-okolo-kuba-sasht-voenni-ucheniia-guantanamo-havana-zasilva-otbranata.html",
+      "pubDate": "2026-12-22T06:25:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/5740616d1_1797921256_6b2a19e8e592b.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Три минути: Асен Меджидиев не е познавал началника на кабинета си. Радев обеща да \"разбута кошера\" в здравеопазването",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZllrM0h3WVpFZm1pVG1fWE1qdEZmSzFRQzhoa1QwOFR3d0twRW5WTjhzNzk4UlAwOThuR081dXJHZU5hb2xxaGFqTjRkMVd6ZTk3NzVrTlhZOHdJSFpZdEtxcEZnTHUtQi1xQkNvMENGbUUxRTRyVEphYUQwcnA3cXRYWjNnejRyYmxTMHhwY3BLLWdRNUtRcFdqVXlTRHBZY1hHMG44VU9UbG5zT20wU3A3a3UyVkZMeUtHUkhfVmRORzhBT0xrQVRDZ2lkbmJyUDFkMUNOdGh4YW9PSjMtNkVtand0bFNZTzlBYg?oc=5",
+      "pubDate": "2026-12-22T06:23:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Най-голямото дарение за президентските избори е 150 000 евро",
+      "link": "https://offnews.bg/politika/naj-goliamoto-darenie-za-prezidentskite-izbori-e-150-000-evro-880970.html",
+      "pubDate": "2026-12-22T06:20:59.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/880970/phpt0lfwu_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Над 100 хиляди автомобила се очаква да напуснат София на 23 и 24 декември",
+      "link": "https://clubz.bg/183346",
+      "pubDate": "2026-12-22T06:17:33.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/kameri-api.jpeg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Жена начело на ООН, ще бъде временно на поста",
+      "link": "https://offnews.bg/sviat/zhena-nachelo-na-oon-shte-bade-vremenno-na-posta-880969.html",
+      "pubDate": "2026-12-22T06:15:28.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/880969/phpn8d4vf_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Масирана кибератака срещу чешкото МВР, пораженията ще се овладяват със седмици",
+      "link": "https://frognews.bg/novini/masirana-kiberataka-sreshtu-cheshkoto-mvr-porajeniiata-shte-ovladiavat-sas-sedmitsi.html",
+      "pubDate": "2026-12-22T06:15:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/7ee98b32c_1797920238_6b2a15eed8001.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Няма по-важна тема от AI, глобалният хаос идва",
+      "link": "https://www.mediapool.bg/svyat/nyama-po-vazhna-tema-ot-ai-globalniyat-haos-idva/",
+      "pubDate": "2026-12-22T06:14:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Украйна е нанесла удар по мост между Крим и Херсонска област",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/22/4994668_ukraina_e_nanesla_udar_po_most_mejdu_krim_i_hersonska/?ref=rss",
+      "pubDate": "2026-12-22T06:07:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994667.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Оранжев и жълт код за дъжд в страната, температурите достигат 16 градуса",
+      "link": "https://clubz.bg/183345",
+      "pubDate": "2026-12-22T06:06:14.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/048-prognoza-meteorologia-dazd-chadar-valez-vreme-sinoptik-snag-1-~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Глобата срещу заплатата: Колко дълбоко бъркат в джоба пътните санкции в Европа",
+      "link": "https://www.mediapool.bg/pulse/globata-sreshtu-zaplatata-kolko-dalboko-barkat-v-dzhoba-patnite-sanktsii-v-evropa/",
+      "pubDate": "2026-12-22T06:06:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "pubDate": "2026-12-22T06:05:14.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Скандалът с онколекарствата в Пловдив: Тримата в ареста искат на свобода, съдът решава днес",
+      "link": "https://frognews.bg/novini/skandalat-onkolekarstvata-plovdiv-trimata-aresta-iskat-svoboda-sadat-reshava-dnes.html",
+      "pubDate": "2026-12-22T06:05:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/2cc1d919a_1797919030_6b2a1136d3aed.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Nadal to face Shelton as MGM Slam announces 2027 field",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVZIWTAxWjVZUUdFcEJSSTdnTURBYVgzc3AzSFZqMUZnbWJHdGJ6eXpKWnYwbXVvT2E3QTY5RVVxZlRBM2h4YngyYjhHUGlQUm1ibFNrUEdDNTlmUVJNaTBMNGUzU1BRejVqN0JuSG4zOEVGdDFQby1oaWRfbkJ2c2FlYVh1YUppVFB0Mkt6M0JvbUNSUU9Rb0otTjA3bFU?oc=5",
+      "pubDate": "2026-12-22T06:00:03.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Над 400 отменени полета преди Коледа след тежка зимна буря в САЩ",
+      "link": "https://boulevardbulgaria.bg/articles/nad-400-otmeneni-poleta-predi-koleda-sled-tezhka-zimna-burya-v-sasht",
+      "pubDate": "2026-12-22T05:57:06.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkwMjE1LCJwdXIiOiJibG9iX2lkIn19--47a501400d72ff2f62778c862b67045592780025/%D0%BB%D0%B5%D1%82%D0%B8%D1%89%D0%B5%20%D1%81%D0%B8%D0%B0%D1%82%D1%8A%D0%BB.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Gold hits near three-week low; US inflation data in focus",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "pubDate": "2026-12-22T05:56:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Над 60 конгресмени искат от Хегсет и Рубио да продадат 100 изтребителя F-16 на Украйна",
+      "link": "https://offnews.bg/sviat/nad-60-kongresmeni-iskat-ot-hegset-i-rubio-da-prodadat-100-iztrebiteli-880968.html",
+      "pubDate": "2026-12-22T05:56:33.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/880968/phpdr2p74_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Шофьорка на 18 г. загина след челен удар в камион",
+      "link": "https://clubz.bg/183344",
+      "pubDate": "2026-12-22T05:55:30.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/20261221_185515.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Украйна има нужда от електричество: Руски удари оставиха без ток части от седем области",
+      "link": "https://frognews.bg/novini/ukrayna-ima-nuzhda-elektrichestvo-ruski-udari-ostaviha-bez-tok-chasti-sedem-oblasti.html",
+      "pubDate": "2026-12-22T05:50:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/bd0b39b2f_1797918647_6b2a0fb7e27a6.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Nike ends lifetime contract with NBA star Kevin Durant",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
+      "pubDate": "2026-12-22T05:49:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "От необосновани повишения на цените до телекомите: 44 965 жалби и сигнали до КЗП за година",
+      "link": "https://frognews.bg/novini/neobosnovani-povisheniya-tsenite-telekomite-44-965-zhalbi-signali-kzp-godina.html",
+      "pubDate": "2026-12-22T05:40:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/55deaed81_1797917653_6b2a0bd5cf92c.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Съдът в Пловдив ще гледа жалбата на Момчил Мавров срещу ареста му",
+      "link": "https://boulevardbulgaria.bg/articles/sadat-v-plovdiv-shte-gleda-zhalbata-na-momchil-mavrov-sreshtu-aresta-mu",
+      "pubDate": "2026-12-22T05:32:59.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Mjg4NzkzLCJwdXIiOiJibG9iX2lkIn19--0d6c2e0e9732da07e2fa634308e8caedb9217fc5/%D0%BC%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%20%D0%BC%D0%B0%D0%B2%D1%80%D0%BE%D0%B2%20.png"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Осем дни без синя и зелена зона в София",
+      "link": "https://offnews.bg/obshtestvo/osem-dni-bez-sinia-i-zelena-zona-v-sofia-880945.html",
+      "pubDate": "2026-12-22T05:18:48.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/880945/phprl6l7m_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Бизнес закуска: 🥐 Нови опасения за контрола над изкуствения интелект; Спад в шивашкия бизнес",
+      "link": "https://www.capital.bg/biznes-zakuska/2026/12/22/4994651_biznes_zakuska_novi_opaseniia_za_kontrola_nad/?ref=rss",
+      "pubDate": "2026-12-22T05:18:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4994652.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Снежна буря в САЩ заплашва коледните пътувания, спряха полетите в Сиатъл",
+      "link": "https://offnews.bg/sviat/snezhna-buria-v-sasht-zaplashva-kolednite-patuvania-spriaha-poletite-880967.html",
+      "pubDate": "2026-12-22T04:59:11.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/880967/phpvyveju_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "link": "https://jason.today/radiance-sweeping-post",
+      "pubDate": "2026-12-22T04:53:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Australia says 'offshore' cybercriminals are behind series of hacks",
+      "link": "https://www.dw.com/en/australia-says-offshore-cybercriminals-are-behind-series-of-hacks/a-80273372?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-22T04:51:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
+    {
+      "title": "Къшнър: Европа да се договори с Русия, или САЩ няма да гарантират сигурността на Украйна",
+      "link": "https://clubz.bg/183343",
+      "pubDate": "2026-12-21T23:47:04.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg149/051-dzared-kashnar-bta~1.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-22T07:00:10.960Z"
+    },
     {
       "title": "Важните събития в България и по света днес",
       "link": "https://www.dnevnik.bg/burzi-novini/2026/12/22/4994603_vajnite_subitiia_v_bulgariia_i_po_sveta_dnes/?ref=rss",
