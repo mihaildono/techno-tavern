@@ -1,9 +1,21 @@
 {
   "items": [
     {
-      "title": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/rba-paused-to-wait-for-new-data-assess-impact-of-earlier-hikes",
-      "pubDate": "2026-12-22T00:30:00.000Z",
+      "title": "Важните събития в България и по света днес",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/22/4994603_vajnite_subitiia_v_bulgariia_i_po_sveta_dnes/?ref=rss",
+      "pubDate": "2026-12-22T04:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4981561.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Bloomberg Daybreak Asia: Congress Passes Chip Bill (Podcast)",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-22/bloomberg-daybreak-asia-congress-passes-chip-bill-podcast",
+      "pubDate": "2026-12-22T03:59:22.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
@@ -12,9 +24,9 @@
       }
     },
     {
-      "title": "Sony Scuttles Takeover of Lens-Maker Tamron in Volatile Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market",
-      "pubDate": "2026-12-22T00:28:30.000Z",
+      "title": "South Korea to Reduce Power Rates to Spur Regional Investment",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/south-korea-to-reduce-power-rates-to-spur-regional-investment",
+      "pubDate": "2026-12-22T03:45:40.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
@@ -23,20 +35,9 @@
       }
     },
     {
-      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-      "pubDate": "2026-12-22T00:16:25.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Commerce Readies Rule to Bar Chinese Firms From US Cloud Access",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
-      "pubDate": "2026-12-22T00:16:14.000Z",
+      "title": "AI Chip Bill Passes Congress, US Plans China AI Cloud Limits",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-passes-congress-us-plans-china-ai-cloud-limits",
+      "pubDate": "2026-12-22T03:43:56.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
@@ -45,20 +46,9 @@
       }
     },
     {
-      "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-      "pubDate": "2026-12-22T00:15:15.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Congress Passes AI Chip Curbs, SpaceX Lands Starship Booster",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-ai-chip-curbs-spacex-lands-starship-booster",
-      "pubDate": "2026-12-22T00:10:18.000Z",
+      "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+      "pubDate": "2026-12-22T03:43:20.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
@@ -67,9 +57,9 @@
       }
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "pubDate": "2026-12-22T00:09:39.000Z",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "pubDate": "2026-12-22T03:39:25.000Z",
       "thumbnail": null,
       "source": {
         "name": "Hacker News",
@@ -78,36 +68,175 @@
       }
     },
     {
-      "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
-      "pubDate": "2026-12-22T00:09:15.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-      "pubDate": "2026-12-22T00:04:07.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
-      "pubDate": "2026-12-22T00:01:00.000Z",
+      "title": "Ibiden Says US Chip Demand Leaves No Room for Chinese Customers",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+      "pubDate": "2026-12-22T03:37:16.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
         "color": "#7B3FE4",
         "lang": "en"
+      }
+    },
+    {
+      "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
+      "pubDate": "2026-12-22T03:34:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "pubDate": "2026-12-22T03:33:41.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
+      "pubDate": "2026-12-22T03:24:47.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Св. Анастасия помагала на бедните, Ася и Сийка черпят за името си",
+      "link": "https://offnews.bg/obshtestvo/sv-anastasia-pomagala-na-bednite-asia-i-sijka-cherpiat-za-imeto-si-791953.html",
+      "pubDate": "2026-12-22T03:17:06.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2022/12/22/791953/phpmv4plq_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+      "pubDate": "2026-12-22T03:05:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Vance-backed plan would let states pay married parents to stay home with children",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ?oc=5",
+      "pubDate": "2026-12-22T02:59:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+      "pubDate": "2026-12-22T02:55:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "кристиян николов Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ISEF6R2Y3UW5HSmJCV1Y4RUNjSzJTal9nSi00UG9QeDJkYXREUkUzRUQ0ektCbUdZYV9FX3VhczRNaEdXS2NQSTVTTjZ4blNjTGlHbXZtZ21mbng2?oc=5",
+      "pubDate": "2026-12-22T02:48:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "link": "https://news.ycombinator.com/item?id=51000903",
+      "pubDate": "2026-12-22T02:25:42.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "pubDate": "2026-12-22T02:18:16.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "евроджъст Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBabjNfZ3RYM3FPdG51MkctSjFFM1JzQ3dWejRoWTJwOEpMaXhPakRqbmpudGI2REJma0RyWWI5amI5ZmlodlJhdkREUGY3d1Nwektj?oc=5",
+      "pubDate": "2026-12-22T02:12:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "pubDate": "2026-12-22T02:10:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "европейска гаранция за детето Архиви",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPRzJRYUhEUXFzTGZGekRlZ0FkdVh2TVQ2ekNtNVI1UTBvaFMtMmlSejdZODREMzZaRk16UUNMUkJMZy1xbzV0S3prUWpfS1NDMmk1MXhSZExDOVlUTnUxOVRJdWJyb2JvSHRlczM0MA?oc=5",
+      "pubDate": "2026-12-22T02:10:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "димитър пехливанов Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zWEcwb1BYOFFjdVB4czhocEViTUpBVGxRSVgyVFlOaXZDRkFFeW9vdDIxazVVM0Y1LTd4WWh4REVETzlWeEpnbGZYQTlBd2o1ZFpPei1UMVNOOEZmZmc?oc=5",
+      "pubDate": "2026-12-22T02:10:20.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "вучевич Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qMHFvUkJuR2s0LUlQMklCbnlkWFoyRXhqdmxUSkNjbjVMZjRaTXZteGNkUVZ5TEJ2MllpbUg5bHlvdW5lRUtJbWpFV1ZsUE1pRFE?oc=5",
+      "pubDate": "2026-12-22T02:10:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
       }
     },
     {
@@ -123,17 +252,6 @@
       }
     },
     {
-      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
-      "pubDate": "2026-12-21T23:49:41.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
       "title": "US: House approves restrictions on chip exports",
       "link": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-top-1022-rdf",
       "pubDate": "2026-12-21T23:49:00.000Z",
@@ -141,17 +259,6 @@
       "source": {
         "name": "DW",
         "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Apple Container",
-      "link": "https://github.com/apple/container",
-      "pubDate": "2026-12-21T23:42:42.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
         "lang": "en"
       }
     },
@@ -168,28 +275,6 @@
       }
     },
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "pubDate": "2026-12-21T23:34:20.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "An Update from the GameMaker Team",
-      "link": "https://gamemaker.io/en/blog/gamemaker-team-update",
-      "pubDate": "2026-12-21T23:26:51.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Военнослужещи транспортираха със самолет „Спартан“ дете за лечение в Германия",
       "link": "https://www.actualno.com/society/voennoslujeshti-transportiraha-sys-samolet-spartan-dete-za-lechenie-v-germanija-news_2679038.html",
       "pubDate": "2026-12-21T23:11:00.000Z",
@@ -199,17 +284,6 @@
       "source": {
         "name": "Actualno",
         "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "link": "https://iacr.org/policy/ai_statement.html",
-      "pubDate": "2026-12-21T22:56:11.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
       }
     },
     {
@@ -248,16 +322,6 @@
       }
     },
     {
-      "title": "Ъпсурт Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yaEZ0dm1FeFozOTVsSEdsd3hPQWNnc1ZNYUZKVmVjSUl0T0VwOVFMQ1N5YkEwNk41bUY2cDltVkwzWUNzZlZsWFlSUmd2QQ?oc=5",
-      "pubDate": "2026-12-21T21:29:13.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
       "title": "Украински области са без ток след руски удари",
       "link": "https://www.dnevnik.bg/burzi-novini/2026/12/21/4994647_ukrainski_oblasti_sa_bez_tok_sled_ruski_udari/?ref=rss",
       "pubDate": "2026-12-21T21:00:00.000Z",
@@ -290,16 +354,6 @@
         "name": "DW",
         "color": "#C8102E",
         "lang": "en"
-      }
-    },
-    {
-      "title": "Въглища, ТЕЦ, Ковачки. Защо в Перник не се диша",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NlRXNmY1prYkdlaGRXT2tNeGMwU0pDR2E3aHByWW10ajdkTzVVNVI1bmRvTVpmd3IyZFBvS3h2QXRWc1dxWHBpWkhSX2ZHS21JS3VnYzNrYkxNUE9pbFFZRkYzQXpiT2pVM2pDLXlYbEp2T0tna0R0OXBBS29wMUl2YWNvYTdQQjRnelFpdw?oc=5",
-      "pubDate": "2026-12-21T20:43:49.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
       }
     },
     {
@@ -461,18 +515,6 @@
       }
     },
     {
-      "title": "НАТО е доставила на Румъния заглушители и прихващачи за дронове",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/21/4994625_nato_e_dostavila_na_rumuniia_zaglushiteli_i/?ref=rss",
-      "pubDate": "2026-12-21T18:23:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4994622.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
       "title": "Предупредителен код за обилни валежи и силен вятър е в сила за голяма част от страната във вторник",
       "link": "https://boulevardbulgaria.bg/articles/predupreditelen-kod-za-obilni-valezhi-i-silen-vyatar-e-v-sila-za-golyama-chast-ot-stranata-vav-vtornik",
       "pubDate": "2026-12-21T18:16:21.000Z",
@@ -613,18 +655,6 @@
       }
     },
     {
-      "title": "ЕС одобри идеята на Ицо Хазарта за безплатни детски лагери",
-      "link": "https://offnews.bg/evropa/es-odobri-ideiata-na-itco-hazarta-za-bezplatni-detski-lageri-880961.html",
-      "pubDate": "2026-12-21T15:55:43.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/21/880961/phpyby46o_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
-      }
-    },
-    {
       "title": "Z-Каст: Търговия със смърт - вече без въпросителна. А кой пази търговците?",
       "link": "https://clubz.bg/183337",
       "pubDate": "2026-12-21T15:35:12.000Z",
@@ -637,16 +667,6 @@
       }
     },
     {
-      "title": "Кристиан Николов, осъден за смъртта на Милен Цветков, остава в затвора",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaEdLYzNMeXdXRnRzSzh4NzViU09nbUpWc2ZRelFJQXhzeHdwWTJWRVQ4U3UwTy1PWGJDLVl0NndhUUVicDJwaTdkN085czM0Y2pBWGEyWEFpNjlfWDV5QnNMcUZvN3lKazAzeFhDR3hkNkNqMnlyRVZsQU55UzlFLVloa0FKdG1Pa2FyX0lXcDdJMC1uWHo0emFtNllXaWtNYk5CYkhPYw?oc=5",
-      "pubDate": "2026-12-21T15:25:48.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
       "title": "Дългогодишният директор Ивайло Филипов напусна \"Информационно обслужване\"",
       "link": "https://www.capital.bg/biznes/kompanii/2026/12/21/4994554_dulgogodishniiat_direktor_ivailo_filipov_napusna/?ref=rss",
       "pubDate": "2026-12-21T15:19:00.000Z",
@@ -656,16 +676,6 @@
       "source": {
         "name": "Капитал",
         "color": "#009688"
-      }
-    },
-    {
-      "title": "онкологични заболявания Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1SXdXRFI5clg0MkpwdVotbURUNkNXb2ZBUXNlbG41VERFRjNTMHJNRXY0VHFIN2VLOTlrM25BX1hJLWE2MTFvcGYteDhIZVJMeWdENm9oTEphRE1tR1Z0UDJVMVhrRGFw?oc=5",
-      "pubDate": "2026-12-21T15:17:54.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
       }
     },
     {
@@ -705,16 +715,6 @@
       }
     },
     {
-      "title": "„Шанс да видят друг свят“. ЕС финансира идея на Ицо Хазарта за безплатни детски лагери",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sTXNCZDBZVDJJbk1mdDJyeFI3Y1VaTGNjMnRaRV9lYVYyLUd6QTY2anYxaU80TmtQRG5mTUVVaWoyS2RmVUJUZk5qbmNrczFGMjdjR1BGcjFhYTg?oc=5",
-      "pubDate": "2026-12-21T14:33:28.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
       "title": "Губи ли тех индустрията контрол над изкуствения интелект?",
       "link": "https://www.capital.bg/biznes/ai/2026/12/21/4994477_gubi_li_teh_industriiata_kontrol_nad_izkustveniia/?ref=rss",
       "pubDate": "2026-12-21T14:23:00.000Z",
@@ -751,5 +751,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-22T01:00:08.875Z"
+  "lastUpdated": "2026-12-22T04:00:08.475Z"
 }
