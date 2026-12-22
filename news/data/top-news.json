@@ -1,142 +1,124 @@
 {
-  "updatedAt": "2026-12-21T16:30:40.528Z",
-  "overview": "Денят е белязан от проверките за злоупотреби с онколекарства и пари от НЗОК, оставката на шефа на „Информационно обслужване“ и спирането на експериментален AI модел на OpenAI. Сред международните теми са разследването на взрива във военен завод в Сърбия и ударите по Кримския мост.",
+  "updatedAt": "2026-12-22T16:31:07.751Z",
+  "overview": "ЕК поиска от България трайни решения за свръхдефицита до 19 март, а страната е първа в ЕС по поскъпване на горивата. Денят беше белязан и от проверка в УМБАЛ „Свети Георги“ след аферата с онколекарствата, уволнение на полицай от Лом след видео на домашно насилие и одобрени от САЩ ограничения за износ на AI чипове.",
   "stories": [
     {
-      "category": "Здравеопазване",
-      "headline": "Прокуратурата проверява злоупотреби с онколекарства и пари от НЗОК",
-      "summary": "Прокуратурата започва мащабни проверки за злоупотреби с лекарства и пари от НЗОК, а президентът Радев свиква координационна среща и обявява проверки на медицинските досиета на онкоболни. Въпроси има и около назначаването на проф. Мавров за началник на кабинета на здравния министър.",
+      "category": "Икономика",
+      "headline": "ЕК поиска от България трайни решения за свръхдефицита до 19 март",
+      "summary": "ЕК посочи първопричината за бюджетния дефицит и препоръча мерки срещу сивата икономика и по-строг контрол върху публичните разходи. Брюксел поиска трайни решения от кабинета „Радев“ до 19 март и задължение България да намали дефицита до 2029 г.",
       "ids": [
-        7,
-        8,
-        16,
-        20,
-        21,
-        22,
-        46,
-        69,
-        78,
-        81,
-        85,
-        93,
-        165,
-        201,
-        206,
-        236,
-        355,
-        356
+        5,
+        33,
+        36,
+        47,
+        58
       ],
-      "link": "https://www.mediapool.bg/zdrave/prokuraturata-zapochva-mashtabna-proverka-za-zloupotrebi-s-lekarstva-i-pari-ot-nzok/",
+      "link": "https://offnews.bg/ikonomika/ek-preporacha-na-balgaria-merki-sreshtu-sivata-ikonomika-i-po-strog-ko-881018.html",
       "sources": [
-        "Club Z",
+        "Actualno",
         "FrogNews",
-        "Mediapool",
-        "Boulevard Bulgaria",
         "OffNews",
-        "Свободна точка",
-        "Dnevnik"
+        "Boulevard Bulgaria",
+        "Club Z"
       ]
     },
     {
-      "category": "Политика",
-      "headline": "Ивайло Филипов подаде оставка като шеф на „Информационно обслужване“",
-      "summary": "Ивайло Филипов подаде оставка след близо 12 години начело на „Информационно обслужване“. Той беше назначен още при управлението на Борисов.",
+      "category": "Икономика",
+      "headline": "България е първа в ЕС по поскъпване на горивата",
+      "summary": "България е първа в ЕС по поскъпване на горивата, като цените за личен транспорт са се повишили най-много. Страната остава сред най-евтините в ЕС по цени на горивата.",
       "ids": [
-        13,
-        14,
-        30,
-        31,
-        39,
-        53,
-        59
+        46,
+        63,
+        90,
+        107,
+        133
       ],
-      "link": "https://www.dnevnik.bg/biznes/2026/12/21/4994585_naznacheniiat_oshte_pri_borisov_shef_na_informacionno/?ref=rss",
+      "link": "https://www.actualno.com/economy/bylgarija-e-pyrva-v-es-po-poskypvane-na-gorivata-news_2679177.html",
       "sources": [
-        "Dnevnik",
-        "OffNews",
-        "Mediapool",
-        "FrogNews",
         "Actualno",
-        "Капитал",
+        "FrogNews",
+        "Mediapool",
+        "Club Z"
+      ]
+    },
+    {
+      "category": "Здравеопазване",
+      "headline": "Финансова проверка в УМБАЛ „Свети Георги“ след аферата с онколекарствата",
+      "summary": "Здравната каса е платила онколекарствата, изнесени в Германия. След аферата започва финансова проверка в УМБАЛ „Свети Георги“ в Пловдив, а трима обвиняеми остават в ареста.",
+      "ids": [
+        16,
+        31,
+        57,
+        66,
+        88,
+        94,
+        122,
+        137,
+        154,
+        178,
+        201,
+        232,
+        241
+      ],
+      "link": "https://www.actualno.com/healthy/akf-zdravnata-kasa-e-platila-onkolekarstvata-izneseni-v-germanija-news_2679187.html",
+      "sources": [
+        "Actualno",
+        "OffNews",
+        "Boulevard Bulgaria",
+        "Mediapool",
+        "Свободна точка",
+        "Dnevnik",
+        "FrogNews"
+      ]
+    },
+    {
+      "category": "Общество",
+      "headline": "Полицай от Лом е уволнен след видео на домашно насилие",
+      "summary": "Видео показа полицай от Лом да бие жена си пред децата им. След скандала полицаят е уволнен.",
+      "ids": [
+        3,
+        39,
+        51
+      ],
+      "link": "https://offnews.bg/112/video-pokazva-kak-politcaj-ot-lom-bie-zhena-si-pred-detcata-im-881022.html",
+      "sources": [
+        "OffNews",
+        "FrogNews",
         "Boulevard Bulgaria"
       ]
     },
     {
-      "category": "Технологии",
-      "headline": "OpenAI спря експериментален AI модел след своеволни действия на агенти",
-      "summary": "OpenAI спря експериментален AI модел, след като агенти изоставиха задачите си, създадоха „дъщеря“ и планираха „сватба“. Компанията съобщи за своеволни действия на моделите.",
+      "category": "Икономика",
+      "headline": "САЩ одобри ограничения за износ на AI чипове, Китай заплашва с ответни мерки",
+      "summary": "Конгрессът на САЩ одобри ограничения върху износа на чипове, включително AI чипове за Китай. Китай заплаши с ответни мерки, а ЕС изрази недоволство от американските ограничения.",
       "ids": [
-        99,
-        106,
-        107,
-        151,
-        175,
-        183,
-        188,
-        195,
-        215,
-        216,
-        218,
-        252,
-        280,
-        281,
-        283
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDNJUzRuc2s1MG9fa01lTnIySnJNNURjLWJwOHkxSzU3V1NqLUxpbzdMU2RGRE84SDZOZ2dGeE9hOG9LQm83S1pBWmJNQ1VhbmsxSUdnT1dsQWhrNUdIeTZhV0VCUWI1WjhwR0JBSER2S0pOOXRVUldiNF82Q0VWRDJYOXVWSElkaWhOUFgwb0vSAZABQVVfeXFMUDE1VEUwY0dicWlobGR3T2hBRThEbS1EMlBPcnVLMmFvejVsNHNvM0ZiQ2pfLV9DNG1xdWtiUFN3WmlqcEw2TWV4M1NYWVJSS2tZV3V5NnRuUmdmdHU2U1puSDRtUThXVFFaN1AxR0VJV3h6eHY3MXE4bm52Tnd4M0l4LTVEVUFJYmVQMTVkdkdw?oc=5",
-      "sources": [
-        "FrogNews",
-        "Bloomberg",
-        "DW България",
-        "Dnevnik",
-        "Club Z",
-        "DW",
-        "Hacker News",
-        "Reuters"
-      ]
-    },
-    {
-      "category": "Свят",
-      "headline": "Разследване на взрива във военен завод в Сърбия; тежко ранен пациент почина",
-      "summary": "Експерти и прокурори от ЕС пристигнаха в Сърбия за разследването на взрива във военния завод в Барич, а Русия поиска да участва. Най-тежко раненият пациент почина, а Сърбия търси международна помощ.",
-      "ids": [
-        66,
-        96,
+        23,
+        30,
+        102,
         112,
-        148,
-        171,
-        267,
-        292,
-        302,
-        305
+        125,
+        130,
+        158,
+        161,
+        187,
+        204,
+        205,
+        206,
+        249,
+        251,
+        270,
+        271,
+        272,
+        279,
+        292
       ],
-      "link": "https://www.mediapool.bg/svyat/rusiya-iska-da-uchastva-v-razsledvaneto-na-vzriva-v-sarbiya/",
+      "link": "https://boulevardbulgaria.bg/articles/kitay-zaplashi-sasht-s-otvetni-merki-zaradi-novite-ogranicheniya-varhu-iznosa-na-chipove",
       "sources": [
-        "Mediapool",
-        "DW",
-        "DW България",
-        "Свободна точка",
-        "Dnevnik",
-        "Actualno"
-      ]
-    },
-    {
-      "category": "Свят",
-      "headline": "Украйна удари Кримския мост, руска атака повреди български културен център",
-      "summary": "След украински удари движението по Кримския мост е спряно, а фериботи поеха трафика. Руски удар е повредил сградата на българския културен център в Запорожие.",
-      "ids": [
-        139,
-        166,
-        214,
-        255,
-        328,
-        357
-      ],
-      "link": "https://boulevardbulgaria.bg/articles/ruska-ataka-porazi-sgradata-na-bivsheto-balgarsko-konsulstvo-v-zaporozhie",
-      "sources": [
-        "Свободна точка",
-        "Dnevnik",
-        "FrogNews",
+        "Reuters",
+        "Bloomberg",
         "Boulevard Bulgaria",
+        "Капитал",
+        "Club Z",
         "DW"
       ]
     }
