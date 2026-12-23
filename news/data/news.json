@@ -1,13 +1,125 @@
 {
   "items": [
     {
-      "title": "More Australians Selling Homes at Loss",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
-      "pubDate": "2026-12-23T00:36:24.000Z",
+      "title": "Важните събития в България и по света днес",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/23/4995096_vajnite_subitiia_v_bulgariia_i_po_sveta_dnes/?ref=rss",
+      "pubDate": "2026-12-23T04:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4789282.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Кой има имен ден днес, 23 декември 2026 г. Честито!",
+      "link": "https://www.actualno.com/society/koj-ima-imen-den-dnes-23-dekemvri-2026-g-chestito-news_2677201.html",
+      "pubDate": "2026-12-23T03:55:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/18/1bccf3d246f79eb7bd3e625098e2ec9b_2677201_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+      "pubDate": "2026-12-23T03:53:06.000Z",
       "thumbnail": null,
       "source": {
         "name": "Bloomberg",
         "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+      "pubDate": "2026-12-23T03:49:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trump on Chip Curbs: We'll See, Clint Eastwood Dies, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-on-chip-curbs-we-ll-see-clint-eastwood-dies-more",
+      "pubDate": "2026-12-23T03:46:42.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Japan’s Sluggish Ski Season Set for Boost From Weekend Snow",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-s-sluggish-ski-season-set-for-boost-from-weekend-snow",
+      "pubDate": "2026-12-23T03:38:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trump Meets with Israeli PM Eisenkot",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/trump-meets-with-israeli-pm-eisenkot-video",
+      "pubDate": "2026-12-23T03:36:15.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "link": "https://news.ycombinator.com/item?id=51017485",
+      "pubDate": "2026-12-23T02:26:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pubDate": "2026-12-23T01:42:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "2027 will be a pivotal year for Rust",
+      "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "pubDate": "2026-12-23T01:28:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "link": "https://github.com/xyproto/tinyhat",
+      "pubDate": "2026-12-23T01:16:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
         "lang": "en"
       }
     },
@@ -35,94 +147,6 @@
       }
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "pubDate": "2026-12-23T00:28:03.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Trump-Eisenkot Meeting Wraps, Trump Undecided on Chip Bill, More",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-23/trump-eisenkot-meeting-wraps-trump-undecided-on-chip-bill-more",
-      "pubDate": "2026-12-23T00:27:23.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "letting go of an identity",
-      "link": "https://jaronpate.com/writing/2026/letting-go",
-      "pubDate": "2026-12-23T00:22:09.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "What made Bell Labs special? (2012) [pdf]",
-      "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-      "pubDate": "2026-12-23T00:16:32.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "A woman who mapped the moon",
-      "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "pubDate": "2026-12-23T00:08:06.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "I love you, William Morris",
-      "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-      "pubDate": "2026-12-23T00:06:52.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Hollywood Box Office Tops $10 Billion for First Time Since 2019",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/hollywood-box-office-tops-10-billion-for-first-time-since-2019",
-      "pubDate": "2026-12-23T00:03:17.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Thailand’s Gen Z Led a Protest Wave. Then the Streets Went Quiet",
-      "link": "https://www.bloomberg.com/news/features/2026-12-23/thailand-s-gen-z-led-a-protest-wave-then-the-streets-went-quiet",
-      "pubDate": "2026-12-23T00:00:29.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Русия продължава да руши и убива в Запорожие, атакува и Киев (ВИДЕО)",
       "link": "https://www.actualno.com/europe/rusija-prodyljava-da-rushi-i-ubiva-v-zaporojie-atakuva-i-kiev-video-news_2679238.html",
       "pubDate": "2026-12-23T00:00:00.000Z",
@@ -132,17 +156,6 @@
       "source": {
         "name": "Actualno",
         "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Thailand Set to Hold Rate as Uneven Recovery Warrants Support",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/thailand-set-to-hold-rate-as-uneven-recovery-warrants-support",
-      "pubDate": "2026-12-23T00:00:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
       }
     },
     {
@@ -214,20 +227,8 @@
       }
     },
     {
-      "title": "Германия тества украинската система DELTA, обмисля интегрирането й в армията си",
-      "link": "https://www.actualno.com/europe/germanija-testva-ukrainskata-sistema-delta-obmislja-integriraneto-j-v-armijata-si-news_2679234.html",
-      "pubDate": "2026-12-22T22:55:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/23/92e87737245ad3d08af46699bbb45d9b_2679234_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "US: Trump meets new Israeli PM Eisenkot for first time",
-      "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
+      "title": "Trump meets new Israeli PM Eisenkot for first time",
+      "link": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
       "pubDate": "2026-12-22T22:22:00.000Z",
       "thumbnail": null,
       "source": {
@@ -374,18 +375,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Манолова поиска енергийния регулатор да провери \"Топлофикация\"",
-      "link": "https://www.dnevnik.bg/bulgaria/2026/12/22/4995146_manolova_poiska_energiiniia_regulator_da_proveri/?ref=rss",
-      "pubDate": "2026-12-22T19:30:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4995161.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
       }
     },
     {
@@ -655,17 +644,6 @@
       }
     },
     {
-      "title": "\"Алтернатива за Германия\" като полезен съюзник на Русия",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOFNMT25OMHB2cUZ5Q3JCYmNHQmFOTUZWV2pITXE5WkwtNjIyenFaSG9WY3RDVlR6WTg4RW8yQWxvSlFaS2NPYTFQdGpuLWUtdVhySU0yTEx4Qk9faVZxcEhBM2g4TjNhMGp1Sk5pNk5fMVdjR1JVLTZLNE56aWVkSjk0R2VTcldiZ3RBUFB30gGOAUFVX3lxTFB2akZ6NWtJSGViUkczeEZzWFkyQjNYbS11M24wRmVnUjJvV1RQdk1iaU5wZXVaUThFSkQ0eWxDR0tLYk5UVVpsQ0dlV1JFRXhhelNhdHlCTFdNMl9MVkVfRjhPdHpoSW1ZR0x3ZHdrWHZxeFZaZmJuTjNielNjZy03MkVnYjQ5LVNBOTRxUUE?oc=5",
-      "pubDate": "2026-12-22T15:23:29.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "dw.com"
-      }
-    },
-    {
       "title": "Мащабна полицейска проверка на концерт на V:RGO и Emil TRF - „Да се почувстваш като престъпник“",
       "link": "https://boulevardbulgaria.bg/articles/mashtabna-politseyska-proverka-na-kontsert-na-v-rgo-i-emil-trf-da-se-pochuvstvash-kato-prestapnik",
       "pubDate": "2026-12-22T15:19:57.000Z",
@@ -726,6 +704,17 @@
       }
     },
     {
+      "title": "Вредни вещества в играчките: когато подаръкът за Коледа крие опасности",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGFVS1dhWEdydnowLUZicWw3cUY4OE1NZ3dSR3EwbGZrbXdTUDNKdzduZWZxQWlsdGNXR3hpMmdobE9kRjJrWTVVNzE4azJHSFZqZVVhQVlUMGZsazQyZE5QSUFIc3RzSmlESHBhRENuQkFKV2o4UlZDNGVBOVFxNGVJd0pPbnJzdlg2c1ZVaDdRSFhpcklWelk3ZmFTSjhfYWfSAaIBQVVfeXFMTXJZQzNMUjMtMHdESGpIcGpXdzUwTGdyaHNUSjhTQngzZUxuWFE0bzF6eFdLNUJHcXJCaFlJR0JfWnpINzNSNFFXOE1nRHhuX1hmcUZoVXRzd0l1NEhwOUdVcl9wM1M4b0YwZGtpRnZnb1gxbnNnR1FjWms3TFFPc21oZGtPOGxuOFl6LTRSTTR2elFOYklDT3AyS2RwM2kwNlVB?oc=5",
+      "pubDate": "2026-12-22T14:33:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "dw.com"
+      }
+    },
+    {
       "title": "Европейската фондова индустрия е близо до 40 трлн. евро",
       "link": "https://www.capital.bg/moiat_capital/investments/2026/12/22/4994827_evropeiskata_fondova_industriia_e_blizo_do_40_trln_evro/?ref=rss",
       "pubDate": "2026-12-22T14:01:00.000Z",
@@ -762,5 +751,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T01:00:08.437Z"
+  "lastUpdated": "2026-12-23T04:00:08.297Z"
 }
