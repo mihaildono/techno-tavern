@@ -1,125 +1,162 @@
 {
-  "updatedAt": "2026-12-22T16:31:07.751Z",
-  "overview": "ЕК поиска от България трайни решения за свръхдефицита до 19 март, а страната е първа в ЕС по поскъпване на горивата. Денят беше белязан и от проверка в УМБАЛ „Свети Георги“ след аферата с онколекарствата, уволнение на полицай от Лом след видео на домашно насилие и одобрени от САЩ ограничения за износ на AI чипове.",
+  "updatedAt": "2026-12-23T16:30:50.136Z",
+  "overview": "Денят бе белязан от кончината на Клинт Истууд, руските ракетни удари по Украйна преди коледното примирие и първата среща на Тръмп с израелския премиер Айзенкот. В България продължи скандалът с онколекарствата в Пловдив, а SpaceX постигна пълно възстановяване на ракета Starship.",
   "stories": [
     {
-      "category": "Икономика",
-      "headline": "ЕК поиска от България трайни решения за свръхдефицита до 19 март",
-      "summary": "ЕК посочи първопричината за бюджетния дефицит и препоръча мерки срещу сивата икономика и по-строг контрол върху публичните разходи. Брюксел поиска трайни решения от кабинета „Радев“ до 19 март и задължение България да намали дефицита до 2029 г.",
+      "category": "Култура",
+      "headline": "Клинт Истууд почина на 96 години",
+      "summary": "Актьорът и режисьор, носител на „Оскар“, почина на 96 години. Реакциите го определиха като колос на американското кино, а Тръмп отбеляза, че е бил сред малцината в Холивуд със смелост да изразява консервативни възгледи.",
       "ids": [
-        5,
-        33,
-        36,
-        47,
-        58
+        9,
+        12,
+        14,
+        57,
+        108,
+        165,
+        168,
+        191,
+        207,
+        209,
+        212,
+        223,
+        242,
+        256,
+        258,
+        262,
+        268,
+        271
       ],
-      "link": "https://offnews.bg/ikonomika/ek-preporacha-na-balgaria-merki-sreshtu-sivata-ikonomika-i-po-strog-ko-881018.html",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTc5NGo2NjBOTWlGLWVsQk9KRnN0NjZGMkFGanFJdl9NQUdvZTg1VEtycy1Jd1ItTnVVMWJNV1BvckZnY2ZrcERtYnFWbEJTSl9KelpwblZZeXVOTXo3SGlkU2tUZ1pHbWxVdlJUVDFQczRCMm9EbHdxMnBrSFdlemVtODlLRDdVeGNFb0V1d0FRdw?oc=5",
       "sources": [
-        "Actualno",
-        "FrogNews",
         "OffNews",
+        "Reuters",
+        "Bloomberg",
         "Boulevard Bulgaria",
-        "Club Z"
+        "DW България",
+        "DW",
+        "Свободна точка",
+        "Mediapool",
+        "Club Z",
+        "FrogNews",
+        "Hacker News"
       ]
     },
     {
-      "category": "Икономика",
-      "headline": "България е първа в ЕС по поскъпване на горивата",
-      "summary": "България е първа в ЕС по поскъпване на горивата, като цените за личен транспорт са се повишили най-много. Страната остава сред най-евтините в ЕС по цени на горивата.",
+      "category": "Свят",
+      "headline": "Русия атакува Украйна с ракети преди коледното примирие",
+      "summary": "Руските сили нанесоха масирани ракетни удари по Киев и Запорожие часове преди коледното примирие, като бяха ударени инфраструктура и домове. Най-малко 10 души загинаха.",
       "ids": [
-        46,
-        63,
-        90,
-        107,
-        133
+        10,
+        95,
+        100,
+        123,
+        146,
+        163,
+        237,
+        255,
+        285,
+        294
       ],
-      "link": "https://www.actualno.com/economy/bylgarija-e-pyrva-v-es-po-poskypvane-na-gorivata-news_2679177.html",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjRGbWo1ejZIeDNlYmNKYVp3dXFjd2NSVF9KWmV4Zmw5cEFrR3BsM2lhQk40bnc0MWtFQTBSX2loSWRBNDZpMkk4eWpiVURtaXpyVWpCTnE5X2FJY3dNU2lRcmlmSzRYeC1BRVJmMUQwZzRXLWRHOEFRaXM0WEZkNllGb2UzelRvSExSU3lnNUN4V2FE0gGUAUFVX3lxTE1KdWQxd2I5Znd0czFoVGVJbGt0T0Rrb1ZFNFJVT2QyeTk0cHllakpXcEpMNHpJRHloN2lLUmpFV2xHS0s0djZoR0V1VmZKRG80ZUVTdWF1emcyMXBEbVBXZGRGUGI2UUtPYXVFX1Z1a3ptS2NpdWR6dkkwLUptOHVYVFZWcVpUVnkzSnlXUVBnV2lUTlo?oc=5",
       "sources": [
-        "Actualno",
-        "FrogNews",
+        "Bloomberg",
         "Mediapool",
-        "Club Z"
+        "Actualno",
+        "Reuters",
+        "DW България",
+        "Dnevnik",
+        "DW"
+      ]
+    },
+    {
+      "category": "Свят",
+      "headline": "Тръмп се срещна с израелския премиер Айзенкот",
+      "summary": "На първата им среща във Флорида Тръмп и Айзенкот обсъдиха Иран, Сирия и Газа. Тръмп заяви, че засега няма непосредствен план за нов удар по Иран, подкрепи Израел срещу Хамас и очаква израелско изтегляне от Сирия.",
+      "ids": [
+        147,
+        199,
+        206,
+        213,
+        217,
+        243,
+        247,
+        254,
+        270,
+        274,
+        277,
+        293,
+        331,
+        383
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3dGYXhwN3dtc0V2Y2tZRklQZ3NtM3lCTEUzUW9tZTdzR1pEZThJTjJrekNoNFFYb1o4MFNBa1AtamVXSk5jQWFqc3ZaUk05Q05oTTVEaDNZOEJmdVptM0Jib19OdWs5dHdWNXFIbWZaeUE4NW90cXZMSVhmNFhYRmFoQVVibElnTXZhVHlQWWY3UjZa0gGUAUFVX3lxTE1YTmQ5TmxBUmZSREZnYTItS2U3eDFVYWJOQUdGcjYyUC1iQmlxNm9uNllXbnJodjVpNVRuUUFTX3ozdVF0TlRTV2RvOWFXUGpyV2pESWNtXzlZMXZsNXc2NVNRc3RHMEJxV2dLQ2xrWkdnbVZOTmNtc20xdzZTbWF0bHRFbl9IXy1HeGZjVVdRcHNyc3Y?oc=5",
+      "sources": [
+        "DW България",
+        "Mediapool",
+        "Boulevard Bulgaria",
+        "Bloomberg",
+        "FrogNews",
+        "Reuters",
+        "Club Z",
+        "DW",
+        "OffNews"
       ]
     },
     {
       "category": "Здравеопазване",
-      "headline": "Финансова проверка в УМБАЛ „Свети Георги“ след аферата с онколекарствата",
-      "summary": "Здравната каса е платила онколекарствата, изнесени в Германия. След аферата започва финансова проверка в УМБАЛ „Свети Георги“ в Пловдив, а трима обвиняеми остават в ареста.",
+      "headline": "Скандал с онколекарства в Пловдив",
+      "summary": "Лекарства от онкоцентъра в Пловдив са попаднали в аптека, а втори таен свидетел е говорил за нагласени поръчки и фиктивни фактури. Главният секретар на МВР не изключи отклоняване и на лекарства за редки детски болести.",
       "ids": [
         16,
-        31,
-        57,
-        66,
-        88,
-        94,
-        122,
-        137,
-        154,
-        178,
-        201,
-        232,
-        241
-      ],
-      "link": "https://www.actualno.com/healthy/akf-zdravnata-kasa-e-platila-onkolekarstvata-izneseni-v-germanija-news_2679187.html",
-      "sources": [
-        "Actualno",
-        "OffNews",
-        "Boulevard Bulgaria",
-        "Mediapool",
-        "Свободна точка",
-        "Dnevnik",
-        "FrogNews"
-      ]
-    },
-    {
-      "category": "Общество",
-      "headline": "Полицай от Лом е уволнен след видео на домашно насилие",
-      "summary": "Видео показа полицай от Лом да бие жена си пред децата им. След скандала полицаят е уволнен.",
-      "ids": [
-        3,
-        39,
-        51
-      ],
-      "link": "https://offnews.bg/112/video-pokazva-kak-politcaj-ot-lom-bie-zhena-si-pred-detcata-im-881022.html",
-      "sources": [
-        "OffNews",
-        "FrogNews",
-        "Boulevard Bulgaria"
-      ]
-    },
-    {
-      "category": "Икономика",
-      "headline": "САЩ одобри ограничения за износ на AI чипове, Китай заплашва с ответни мерки",
-      "summary": "Конгрессът на САЩ одобри ограничения върху износа на чипове, включително AI чипове за Китай. Китай заплаши с ответни мерки, а ЕС изрази недоволство от американските ограничения.",
-      "ids": [
-        23,
-        30,
-        102,
-        112,
-        125,
-        130,
-        158,
-        161,
-        187,
+        29,
+        85,
+        135,
+        169,
+        174,
+        186,
+        193,
         204,
-        205,
-        206,
-        249,
-        251,
-        270,
-        271,
-        272,
-        279,
-        292
+        226,
+        230,
+        233,
+        235,
+        236,
+        373,
+        382
       ],
-      "link": "https://boulevardbulgaria.bg/articles/kitay-zaplashi-sasht-s-otvetni-merki-zaradi-novite-ogranicheniya-varhu-iznosa-na-chipove",
+      "link": "https://boulevardbulgaria.bg/articles/vtori-taen-svidetel-e-dal-pokazaniya-za-naglaseni-porachki-i-fiktivni-fakturi-za-onkolekarstva",
       "sources": [
-        "Reuters",
-        "Bloomberg",
-        "Boulevard Bulgaria",
-        "Капитал",
+        "Dnevnik",
+        "Mediapool",
+        "DW България",
         "Club Z",
-        "DW"
+        "FrogNews",
+        "Капитал",
+        "Boulevard Bulgaria",
+        "Actualno",
+        "Свободна точка",
+        "OffNews"
+      ]
+    },
+    {
+      "category": "Технологии",
+      "headline": "SpaceX върна и двете степени на Starship на Земята",
+      "summary": "SpaceX осъществи първото пълно възстановяване на орбитална ракета, като и двете степени на Starship бяха уловени и върнати. Компанията определи това като исторически успех в стремежа към напълно използваеми ракети.",
+      "ids": [
+        172,
+        181,
+        303,
+        316,
+        321,
+        340
+      ],
+      "link": "https://frognews.bg/novini/spacex-istoricheski-uspeh-dvete-stepeni-starship-biaha-uloveni-uspeshno.html",
+      "sources": [
+        "FrogNews",
+        "Капитал",
+        "DW",
+        "Dnevnik",
+        "Reuters",
+        "Bloomberg"
       ]
     }
   ]
