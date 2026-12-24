@@ -1,9 +1,297 @@
 {
   "windowStart": "2026-12-23T16:30:51.580Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-23T22:00:08.780Z",
-  "totalItems": 103,
+  "lastUpdated": "2026-12-24T01:00:07.998Z",
+  "totalItems": 127,
   "items": [
+    {
+      "title": "US and China Agree to Extend Trade Truce",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+      "pubDate": "2026-12-24T00:49:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "pubDate": "2026-12-24T00:49:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "New Zealand PM Says Key Issues Unresolved in Government Talks",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/new-zealand-pm-says-key-issues-unresolved-in-government-talks",
+      "pubDate": "2026-12-24T00:24:59.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "US, China to extend trade truce for six months despite chip tensions",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "pubDate": "2026-12-24T00:17:14.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "US-China Trade Truce Extended, Farm Bill Becomes Law, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-24/us-china-trade-truce-extended-farm-bill-becomes-law-more",
+      "pubDate": "2026-12-24T00:16:56.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Vietjet Plans to Start Australian Airline in First Half of 2027",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/vietjet-plans-to-start-australian-airline-in-first-half-of-2027",
+      "pubDate": "2026-12-24T00:16:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Catherine Pollard sworn in as UN's first female interim leader",
+      "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-24T00:11:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+      "pubDate": "2026-12-24T00:08:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+      "pubDate": "2026-12-24T00:06:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "pubDate": "2026-12-23T23:53:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "pubDate": "2026-12-23T23:51:07.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
+      "pubDate": "2026-12-23T23:48:04.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Mexico prosecutors move to drop case against novelist accused of inspiring killing",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa3gyZ29UV1BNZWtaYURFX2ZpeW8yRVVMRjNMQlBMbFUtcFhCQ2xWTktScHF0ODc1XzlXUlRLeVVvdFZ3M0FVampld2VXZTNyeW13QTdKZ1l4LXRFRFVUX1VnZTB3UkJCcDFvZTdKS3libU45M1YtYmNVUERacVNUOGFLMDhiMHpBWk9pdzBpbUQ0ek4wODFIdWRITXJ6Nlp5NElQVFgwSzJKNzljMVc3N3JaWl9lMVhjZmczQVhuSXBrWFJmclE?oc=5",
+      "pubDate": "2026-12-23T23:46:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "pubDate": "2026-12-23T23:10:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Ono-Sendai Model 7",
+      "link": "https://runbeyondreality.com/",
+      "pubDate": "2026-12-23T23:06:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Steinmeier: German democracy 'stronger than some believe'",
+      "link": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-23T23:04:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "клинт истууд Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vVWhDVGR3R1c4RTQ0ay1ob0JCcnlIaF9VcVhIMlc3bWVsNTd6THRwOFNtaXhTa3FMUU5zTFA2bmw1SFFnMHFBLV95NWdEcUM2eDNVRDFB?oc=5",
+      "pubDate": "2026-12-23T23:02:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Иван Деерджиев Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qcnllSG1mNnc2bUZ1MWUzTEIzOXBFclJsZ0U4U1Eya0hIZmZjZFNPWHBsWW4tQnJaVjdMZkdBZjIyaWQtbExlRUpOaHhxUEMzOHlxNlFUUXBOdw?oc=5",
+      "pubDate": "2026-12-23T23:02:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "копка Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84NmYzVUNpMXVOT24wNVZ1cGZKOGZUcEYzcjJPMURHNGlfWEprRDlCRDB2U0Q0aWFLWnZGRDdVM01pZHE5T3NlVnJvN20?oc=5",
+      "pubDate": "2026-12-23T23:02:42.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "газифициране Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NVm9FeC0wcnU4SGxuREFUYXJzZ3YxdFJNVUxORE5QSm82UXV6bUtoRVJUOXhQZ1IzaDJrem91XzdiUzRGazk1TjlwMkc4Tmhlei03S2p6TQ?oc=5",
+      "pubDate": "2026-12-23T23:00:39.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Часове преди примирието: Украйна и Русия си размениха въздушни удари (ВИДЕО)",
+      "link": "https://www.actualno.com/europe/chasove-predi-primirieto-ukrajna-i-rusija-si-razmeniha-vyzdushni-udari-video-news_2679585.html",
+      "pubDate": "2026-12-23T22:22:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/24/6a59af74668dba896e2793d8e24b535f_2679585_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Официално: Решиха кой ще управлява временно ООН до избора на нов генерален секретар",
+      "link": "https://www.actualno.com/america/oficialno-reshiha-koj-shte-upravljava-vremenno-oon-do-izbora-na-nov-generalen-sekretar-news_2679584.html",
+      "pubDate": "2026-12-23T22:18:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/24/1bd68d0b66951e3e56c584f59843ae4f_2679584_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Влезе в сила коледното примирие между Русия и Украйна",
+      "link": "https://www.actualno.com/europe/vleze-v-sila-kolednoto-primirie-mejdu-rusija-i-ukrajna-news_2679583.html",
+      "pubDate": "2026-12-23T21:52:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/24/c3767a73537f5aa121aadd1be92611a8_2679583_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
+    {
+      "title": "Прогноза за времето - 24 декември 2026 г. (четвъртък)",
+      "link": "https://www.actualno.com/society/prognoza-za-vremeto-24-dekemvri-2026-g-chetvyrtyk-news_2679581.html",
+      "pubDate": "2026-12-23T21:32:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/24/88b63d806ca779610526cc7a34219ef8_2679581_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-24T01:00:07.998Z"
+    },
     {
       "title": "Stephanomics: The Global Economy’s 2027 Stress Test (Podcast)",
       "link": "https://www.bloomberg.com/news/audio/2026-12-23/stephanomics-the-global-economy-s-2027-stress-test-podcast",
