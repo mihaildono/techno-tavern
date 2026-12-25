@@ -1,6 +1,607 @@
 {
   "items": [
     {
+      "title": "Фотогалерия: Светът 2026, част II",
+      "link": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/25/4994943_fotogaleriia_svetut_2026_chast_ii/?ref=rss",
+      "pubDate": "2026-12-25T15:59:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4994935.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      }
+    },
+    {
+      "title": "Русия е получила над $50 млрд. екстра приходи от продажбата на енергоносители заради ръста на цените",
+      "link": "https://www.mediapool.bg/biznes/rusiya-e-poluchila-nad-50-mlrd-ekstra-prihodi-ot-prodazhbata-na-energonositeli-zaradi-rasta-na-tsenite/",
+      "pubDate": "2026-12-25T15:56:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "НЗОК с указания за медицинската помощ по време на коледните и новогодишните празници",
+      "link": "https://offnews.bg/zdrave/nzok-s-ukazania-za-meditcinskata-pomosht-po-vreme-na-kolednite-i-novog-881159.html",
+      "pubDate": "2026-12-25T15:45:12.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/25/881159/phpxyjukx_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Steinmeier: German democracy 'stronger than some believe'",
+      "link": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-25T15:42:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Пекин заплаши с ответни мерки заради американски закон за чиповете за AI",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/25/4995879_pekin_zaplashi_s_otvetni_merki_zaradi_amerikanski/?ref=rss",
+      "pubDate": "2026-12-25T15:41:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4995875.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "pubDate": "2026-12-25T15:34:21.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/trinidad-and-tobago-a-trump-ally-downgrades-ties-with-cuba",
+      "pubDate": "2026-12-25T15:31:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Държавните институции с повишена опасност от хакерски атаки по празниците",
+      "link": "https://www.actualno.com/europe/dyrjavnite-institucii-s-povishena-opasnost-ot-hakerski-ataki-po-praznicite-news_2679708.html",
+      "pubDate": "2026-12-25T15:29:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/2333bb94c039c3520c67be0cc2050eb6_2679708_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Show HN: Pinterest for Sideprojects",
+      "link": "https://hacklab.so/",
+      "pubDate": "2026-12-25T15:27:18.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Голям пожар в ресторант в Босна и Херцеговина, най-малко трима са загинали",
+      "link": "https://www.mediapool.bg/balkani/golyam-pozhar-v-restorant-v-bosna-i-hertsegovina-nai-malko-trima-sa-zaginali/",
+      "pubDate": "2026-12-25T15:18:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Голям пожар в ресторант в Сараево отне живота на най-малко трима души",
+      "link": "https://offnews.bg/sviat/goliam-pozhar-v-restorant-v-saraevo-otne-zhivota-na-naj-malko-trima-du-881157.html",
+      "pubDate": "2026-12-25T15:15:21.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/25/881157/phpbr0sl0_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Мая Новоселска: Да превключим на \"самолетен режим\" и да фантазираме - това е прекрасно",
+      "link": "https://www.actualno.com/scene/maja-novoselska-da-prevkluchim-na-samoleten-rejim-i-da-fantazirame-tova-e-prekrasno-news_2679707.html",
+      "pubDate": "2026-12-25T15:05:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/516fef18327323f1ea7e052e778e5d98_2679707_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Рестарт в Сърбия: какво обещават Шошкич и \"Студентска листа\"",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWY4ajFRZloxMGU0OEhlS2M4bHFYZ0RwQnpXYTFERlZxYVNadEhYSkFQRUd2dHBqQmlzRVAtalNNZW1WUjFvNnV1NFN2NmdWWUpTQ3J5NFNlc01CTWxIMk81QjZQdUVUYTFOZGp3X1dISkdPSEVwd0h1M1JPUWs5Q2tQamxSYnJZc0JGYjE5MDduMk3SAZMBQVVfeXFMUHpMel9BTHZmV2lPN21jNnZyS0hKd2NLcGFkOXRZVjVTNDZrWmp3a2o1VjRwQkY0YjQ3V0FwQm1HRVlOQ05OTHh1UXBKS1hlaWFGWEt5eHRuV0IwTENHME9pS2NWS3N0ZVlNQTUzck41dUNiTjl6WUkxUU5rckVFdG9mS00yUjJucElHNDFYM3lUOXow?oc=5",
+      "pubDate": "2026-12-25T15:02:30.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      }
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "pubDate": "2026-12-25T14:59:14.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "pubDate": "2026-12-25T14:59:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+      "pubDate": "2026-12-25T14:45:57.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Войници на Путин изпразват банковите сметки на загиналите си другари",
+      "link": "https://clubz.bg/183486",
+      "pubDate": "2026-12-25T14:45:06.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/010-soldati-po-vreme-na-voenen-parad-arhiv_cr.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "Новата полиция за Газа: къде са подводните камъни",
+      "link": "https://www.actualno.com/asia/novata-policija-za-gaza-kyde-sa-podvodnite-kamyni-news_2679706.html",
+      "pubDate": "2026-12-25T14:41:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/6233788cf30791d8fe85fcf838ab8c04_2679706_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "САЩ и Иран: ограничен конфликт или нова война през 2027?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaHdyS2FIc0FGbHJsaXlWZUdmdVdmVFNZVk1Vd3BaTjlfQzN5VHd0UWJReFN4cWs0TVZPSmtHejRfYktRZlVpaWw0Ym5ST3A3U0pNenZLZzJzT3pqT2lJU2ZUYTNTY0lNVWhpeGJwdzZfNnhLYTJXUHZDX2ZQYzBnbFBCRjJSZHhQTGJqNlUwN3HSAZABQVVfeXFMT1M2Uk1IMjhFc0ZJbEJ4QnlhOUQ4MU5Ha3RJdUE2QlRXR1BUTHFVMHN5WFVnTmFjVWVSSlFYQ3g4TU14SzlfU1EyQWZCMFd0VXhoTHN1SXVCcW1hLVFnMkpUMFJlM2NINXYwaXlJYldoRE1odk5zdDFhWnlCcWUxVXhENUxTVFpFTEU4ZTdWV2Ey?oc=5",
+      "pubDate": "2026-12-25T14:32:10.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      }
+    },
+    {
+      "title": "Иран пусна китайски кораби през Ормузкия проток въпреки американската блокада",
+      "link": "https://offnews.bg/sviat/iran-pusna-kitajski-korabi-prez-ormuzkia-protok-vapreki-amerikanskata-881156.html",
+      "pubDate": "2026-12-25T14:32:00.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/25/881156/phphfocou_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+      "pubDate": "2026-12-25T14:31:36.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "EQT-backed AI services firm Straive files for IPO in India",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
+      "pubDate": "2026-12-25T14:29:35.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "САЩ ограничават достъпа на Китай до чипове за изкуствен интелект. Пекин заплашва да отговори",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbW43NEJHa0NWYlRySEZtSUEwV3ZYLUwwNURHUUs0Sm9ISGtYaWx1bU9DZFpjejlHT2NQZFk2VDNTXzVES2xicVB0dHR5XzV0SHEyY1RtWFdGX1dGcVM3cmU5Mk1KM0xBbXRoTl9jdU9JWmlpVXlpRVgyZjRldXNkUElGMlpGTF9JVW9jVnFrVjhGYjZVeGJqS011aVBKZHUyYnpqYjlITU1TekJTX1ZBUGRCSncwV0x6WEtTNm04RmFwamFpMkgwaXcyWlI?oc=5",
+      "pubDate": "2026-12-25T14:26:15.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "pubDate": "2026-12-25T14:24:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Как да ползваме медицинска помощ по празниците, обясниха от НЗОК",
+      "link": "https://boulevardbulgaria.bg/articles/kak-da-polzvame-meditsinska-pomosht-po-praznitsite-obyasniha-ot-nzok",
+      "pubDate": "2026-12-25T14:24:26.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NjkxMTMsInB1ciI6ImJsb2JfaWQifX0=--48498d0c202cc30faae544f03ec6a102075b36fc/doctor_.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      }
+    },
+    {
+      "title": "Финландия: \"Изглежда сме свалили руска крилата ракета\"",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkY1dnYzMV9kVlp6akc5ZXpra2hrYlkydVNDdHBvdU9VSXNtYWpYR0VRZ1MwUUZqYUotWWNBeW9VZ3pRN1RWcWZTaXV3YzFJMjlWYUhDVFkzUkpmTjIwYjRQLVl2Z1R5YVFfMF82UHRHQWxCRnVudkRYTlFKVk5CYmw4cHhxek5tZHpDOdIBjAFBVV95cUxPb19CcDliTHVidTFhTlVtcENOcW9wYklidTRma2VPRjItOVN0eWJwQU5JVkREbU93OWdmbGxDNEpPTlZBcmxYdFdnYnd2UklwWTV6M0lXZVFfLVF5WXcxWjdNY2ltdlFwMTk1OElMUWVOeTMzX1BkTlRiNlF2dDNKdTJZNzhLcXpkelEzVA?oc=5",
+      "pubDate": "2026-12-25T14:17:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      }
+    },
+    {
+      "title": "Здравеопазване по празниците: Как да получим медицинска помощ, ако сме в друг град",
+      "link": "https://www.actualno.com/healthy/zdraveopazvane-po-praznicite-kak-da-poluchim-medicinska-pomosht-ako-sme-v-drug-grad-news_2679705.html",
+      "pubDate": "2026-12-25T14:16:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/921b82858824d703a7dfb82f3e0ae07a_2679705_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Сърбия строи център за мигранти за 700 000 евро на километър от границата с България",
+      "link": "https://www.mediapool.bg/balkani/sarbiya-stroi-tsentar-za-migranti-za-700-000-evro-na-kilometar-ot-granitsata-s-bulgaria/",
+      "pubDate": "2026-12-25T14:15:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+      "pubDate": "2026-12-25T14:14:40.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+      "pubDate": "2026-12-25T14:13:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Къща изгоря до основи в село Любенец, останало без вода от 9 дни",
+      "link": "https://frognews.bg/novini/kashta-izgorya-osnovi-selo-lyubenets-ostanalo-bez-voda-9-dni.html",
+      "pubDate": "2026-12-25T14:12:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/77a85645c_1798208303_6b2e7b2f67288.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "В румънския окръг Мехединц са открити предполагаеми отломки от ракета",
+      "link": "https://www.mediapool.bg/svyat/v-rumanskiya-okrag-mehedints-sa-otkriti-predpolagaemi-otlomki-ot-raketa/",
+      "pubDate": "2026-12-25T14:08:58.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Финландия вероятно е свалила руска крилата ракета в сряда",
+      "link": "https://www.dnevnik.bg/sviat/voinata_v_ukraina/2026/12/25/4995874_finlandiia_veroiatno_e_svalila_ruska_krilata_raketa_v/?ref=rss",
+      "pubDate": "2026-12-25T14:02:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4995869.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "След руската ракета: Финландия привика руския посланик за обяснения",
+      "link": "https://frognews.bg/novini/sled-ruskata-raketa-finlandiia-privika-ruskiia-poslanik-obiasneniia.html",
+      "pubDate": "2026-12-25T13:57:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/787e1a08b_1798207076_6b2e766496616.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "Sudan repels RSF cross-border attack from Ethiopia, military says",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+      "pubDate": "2026-12-25T13:56:44.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Къща в новозагорско село изгоря заради безводие на Бъдни вечер",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995872_kushta_v_novozagorsko_selo_izgoria_zaradi_bezvodie_na/?ref=rss",
+      "pubDate": "2026-12-25T13:54:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4995871.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Хирургията в Ихтиман остава без сестри, всички напускат от 23 януари",
+      "link": "https://offnews.bg/zdrave/hirurgiata-v-ihtiman-ostava-bez-sestri-vsichki-napuskat-ot-23-ianuari-881155.html",
+      "pubDate": "2026-12-25T13:53:00.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/25/881155/php8eyrgl_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Новият сериал за Хари Потър: От \"направен за пари\" до пет звезди",
+      "link": "https://www.actualno.com/cinema/novijat-serial-za-hari-potyr-ot-napraven-za-pari-do-pet-zvezdi-news_2679703.html",
+      "pubDate": "2026-12-25T13:51:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/58923ad48129a25ebee3a1faa065b031_2679703_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Финландия: „С много голяма вероятност“ свалената ракета е руска",
+      "link": "https://clubz.bg/183485",
+      "pubDate": "2026-12-25T13:49:40.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/dim-se-izdiga-nad-gora-v-centralnata-chast-na-finlandia-kadeto-e-padnal-neidentificiran-letatelen-aparat.-23-dekemvri-2023-g.-ap-bta~1.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "Finland Shot Down Likely Russian Missile, US-Ukraine Air Defense",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-us-ukraine-air-defense",
+      "pubDate": "2026-12-25T13:45:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Finland downed suspected Russian cruise missile, Stubb says",
+      "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-25T13:45:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-25T13:34:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Десет души са ранени при експлозия в жилищна сграда в Германия",
+      "link": "https://clubz.bg/183484",
+      "pubDate": "2026-12-25T13:29:44.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/051-germania-policia-1-2-2~1.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "Братът и сестрата, които искат да запазят ексцентричността на Anthropic",
+      "link": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/25/4994845_bratut_i_sestrata_koito_iskat_da_zapaziat/?ref=rss",
+      "pubDate": "2026-12-25T13:27:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4994852.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      }
+    },
+    {
+      "title": "24 пияни и 11 дрогирани шофьори хвана полицията при спецакция в страната",
+      "link": "https://offnews.bg/112/24-piani-i-11-drogirani-shofiori-hvana-politciata-pri-spetcaktcia-v-st-881153.html",
+      "pubDate": "2026-12-25T13:23:00.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/25/881153/php99src2_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      }
+    },
+    {
+      "title": "Финландия съобщи, че е свалила руска крилата ракета над своя територия",
+      "link": "https://boulevardbulgaria.bg/articles/finlandiya-saobshti-che-e-svalila-ruska-krilata-raketa-nad-svoya-teritoriya",
+      "pubDate": "2026-12-25T13:22:36.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMjAzLCJwdXIiOiJibG9iX2lkIn19--09cdaa61f5aae7bfb997991c116b78af28c1a560/finland%20.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      }
+    },
+    {
+      "title": "Iran: Victims without justice one year after protests",
+      "link": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-25T13:20:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "На Малдивите - Коледата невъзможна",
+      "link": "https://clubz.bg/183483",
+      "pubDate": "2026-12-25T13:16:52.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/062-dado-koleda-2~3.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "„Защо да е Русия?“ Тръмп се съмнява, че Москва стои зад взривовете в Сърбия",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY20ybXJYM1RPbl9MX0lBSU9JSVZYb0Z6R3REX1RnMTZNeERkT2Y5bjFUc2ZGYUZRSzNCV2FVcVM0WHI4OWhSakhOTzJ6d2RoUTdRYzYzdGpTNU9qTWk1OVByOFktejJDckpIdnBEVWVOQWlJTFZNa3p1WTJIbVppbGxIWnA5THFxMzdIQzBmY3JNSTR1MjViaDFWX1M5UkhjdEExTjlCTmJSNVRiSVd6Vg?oc=5",
+      "pubDate": "2026-12-25T13:16:17.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Електромобилите и зимата: Тест на 21 популярни модела търси отговорите на най-често задаваните въпроси",
+      "link": "https://www.dnevnik.bg/skorost/avtomobilna_industriia/2026/12/25/4991747_elektromobilite_i_zimata_test_na_21_populiarni_modela/?ref=rss",
+      "pubDate": "2026-12-25T13:11:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991745.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Медведев с нова атака срещу европейски лидери: призова да ги изгорят на клада",
+      "link": "https://clubz.bg/183480",
+      "pubDate": "2026-12-25T13:05:45.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/dmitrii-medvedev-ap-bta~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      }
+    },
+    {
+      "title": "Финландия обяви, че е свалила руска крилата ракета над своя територия",
+      "link": "https://www.mediapool.bg/svyat/finlandiya-obyavi-che-e-svalila-ruska-krilata-raketa-nad-svoya-teritoriya/",
+      "pubDate": "2026-12-25T13:01:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "The Effect of AI on Jobs: Tech Books to Read for the Future",
+      "link": "https://www.bloomberg.com/opinion/articles/2026-12-25/the-effect-of-ai-on-jobs-tech-books-to-read-for-the-future",
+      "pubDate": "2026-12-25T13:00:27.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
       "title": "\"Езеро Онтарио\" вече е в Германия заради Тръмп",
       "link": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995867_ezero_ontario_veche_e_v_germaniia_zaradi_trump/?ref=rss",
       "pubDate": "2026-12-25T12:55:00.000Z",
@@ -13,27 +614,15 @@
       }
     },
     {
-      "title": "Сибига: Не мирът е вечен, а руските лъжи",
-      "link": "https://offnews.bg/sviat/sibiga-ne-mirat-e-vechen-a-ruskite-lazhi-881152.html",
-      "pubDate": "2026-12-25T12:53:00.000Z",
+      "title": "От Дядо Коледа до Иран – за какво говори Тръмп на Бъдни вечер",
+      "link": "https://boulevardbulgaria.bg/articles/ot-dyado-koleda-do-iran-za-kakvo-govori-tramp-na-badni-vecher",
+      "pubDate": "2026-12-25T12:54:22.000Z",
       "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/25/881152/phprbttqm_559x345.jpg"
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTk4LCJwdXIiOiJibG9iX2lkIn19--19df389a1449eee490e31276dd5fddda0e849e26/%D1%82%D1%80%D1%8A%D0%BC%D0%BF%20%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F%20.jpg"
       },
       "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
-      }
-    },
-    {
-      "title": "В румънския окръг Мехединц са открити предполагаеми отломки от ракета",
-      "link": "https://www.actualno.com/europe/v-rumynskija-okryg-mehedinc-sa-otkriti-predpolagaemi-otlomki-ot-raketa-news_2679698.html",
-      "pubDate": "2026-12-25T12:43:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/6a1356f1e3b0d073cf57e934577b4a4d_2679698_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
       }
     },
     {
@@ -48,43 +637,8 @@
       }
     },
     {
-      "title": "Държава с огромен финансов принос за \"Евровизия\" бойкотира конкурса в Бургас",
-      "link": "https://www.actualno.com/music/dyrjava-s-ogromen-finansov-prinos-za-evrovizija-bojkotira-konkursa-v-burgas-news_2679696.html",
-      "pubDate": "2026-12-25T12:36:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/6c2c3ccb6df41ea452dd3e47e3dc554e_2679696_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "SpaceX призна, че е ограничила Starlink за украинските дронове",
-      "link": "https://clubz.bg/183478",
-      "pubDate": "2026-12-25T12:31:07.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg150/starlink-dish-over-mountain-landscape~1.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      }
-    },
-    {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-      "pubDate": "2026-12-25T12:30:34.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Pope Leo XIV marks Christmas with warning of AI, hope for peace",
-      "link": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-warning-of-ai-hope-for-peace/a-80295623?maca=en-rss-en-top-1022-rdf",
+      "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+      "link": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-top-1022-rdf",
       "pubDate": "2026-12-25T12:30:00.000Z",
       "thumbnail": null,
       "source": {
@@ -106,36 +660,13 @@
       }
     },
     {
-      "title": "More EVs, Lower Emissions and Other Good Climate News in 2026",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-25/more-evs-lower-emissions-and-other-good-climate-news-in-2026",
-      "pubDate": "2026-12-25T12:26:04.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "„Заплаха за обществото“. Нидерландия забрани продажбата на умните очила на Мета",
+      "title": "„Заплаха за обществото“. Нидерландия забрани на Мета да продава умните си очила",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUi1JVlNIRlo1VXFSZkpJY1BQU2hHWkdoNGVJZ2Fzc1kyaTllcWpYSTJ3TVE5c0NjTkx6WENtWXZJejdqODBZRUVpOXA5ZlgxU202aDQ1eHRDN0pWbHY3YjNJQW5PLXp0VU1rdG5KcnhfcTlLN2ZOZ2lwWkFBeG9FaUUwYjlfMEd0eTJ4UHI5NmtoSnhWU1VZR3l5VmZENDZwT19ZWEI5VE1fWlBxRXJBNzBWSWdaQQ?oc=5",
       "pubDate": "2026-12-25T12:17:42.000Z",
       "thumbnail": null,
       "source": {
         "name": "Свободна точка",
         "color": "#FF9800"
-      }
-    },
-    {
-      "title": "Повдигнаха обвинение на шофьора, причинил смъртта на бебе и 33-годишен мъж",
-      "link": "https://offnews.bg/112/povdignaha-obvinenie-na-shofiora-prichinil-smartta-na-bebe-i-33-godis-881150.html",
-      "pubDate": "2026-12-25T12:17:27.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/25/881150/phpyjvpma_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
       }
     },
     {
@@ -148,30 +679,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Финландия: Преди два дни изглежда свалихме руска крилата ракета (ВИДЕО)",
-      "link": "https://www.actualno.com/europe/finlandija-predi-dva-dni-izglejda-svalihme-ruska-krilata-raketa-video-news_2679688.html",
-      "pubDate": "2026-12-25T12:11:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/73287870f973268728ef5035cd175864_2679688_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Завръщането на класиката на голям екран: Разговор с Александър Милчев и \"Токино класики\"",
-      "link": "https://www.actualno.com/cinema/zavryshtaneto-na-klasikata-na-goljam-ekran-razgovor-s-aleksandyr-milchev-i-tokino-klasiki-news_2679693.html",
-      "pubDate": "2026-12-25T12:08:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/54585cbd482ddf7669486273442cf864_2679693_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
       }
     },
     {
@@ -195,28 +702,6 @@
         "name": "DW България",
         "color": "#05B2FF",
         "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Рестарт в Сърбия: какво обещават Шошкич и \"Студентска листа\"",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWY4ajFRZloxMGU0OEhlS2M4bHFYZ0RwQnpXYTFERlZxYVNadEhYSkFQRUd2dHBqQmlzRVAtalNNZW1WUjFvNnV1NFN2NmdWWUpTQ3J5NFNlc01CTWxIMk81QjZQdUVUYTFOZGp3X1dISkdPSEVwd0h1M1JPUWs5Q2tQamxSYnJZc0JGYjE5MDduMk3SAZMBQVVfeXFMUHpMel9BTHZmV2lPN21jNnZyS0hKd2NLcGFkOXRZVjVTNDZrWmp3a2o1VjRwQkY0YjQ3V0FwQm1HRVlOQ05OTHh1UXBKS1hlaWFGWEt5eHRuV0IwTENHME9pS2NWS3N0ZVlNQTUzck41dUNiTjl6WUkxUU5rckVFdG9mS00yUjJucElHNDFYM3lUOXow?oc=5",
-      "pubDate": "2026-12-25T12:00:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Why 2026 Was Still a Good Year for the Climate",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/why-2026-was-still-a-good-year-for-the-climate",
-      "pubDate": "2026-12-25T12:00:27.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
       }
     },
     {
@@ -244,28 +729,6 @@
       }
     },
     {
-      "title": "Атанас Бостанджиев с послание към \"синя\" България",
-      "link": "https://www.actualno.com/bgfootball/atanas-bostandjiev-s-poslanie-kym-sinja-bylgarija-news_2679689.html",
-      "pubDate": "2026-12-25T11:54:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/25/6f5d92ff3597dfb691842b3e5889786e_2679689_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
-      }
-    },
-    {
-      "title": "Папа Лъв XIV призова за край на мрака в Газа, Судан и Украйна",
-      "link": "https://www.mediapool.bg/svyat/papa-lav-xiv-prizova-za-krai-na-mraka-v-gaza-sudan-i-ukraina/",
-      "pubDate": "2026-12-25T11:48:07.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
       "title": "Папа Лъв XIV: Напрежението в света днес е като в Студената война през 1960-те",
       "link": "https://frognews.bg/novini/papa-lav-xiv-naprejenieto-sveta-dnes-kato-studenata-voina-prez-1960.html",
       "pubDate": "2026-12-25T11:45:00.000Z",
@@ -275,107 +738,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "link": "https://yle.fi/a/74-20264001",
-      "pubDate": "2026-12-25T11:44:04.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-crimea-bridge-opens",
-      "pubDate": "2026-12-25T11:43:40.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Кибератака засегна банковите разплащания в Гърция",
-      "link": "https://offnews.bg/ikonomika/kiberataka-zasegna-bankovite-razplashtania-v-gartcia-881149.html",
-      "pubDate": "2026-12-25T11:43:27.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/25/881149/php3jifll_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
-      }
-    },
-    {
-      "title": "China’s Xi Signals He’ll Press Ahead With Anti-Graft Campaign",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-xi-signals-he-ll-press-ahead-with-anti-graft-campaign",
-      "pubDate": "2026-12-25T11:40:16.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Тежка катастрофа: Задържаха шофьора, причинил челния удар, в който загинаха баща и бебе",
-      "link": "https://www.mediapool.bg/bulgaria/tezhka-katastrofa-zadarzhaha-shofyora-prichinil-chelniya-udar-v-koito-zaginaha-bashta-i-bebe/",
-      "pubDate": "2026-12-25T11:40:11.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Тръмп подложи на съмнение руската намеса в Барич и намекна за вина на Сърбия",
-      "link": "https://www.dnevnik.bg/sviat/2026/12/25/4995858_trump_podloji_na_sumnenie_ruskata_namesa_v_barich_i/?ref=rss",
-      "pubDate": "2026-12-25T11:40:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4995855.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
-      "title": "Trying Nuance Audio's Glasses",
-      "link": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
-      "pubDate": "2026-12-25T11:39:20.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-      "pubDate": "2026-12-25T11:37:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Задържан е шофьорът, предизвикал катастрофа с две жертви в Прохода на Републиката",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995863_zadurjan_e_shofyorut_predizvikal_katastrofa_s_dve/?ref=rss",
-      "pubDate": "2026-12-25T11:37:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4995862.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
       }
     },
     {
@@ -391,39 +753,6 @@
       }
     },
     {
-      "title": "Finland says object it shot down was a Russian cruise missile",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-      "pubDate": "2026-12-25T11:35:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "pubDate": "2026-12-25T11:34:31.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-      "pubDate": "2026-12-25T11:30:34.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Финландският президент: Обектът, който свалихме в сряда, е руска крилата ракета",
       "link": "https://frognews.bg/novini/finlandskiiat-prezident-obektat-koito-svalihme-sriada-ruska-krilata-raketa.html",
       "pubDate": "2026-12-25T11:28:00.000Z",
@@ -433,18 +762,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Епидемия от морбили в Швейцария",
-      "link": "https://offnews.bg/zdrave/epidemia-ot-morbili-v-shvejtcaria-881147.html",
-      "pubDate": "2026-12-25T11:25:27.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/25/881147/phpbja1o5_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
       }
     },
     {
@@ -458,107 +775,7 @@
       }
     },
     {
-      "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-      "pubDate": "2026-12-25T11:21:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Sydney records coldest Christmas in 14 years",
-      "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-25T11:05:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "\"Киноразмишления\" на Куентин Тарантино (откъс)",
-      "link": "https://www.dnevnik.bg/knigi/2026/12/26/4993483_kinorazmishleniia_na_kuentin_tarantino_otkus/?ref=rss",
-      "pubDate": "2026-12-25T11:00:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4993481.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
-      "title": "Русия възстанови движението на автомобили по Кримския мост",
-      "link": "https://frognews.bg/novini/rusiia-vazstanovi-dvijenieto-avtomobili-krimskiia-most.html",
-      "pubDate": "2026-12-25T10:59:00.000Z",
-      "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/deac11772_1798196492_6b2e4d0c6f535.webp"
-      },
-      "source": {
-        "name": "FrogNews",
-        "color": "#795548"
-      }
-    },
-    {
-      "title": "Защо либералната демокрация е най-близо до християнските принципи",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2pUMi1tQVJkTVdLdlZaWVVBeFZlOVVBdmVxaTVtQzR2S2E1b3Q4TTh2SWp6RC1OOS1iUUNCZVI2ZzRJQXdsUi1xYldZc1FmclBKZlBYYzEyQ1U5UklQaHVuRDBOR2xxQnR5bFR0OGx1SEpQX2xOQ3V1UWc4T3E3WmVoU21oWGvSAYcBQVVfeXFMTWpLaEUydHZoODZMZG5jNTMxcUhPTDBJR0NrM0lLZEdVVlJ2MmtUT2hSWFV2UjdaTUd0a2lOeWRWbEYxRTltWWNjZkM1ZFRKNEtxTVNJNTQzS0RPUG1KTmp0QUVvQVVkb1lBcU8xenhuRS1vTnJfbURmOFdDem9DTFdlR0E4bnVF?oc=5",
-      "pubDate": "2026-12-25T10:52:08.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Georgia's surrogacy industry is booming, but at what cost?",
-      "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-25T10:51:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Китай призова САЩ да спрат със заплахите си към Куба за военна намеса",
-      "link": "https://www.mediapool.bg/svyat/kitai-prizova-sasht-da-sprat-sas-zaplahite-si-kam-kuba-za-voenna-namesa/",
-      "pubDate": "2026-12-25T10:43:53.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Папа Лъв XIV се помоли за мир и призова човечеството да излекува раните си",
-      "link": "https://boulevardbulgaria.bg/articles/papa-lav-xiv-se-pomoli-za-mir-i-prizova-chovechestvoto-da-izlekuva-ranite-si",
-      "pubDate": "2026-12-25T10:39:15.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTQyLCJwdXIiOiJibG9iX2lkIn19--fe475cc4fb9aa37cdc3922cfde1dc039cc35317d/pope%20leo%20.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      }
-    },
-    {
-      "title": "САЩ ще подпишат законопроект, ограничаващ достъпа на Китай до чипове с AI. Пекин заплашва с ответни мерки",
-      "link": "https://www.mediapool.bg/biznes/sasht-shte-podpishat-zakonoproekt-ogranichavasht-dostapa-na-kitai-do-chipove-s-ai-pekin-zaplashva-s-otvetni-merki/",
-      "pubDate": "2026-12-25T10:39:07.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Примирието между Русия и Украйна се спазва „и от двете“. Кремъл отхвърля призивите за удължаване",
+      "title": "Русия и Украйна спазват коледното примирие. Кремъл отхвърля призивите за удължаване",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeE9neWRiRlJjVXFfLXlaMW0xV3BMaHA5VEhYRVZNVHBRN2o0Y3hVSHlkNE1iallBaWgwM3F1ekZreFEzd2tHTVR5SHhNVlVNUWpxSEgxZklhbWduUlRPNHBSZzBCbDdVaWtzaXNBYk9LVEtJNFliTmw5Rk96aDB6bnRQZFEtOEdPUnREMWx5Q2hNTEFuajZ2ZmFpN1AzZlJVQkE4eHRQNEVDakFGOHV6ZXRyN3BsNEt5TVB6aFZiWWZWa2FTUmh3djhSNlg0TU02LU1SQg?oc=5",
       "pubDate": "2026-12-25T10:31:46.000Z",
       "thumbnail": null,
@@ -566,235 +783,7 @@
         "name": "Свободна точка",
         "color": "#FF9800"
       }
-    },
-    {
-      "title": "Марко Рубио е преговарял с Куба, заяви Тръмп",
-      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/25/4995854_marko_rubio_e_pregovarial_s_kuba_zaiavi_trump/?ref=rss",
-      "pubDate": "2026-12-25T10:30:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4995853.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
-      }
-    },
-    {
-      "title": "Сняг затруднява движението през прохода „Шипка“",
-      "link": "https://frognews.bg/novini/sniag-zatrudniava-dvijenieto-prez-prohoda-shipka.html",
-      "pubDate": "2026-12-25T10:30:00.000Z",
-      "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/e183e860c_1798194682_6b2e45fa82f3f.webp"
-      },
-      "source": {
-        "name": "FrogNews",
-        "color": "#795548"
-      }
-    },
-    {
-      "title": "Подкаст | Жлъч и Гена за музиката и независимостта",
-      "link": "https://www.capital.bg/podcast/glasat_na_kapital/2026/12/25/4995027_podkast_jluch_i_gena_za_muzikata_i_nezavisimostta/?ref=rss",
-      "pubDate": "2026-12-25T10:30:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4995550.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      }
-    },
-    {
-      "title": "Рождество Христово: всичко, което трябва да знаем за Коледа",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3I0YTNLWTMyWk1nT2pOenFLT2lEZlZRUlBWMFZpbmdWc1hRaXFNcU1NNi1IemZ1eUQ2UTNYcDFVSmJOdmFPZ1diWEc4UmQyN0c4Wjc1RTY5ZXRNalotTExMbTN6Qnk5eWZ3ZlJsLVJVcm9WMzNHQWdFd1R3REZabzB6MzZFSDV4OU1QUTNBN1cyVTht0gGUAUFVX3lxTE80c3hpMVJ0OFZGaS16RDF5dWl6MTNlS1R0MVFTN2tzQ2duSFhiaFp0LTQ2c1o1bHpmNU5XaS1QVmVOcFVFdVNLMGl5NDNVMWZuSjNabzNDdks2b2ZRWWtzVlZWMWppVlN4S25Ub2ZpaWhDcW9VeHoxRmR1Q0tJdFpzV0FIY3RWdlhVdXVzeGNCVHZpNW4?oc=5",
-      "pubDate": "2026-12-25T10:22:23.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Валя Крушкина Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zc1VZR1V1aGJodjlUTXhmQldxOXNvVmp6R1R6TzNTT3k3bkg5b1R1NVQyOXF2eTRLTUVhRmVPVmhFa3J5RUJvM0d5ci1PUFo2QTR0c2ttVDNyUQ?oc=5",
-      "pubDate": "2026-12-25T10:15:42.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
-      "title": "25 декември Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fRG5iWEpQX25IVnJRZ2hWb3h0Sy0zeTE4QXF4eGROQ0pROElmMl9xcUd4ektBSjd6YUhwZ0pvU08xdExHT1p6S0NqYjMtNDdfanVtcA?oc=5",
-      "pubDate": "2026-12-25T10:15:41.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
-      "title": "Не само Донбас. ISW разкри кои други територии иска да завладее Путин",
-      "link": "https://offnews.bg/sviat/ne-samo-donbas-isw-razkri-koi-drugi-teritorii-iska-da-zavladee-putin-881146.html",
-      "pubDate": "2026-12-25T10:07:27.000Z",
-      "thumbnail": {
-        "link": "https://i2.offnews.bg/events/2026/12/25/881146/phpnwmzyy_559x345.jpg"
-      },
-      "source": {
-        "name": "OffNews",
-        "color": "#E91E63"
-      }
-    },
-    {
-      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-      "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-25T10:03:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Новият хит на Netflix The Body улавя жестокостта и красотата на това да си на 17",
-      "link": "https://boulevardbulgaria.bg/articles/noviyat-hit-na-netflix-the-body-ulavya-zhestokostta-i-krasotata-na-tova-da-si-na-17",
-      "pubDate": "2026-12-25T09:57:40.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTMyLCJwdXIiOiJibG9iX2lkIn19--6ba84ed00bc06848c491c09a69868bcc8284ddaf/the-body-netflix123.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      }
-    },
-    {
-      "title": "Спазва ли се коледното примирие в Украйна",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YX0c2OVdOdWZsVGt4c25VeXVsaW1oMVA3S21UZkNNZHF5Z2tOOExPdWRjZURBeEFUZnR6bTd1S0ZkdWQ4ZmJUdmd4OEsyenJ6NjhHWWk4ZjBWTGZ3SmlScU5zcDYwbW0tbnlZTnhoV3ZhRlgxS0ltUEtBVTZIeFXSAX9BVV95cUxQT2tZSTdVY2dQaTM5NGI0RWdvZ3VCei1PZF9FUXJwUk9IeU5vS2RUWGxiTEVCMjBaNnI5dVp2Q21VdjMzNHN1U1VaODMwUGRiVEZyMlFhemxTVE5pX3RLRDJsclY0Qzh3RGM3eDZZSUxNS0NKOVcwWVpQYXhGOGlv?oc=5",
-      "pubDate": "2026-12-25T09:52:06.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "В първия ден на Коледа: Значителни валежи от дъжд ще се примесват и със сняг",
-      "link": "https://www.mediapool.bg/bulgaria/v-parviya-den-na-koleda-znachitelni-valezhi-ot-dazhd-shte-se-primesvat-i-sas-snyag/",
-      "pubDate": "2026-12-25T09:52:04.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Злато, сребро, бронз и три купи за младите математици от СМГ на световно първенство",
-      "link": "https://clubz.bg/183477",
-      "pubDate": "2026-12-25T09:43:06.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg150/zadacha.jpeg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      }
-    },
-    {
-      "title": "Предизборно мълчание в Сърбия",
-      "link": "https://clubz.bg/183476",
-      "pubDate": "2026-12-25T09:38:55.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg150/4100ebb073f04b3192dd4f9945d5daef~2.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      }
-    },
-    {
-      "title": "Тръмп обещава разкрития за причините за експлозиите в Сърбия",
-      "link": "https://clubz.bg/183475",
-      "pubDate": "2026-12-25T09:31:57.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg150/08cfae99895a4491b1a8e5a26d98ff63-1-6bd0b4c352284275b0a8493536616138~1.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      }
-    },
-    {
-      "title": "Ново свлачище блокира част от пътя между Девин и Широка лъка",
-      "link": "https://boulevardbulgaria.bg/articles/novo-svlachishte-blokira-chast-ot-patya-mezhdu-devin-i-shiroka-laka",
-      "pubDate": "2026-12-25T09:30:30.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjIyNTYzLCJwdXIiOiJibG9iX2lkIn19--3b3592b1bfdd127c66e1ec497beb2749a2f64ce9/%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%20%D0%BB%D0%B0%D0%BC%D0%BF%D0%B8.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      }
-    },
-    {
-      "title": "Доналд Тръмп счупи собствения си рекорд – но не в положителна посока: одобрението му падна до 28%",
-      "link": "https://clubz.bg/183474",
-      "pubDate": "2026-12-25T09:11:47.000Z",
-      "thumbnail": {
-        "link": "https://clubz.bg150/87d7e7cb6a454e0aa51aa76c1770a775~3.jpg"
-      },
-      "source": {
-        "name": "Club Z",
-        "color": "#607D8B"
-      }
-    },
-    {
-      "title": "През 2027 г. AI бъг може да доведе до глобален срив",
-      "link": "https://www.capital.bg/biznes/ai/2026/12/25/4984930_prez_2027_g_ai_bug_moje_da_dovede_do_globalen_sriv/?ref=rss",
-      "pubDate": "2026-12-25T09:07:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4984929.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      }
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "link": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "pubDate": "2026-12-25T07:01:20.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "link": "https://regolith-desktop.com/",
-      "pubDate": "2026-12-25T06:44:12.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Trump doesn't rule out US military action against Cuba",
-      "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-25T04:29:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
     }
   ],
-  "lastUpdated": "2026-12-25T13:00:09.868Z"
+  "lastUpdated": "2026-12-25T16:00:07.580Z"
 }
