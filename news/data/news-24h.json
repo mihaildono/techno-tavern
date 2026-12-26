@@ -1,9 +1,680 @@
 {
   "windowStart": "2026-12-25T16:40:26.540Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-26T10:00:07.513Z",
-  "totalItems": 223,
+  "lastUpdated": "2026-12-26T13:00:07.871Z",
+  "totalItems": 267,
   "items": [
+    {
+      "title": "Инфографика | Попкултурата 2/4: Какво се гледаше през 2026 г.",
+      "link": "https://www.capital.bg/light/neshta/2026/12/26/4995952_infografika_popkulturata_24_kakvo_se_gledashe_prez/?ref=rss",
+      "pubDate": "2026-12-26T12:55:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4995950.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Прокуратурата поиска 33-годишният Стоян да бъде настанен в психиатрия",
+      "link": "https://offnews.bg/112/prokuraturata-poiska-33-godishniat-stoian-da-bade-nastanen-v-psihiatri-881179.html",
+      "pubDate": "2026-12-26T12:46:26.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/26/881179/phpsvq1ps_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Висока лавинна опасност в Рила и Пирин",
+      "link": "https://clubz.bg/183500",
+      "pubDate": "2026-12-26T12:40:07.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/022-lavina-4~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Ръст на случаите на грип и COVID-19 е отчетен в Северна Гърция",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4996016_rust_na_sluchaite_na_grip_i_covid-19_e_otcheten_v/?ref=rss",
+      "pubDate": "2026-12-26T12:40:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4570593.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Украински дипломат предупреди: Целта на Путин е да подкопае Европа отвътре чрез партии като АзГ",
+      "link": "https://www.actualno.com/europe/ukrainski-diplomat-predupredi-celta-na-putin-e-da-podkopae-evropa-otvytre-chrez-partii-kato-azg-news_2679743.html",
+      "pubDate": "2026-12-26T12:38:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/5539340fa08a524920425332f52ae6e1_2679743_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Russia Renews Ukraine Attacks, China Warns of Chip Bill 'Chaos'",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-renews-ukraine-attacks-china-warns-of-chip-bill-chaos",
+      "pubDate": "2026-12-26T12:37:48.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Финландия вдигна изтребители заради руски военен самолет два дни след свалянето на крилата ракета",
+      "link": "https://boulevardbulgaria.bg/articles/finlandiya-vdigna-iztrebiteli-zaradi-ruski-voenen-samolet-dva-dni-sled-svalyaneto-na-krilata-raketa",
+      "pubDate": "2026-12-26T12:35:01.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMzEwLCJwdXIiOiJibG9iX2lkIn19--ef21723af97bf95a929be24d4f4725d4dd8a6dbf/%D0%A4%D0%B8%D0%BD%D0%BB%D0%B0%D0%BD%D0%B4%D0%B8%D1%8F.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Стотици отбелязаха 42 години от насилието над българските турци. Хора на Радев участваха в помена",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZzRPUHM3ZVNKeWJqS2VrZHlVS2NMb1lUbzJaUjlVcl9YOGszUFEzMTBZYmg1WjRfMWZ2cWN3QmZhSnNNeHJBTnFoVzRET2VRYUNKdVJFU0NRN29NeFdyQk1QQzhqaElVWlFNR2RjYVA1Z2dBNXZjTVZuZk80S1FHdXNNUVQ4OEUwSzZUMVQxTHVHQ0tCSWdybWZzdFdTTXllalM2RWtlcGt5c3QzNDk0cXlLdXdORlB5VVQxdEVxZUpWRmFuMTI2RGprWU5pbVE?oc=5",
+      "pubDate": "2026-12-26T12:34:19.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Проф. Илияс Евангелу: Българи спасиха изгубени гръцки текстове",
+      "link": "https://offnews.bg/interviu/prof-ilias-evangelu-balgari-spasiha-izgubeni-gratcki-tekstove-881023.html",
+      "pubDate": "2026-12-26T12:30:10.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/22/881023/phpoi0ugc_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "For Travel Planning in 2027, the Keyword Is Patience",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-26/for-travel-planning-in-2027-the-keyword-is-patience",
+      "pubDate": "2026-12-26T12:30:01.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "СГП иска принудително лечение на задържания за фаталния побой в „Лозенец“",
+      "link": "https://frognews.bg/novini/sgp-iska-prinuditelno-lechenie-zadarjaniia-fatalniia-poboi-lozenets.html",
+      "pubDate": "2026-12-26T12:30:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/aaa4a1815_balgarite-masovo-ne-vyarvat-v-nezavisima-temida-monitoringat-ostava-i-sled-yunker-6187732-2.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Ски по черно кожено палто: Дъщерята на Ким Чен Ун блесна на откриването на курорт до Китай (ВИДЕА)",
+      "link": "https://www.actualno.com/asia/ski-po-cherno-kojeno-palto-dyshterjata-na-kim-chen-un-blesna-na-otkrivaneto-na-kurort-do-kitaj-videa-news_2679742.html",
+      "pubDate": "2026-12-26T12:28:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/1b6ac53730c95e754c838d2ed5eded6d_2679742_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "40 пияни и 5 дрогирани шофьори хвана полицията на Коледа",
+      "link": "https://offnews.bg/112/40-piani-i-5-drogirani-shofiori-hvana-politciata-na-koleda-881178.html",
+      "pubDate": "2026-12-26T12:23:51.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/26/881178/phpowjlne_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Политици почетоха паметта на жертвите на \"възродителния процес\" на Тюркян чешма",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/26/4996012_politici_pochetoha_pametta_na_jertvite_na/?ref=rss",
+      "pubDate": "2026-12-26T12:18:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4996014.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Украйна отговаря: Дроновете ѝ се целят в Пермския барутен завод (ВИДЕА)*",
+      "link": "https://www.actualno.com/europe/ukrajna-otgovarja-dronovete-se-celjat-v-permskija-baruten-zavod-videa-news_2679741.html",
+      "pubDate": "2026-12-26T12:12:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/456f72d7d050d17e0450504a9c325daf_2679741_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+      "pubDate": "2026-12-26T12:09:23.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
+      "pubDate": "2026-12-26T12:04:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Празничен коледен трамвай в София по повод Деня на бащата",
+      "link": "https://www.mediapool.bg/bulgaria/praznichen-koleden-tramvai-v-sofiya-po-povod-denya-na-bashtata/",
+      "pubDate": "2026-12-26T12:01:05.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "link": "https://9mothers.com/careers",
+      "pubDate": "2026-12-26T12:00:09.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "\"Споделени емоции\": какво да четете с децата от 0 до 12 години",
+      "link": "https://www.dnevnik.bg/kultura/2026/12/26/4994519_spodeleni_emocii_kakvo_da_chetete_s_decata_ot_0_do_12/?ref=rss",
+      "pubDate": "2026-12-26T12:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4994526.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Хамбургерите на „McDonald's“ подготвиха разпада на СССР. Да се готви Русия на Путин",
+      "link": "https://frognews.bg/novini/hamburgerite-mcdonalds-podgotviha-razpada-sssr-gotvi-rusiia-putin.html",
+      "pubDate": "2026-12-26T12:00:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/5879dfa19_1798285242_6b2fa7bab418a.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Четирима ранени при две нападения в Германия",
+      "link": "https://offnews.bg/evropa/chetirima-raneni-pri-dve-napadenia-v-germania-881177.html",
+      "pubDate": "2026-12-26T11:52:10.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/26/881177/phpqwsxib_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Ядрен взрив от 1968 г. бе открит на стара снимка от космоса",
+      "link": "https://www.dnevnik.bg/burzi-novini/2026/12/26/4996005_iadren_vzriv_ot_1968_g_be_otkrit_na_stara_snimka_ot/?ref=rss",
+      "pubDate": "2026-12-26T11:52:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4996009.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Повишен риск от срутища след валежите. Какво трябва да знаят шофьорите?",
+      "link": "https://frognews.bg/novini/povishen-risk-srutishta-sled-valezhite-kakvo-tryabva-znayat-shofyorite.html",
+      "pubDate": "2026-12-26T11:50:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/80cfb31a9_1798285417_6b2fa869cbe10.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Каубойската култура става глобална",
+      "link": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/26/4983837_kauboiskata_kultura_stava_globalna/?ref=rss",
+      "pubDate": "2026-12-26T11:50:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4987924.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "46-годишен мъж загина, след като беше ударен от влак в Силистренско",
+      "link": "https://www.actualno.com/crime/46-godishen-myj-zagina-sled-kato-beshe-udaren-ot-vlak-v-silistrensko-news_2679740.html",
+      "pubDate": "2026-12-26T11:49:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/5d318c7e878642d94ad21c43e5f6bba3_2679740_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Ново свлачище затвори пътя Девин - Смолян",
+      "link": "https://clubz.bg/183499",
+      "pubDate": "2026-12-26T11:45:04.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/20260501_145009.00_12_18_09.still014~2.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+      "pubDate": "2026-12-26T11:43:05.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Жертвите на епидемията от ебола в Конго надхвърлиха 7000 души",
+      "link": "https://www.mediapool.bg/svyat/zhertvite-na-epidemiyata-ot-ebola-v-kongo-nadhvarliha-7000-dushi/",
+      "pubDate": "2026-12-26T11:42:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Даренията за \"Българската Коледа\" достигнаха близо 2.055 млн. евро",
+      "link": "https://www.mediapool.bg/bulgaria/dareniyata-za-balgarskata-koleda-dostignaha-blizo-2055-mln-evro/",
+      "pubDate": "2026-12-26T11:38:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": ";Българската Коледа; събра близо 2,055 млн. евро",
+      "link": "https://clubz.bg/183498",
+      "pubDate": "2026-12-26T11:33:46.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/balgarskata-koleda-bta.jpeg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Russia Attacks Kyiv After Truce Ends, Finland Airspace Violated",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/russia-attacks-kyiv-after-truce-ends-finland-airspace-violated",
+      "pubDate": "2026-12-26T11:29:49.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Трагедията в Перу: 72 жертви на свлачище, над 10 000 души са откъснати от света",
+      "link": "https://www.actualno.com/america/tragedijata-v-peru-72-jertvi-na-svlachishte-nad-10-000-dushi-sa-otkysnati-ot-sveta-news_2679739.html",
+      "pubDate": "2026-12-26T11:27:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/afbe69663af3f13dc20828904daf07f4_2679739_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Психиатрията в Монтана затваря, пациентите ще търсят помощ в региона",
+      "link": "https://offnews.bg/zdrave/psihiatriata-v-montana-zatvaria-patcientite-shte-tarsiat-pomosht-v-re-881176.html",
+      "pubDate": "2026-12-26T11:25:35.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/26/881176/phpavcsnl_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": ";Днес не е ден за политически изявления;. Представители на ПБ се поклониха пред Тюркян чешма",
+      "link": "https://clubz.bg/183497",
+      "pubDate": "2026-12-26T11:21:58.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/turkan~1.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "pubDate": "2026-12-26T11:10:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Германската автомобилна индустрия преживява историческа криза",
+      "link": "https://www.mediapool.bg/biznes/germanskata-avtomobilna-industriya-prezhivyava-istoricheska-kriza/",
+      "pubDate": "2026-12-26T11:06:37.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Сърбия избира президент: От края на управлението на Вучич до битката за реформи",
+      "link": "https://frognews.bg/novini/sarbiya-izbira-prezident-kraya-upravlenieto-vuchich-bitkata-reformi.html",
+      "pubDate": "2026-12-26T11:05:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/f14b481bb_1798282410_6b2f9caae5117.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Диана Дойчинова, жената с един куфар, която започна отначало в Кения",
+      "link": "https://www.dnevnik.bg/bulgaria/2026/12/26/4975267_diana_doichinova_jenata_s_edin_kufar_koiato_zapochna/?ref=rss",
+      "pubDate": "2026-12-26T11:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4975298.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Far right in power: How Europe's parties compare to AfD",
+      "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T10:58:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Мальовица Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsSjZjQWZ1aS1LdnBrN0F5dHBRdVQ4c1BISUZpTF9fV0pHN1BvNG92ZUx2U0hZcmlIcFEweTk5QzYtbWIwbDBoTzRpbEpJVkJ1Ynpn?oc=5",
+      "pubDate": "2026-12-26T10:57:25.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "лед Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wOWprbE9XejVRUkhlT2R6Z2h3cWJFbXB5amhheUNQbTY0X0Jaa3hjNDJHdE5hMW5lRWNxWllKS2pEMTgtYmc4U3d3?oc=5",
+      "pubDate": "2026-12-26T10:57:24.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Тенденциите в рекламата през 2026 г.",
+      "link": "https://www.capital.bg/biznes/media_i_reklama/2026/12/26/4995990_tendenciite_v_reklamata_prez_2026_g/?ref=rss",
+      "pubDate": "2026-12-26T10:55:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4995989.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Автомобилната индустрия на Германия - дълбока криза, масови съкращения и фалити",
+      "link": "https://clubz.bg/183496",
+      "pubDate": "2026-12-26T10:50:52.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/45fb62829e5c4291affc3aff08bdeceb-0-817fd813b2d2477d832b887299c878fe~7.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T10:48:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
+      "link": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T10:47:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "pubDate": "2026-12-26T10:26:18.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Свлачище затрудни движението под Трапезица, ново пропадане и край язовир в Николово",
+      "link": "https://www.mediapool.bg/bulgaria/svlachishte-zatrudni-dvizhenieto-pod-trapezitsa-novo-propadane-i-krai-yazovir-v-nikolovo/",
+      "pubDate": "2026-12-26T10:18:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Мъж загина на релсите край Руйно навръх Коледа, преди 9 месеца там загина и жена",
+      "link": "https://frognews.bg/novini/maj-zagina-relsite-krai-ruino-navrah-koleda-predi-9-mesetsa-tam-zagina-jena.html",
+      "pubDate": "2026-12-26T10:15:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/6742f1f5e_relsi.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Gen Z Wrapped: 10-те момента, които белязаха 2026 г.",
+      "link": "https://boulevardbulgaria.bg/articles/gen-z-wrapped-10-te-momenta-koito-belyazaha-2026-g",
+      "pubDate": "2026-12-26T10:07:45.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMjM4LCJwdXIiOiJibG9iX2lkIn19--47f8d063d12c6abd805e2160a56f26bc1e2e23e1/gen%20z%20wrapped%20final.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Кучма: \"Войната ще свърши тогава, когато Путин ѝ се насити\"",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVhMZjJRLU12Z3c5REJqMnNKZ0Y2RVRQNkdTZmc0T05qMmFwSjhOdHNXdjJBcF81V3FFTXBKbXItQXowOG9MYnZmU3hKUmhNcnliR3Y1ZlpGSGF1d0lnMGZmT3YzR3RJb3RKbERHNXVqR1hXOGFLaUtoMEVsbzlHNk1QZ3dGWW9yQ3JpQzVHN1LSAZABQVVfeXFMTm5vRG8yQjNqTFEzV016d1kxTXZ5UFRUN2VIdGpWUUtNUkhmRFRIb3ZFZk92UVZ1cWhSc01pVGliU2wwZmVabFRsWTRGTkp1SWtKeEVEWkZpeE5DNlFTQnZFa2JBbnNuX3ZENWRUbWpDeUthS1JVTzBVa0pubWZUZHl1MjY0V1JSNHF6RXdGZlhj?oc=5",
+      "pubDate": "2026-12-26T10:05:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Русия отново наруши въздушното пространство на Финландия",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXV0NnlzcHZndThKMlhMU2k0YnVmZmU4MGxiTTYyT3JkWnlOZU1FSWxUY2Z1YWctTUFuLUw2LV9NM25QLTRfRWdQS1JkcUo4bm1yTzV1T3BDNHVhRnV2ME9uWnYwZzA0NmM3S1I5Qjk5T196ZGlrTERCb1ZjWTEyUGpUR1prbXhoOEZ1anlyd2Fxd9IBkgFBVV95cUxQcFFjbW5uX1B0b3k0QmFQeFBRcWV3N0tIU2VNTHJMaDY5WmRWamM1RGlUTXgySlFoZFo0WjNSWnA3Mmk2WE9iS1hVaVVXNUpuR0JlVGd0QjZycGt5cU45cFEzM2kyU3Nsb0FudFpaRXBMeHRvRkZzeENCTjc0YURiX28zVGpzWG5YSlBlallnT1pkUQ?oc=5",
+      "pubDate": "2026-12-26T09:10:39.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW България",
+        "color": "#05B2FF",
+        "publisher": "DW.com"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "25 години по-късно Хари Потър се завръща. Имаше ли нужда от нова екранизация?",
+      "link": "https://boulevardbulgaria.bg/articles/25-godini-po-kasno-hari-potar-se-zavrashta-imashe-li-nuzhda-ot-nova-ekranizatsiya",
+      "pubDate": "2026-12-26T09:10:38.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMjg3LCJwdXIiOiJibG9iX2lkIn19--fd28e0238267d3dda8c0e6d0b1d5ca609f470fd9/Harry%20Potter%20Hbo%20Series.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
+    {
+      "title": "Glibc cbrt is not monotonic",
+      "link": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "pubDate": "2026-12-26T08:55:13.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-26T13:00:07.871Z"
+    },
     {
       "title": "Твърде рано е да се вини Русия за взривовете в Сърбия, каза водещият кандидат-президент Радомир Саичич",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOEgzVU5fWWtMaHY5R1R4UXh6WXBDcVpvd2VHeUJJYTFiWFVVWnUtd0JqWFlidzhXbG9vUmNxaU51VGJiLWRSMjk1aUJjakZHMTM3RjFfZlNMVy1GV3ZpWFFDWEY4elpCSlE5eGE4R0t1eGMyWVVtbDR0ZnA3TVRtWkd3Yzd3cWRna3VybTNnSDc1RTJWaXBhYkVIcFVUaXFsaXFIMVlaOEVBYU5pcUZxMWpRRENqcXhWU1FpanJ2eUdSd2lEcG4xd3FsbGN4S1BFdkYxQ2tOelZNWmlXVlE?oc=5",
@@ -732,18 +1403,6 @@
         "name": "Hacker News",
         "color": "#FF6600",
         "lang": "en"
-      },
-      "firstSeen": "2026-12-26T10:00:07.513Z"
-    },
-    {
-      "title": "Рождество Христово: всичко, което трябва да знаем за Коледа",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3I0YTNLWTMyWk1nT2pOenFLT2lEZlZRUlBWMFZpbmdWc1hRaXFNcU1NNi1IemZ1eUQ2UTNYcDFVSmJOdmFPZ1diWEc4UmQyN0c4Wjc1RTY5ZXRNalotTExMbTN6Qnk5eWZ3ZlJsLVJVcm9WMzNHQWdFd1R3REZabzB6MzZFSDV4OU1QUTNBN1cyVTht0gGUAUFVX3lxTE80c3hpMVJ0OFZGaS16RDF5dWl6MTNlS1R0MVFTN2tzQ2duSFhiaFp0LTQ2c1o1bHpmNU5XaS1QVmVOcFVFdVNLMGl5NDNVMWZuSjNabzNDdks2b2ZRWWtzVlZWMWppVlN4S25Ub2ZpaWhDcW9VeHoxRmR1Q0tJdFpzV0FIY3RWdlhVdXVzeGNCVHZpNW4?oc=5",
-      "pubDate": "2026-12-25T10:29:41.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW България",
-        "color": "#05B2FF",
-        "publisher": "DW.com"
       },
       "firstSeen": "2026-12-26T10:00:07.513Z"
     },
@@ -2625,117 +3284,6 @@
       "source": {
         "name": "Mediapool",
         "color": "#00BCD4"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "От Дядо Коледа до Иран – за какво говори Тръмп на Бъдни вечер",
-      "link": "https://boulevardbulgaria.bg/articles/ot-dyado-koleda-do-iran-za-kakvo-govori-tramp-na-badni-vecher",
-      "pubDate": "2026-12-25T12:54:22.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTk4LCJwdXIiOiJibG9iX2lkIn19--19df389a1449eee490e31276dd5fddda0e849e26/%D1%82%D1%80%D1%8A%D0%BC%D0%BF%20%D0%BC%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F%20.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Повдигнаха обвинение на шофьора, причинил катастрофата, при която загинаха баща и бебето му",
-      "link": "https://boulevardbulgaria.bg/articles/povdignaha-obvinenie-na-shofyora-prichinil-katastrofata-pri-koyato-zaginaha-bashta-i-bebeto-mu",
-      "pubDate": "2026-12-25T12:26:57.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDU1ODUsInB1ciI6ImJsb2JfaWQifX0=--dde79553fd00ccaad34576cc95d659ea6bfadf52/%D0%9F%D0%B0%D1%82%D1%80%D1%83%D0%BB%D0%BA%D0%B0_%D0%BA%D0%B0%D1%82%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%84%D0%B0_%D1%81%D1%82%D0%BE%D0%BA.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "„Заплаха за обществото“. Нидерландия забрани на Мета да продава умните си очила",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUi1JVlNIRlo1VXFSZkpJY1BQU2hHWkdoNGVJZ2Fzc1kyaTllcWpYSTJ3TVE5c0NjTkx6WENtWXZJejdqODBZRUVpOXA5ZlgxU202aDQ1eHRDN0pWbHY3YjNJQW5PLXp0VU1rdG5KcnhfcTlLN2ZOZ2lwWkFBeG9FaUUwYjlfMEd0eTJ4UHI5NmtoSnhWU1VZR3l5VmZENDZwT19ZWEI5VE1fWlBxRXJBNzBWSWdaQQ?oc=5",
-      "pubDate": "2026-12-25T12:17:42.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Коледни филми за онези, на които им е омръзнал „Сам вкъщи“",
-      "link": "https://boulevardbulgaria.bg/articles/koledni-filmi-za-onezi-na-koito-im-e-omraznal-sam-vkashti",
-      "pubDate": "2026-12-25T12:07:55.000Z",
-      "thumbnail": {
-        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMTU5LCJwdXIiOiJibG9iX2lkIn19--86900701261768f9ba24cf83dc0288ede7a80c5a/holdovers%20christams%20main%20456.jpg"
-      },
-      "source": {
-        "name": "Boulevard Bulgaria",
-        "color": "#FF5722"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Инфографика | Попкултурата 1/4: Какво се четеше през 2026 г.",
-      "link": "https://www.capital.bg/light/neshta/2026/12/25/4995653_infografika_popkulturata_14_kakvo_se_cheteshe_prez_2026/?ref=rss",
-      "pubDate": "2026-12-25T12:00:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4995656.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Забраната на китайските коли предизвиква американските производители да направят достъпни алтернативи",
-      "link": "https://www.capital.bg/politika_i_ikonomika/sviat/2026/12/25/4995797_zabranata_na_kitaiskite_koli_predizvikva_amerikanskite/?ref=rss",
-      "pubDate": "2026-12-25T12:00:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4995835.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Защо никой не иска акции на луксозните компании тази Коледа",
-      "link": "https://www.capital.bg/biznes/pazari/2026/12/25/4994350_zashto_nikoi_ne_iska_akcii_na_luksoznite_kompanii_tazi/?ref=rss",
-      "pubDate": "2026-12-25T11:37:00.000Z",
-      "thumbnail": {
-        "link": "http://www.capital.bg/shimg/zx640_4994351.jpg"
-      },
-      "source": {
-        "name": "Капитал",
-        "color": "#009688"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "нвидия Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NTnltUXc1QTAxc0c1anJzRGpZbUlZb3Q5RmZYd0pITENGbWlmR0FYQTdoSW9hZlpGdmtoRWJldU5CRGRkMGtQUnJEbm5kR1JRLXc?oc=5",
-      "pubDate": "2026-12-25T11:21:46.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      },
-      "firstSeen": "2026-12-25T19:00:08.417Z"
-    },
-    {
-      "title": "Русия и Украйна спазват коледното примирие. Кремъл отхвърля призивите за удължаване",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeE9neWRiRlJjVXFfLXlaMW0xV3BMaHA5VEhYRVZNVHBRN2o0Y3hVSHlkNE1iallBaWgwM3F1ekZreFEzd2tHTVR5SHhNVlVNUWpxSEgxZklhbWduUlRPNHBSZzBCbDdVaWtzaXNBYk9LVEtJNFliTmw5Rk96aDB6bnRQZFEtOEdPUnREMWx5Q2hNTEFuajZ2ZmFpN1AzZlJVQkE4eHRQNEVDakFGOHV6ZXRyN3BsNEt5TVB6aFZiWWZWa2FTUmh3djhSNlg0TU02LU1SQg?oc=5",
-      "pubDate": "2026-12-25T10:31:46.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
       },
       "firstSeen": "2026-12-25T19:00:08.417Z"
     }
