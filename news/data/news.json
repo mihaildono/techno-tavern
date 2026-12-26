@@ -1,6 +1,234 @@
 {
   "items": [
     {
+      "title": "Агентът на Майкон проговори поема ли той към Москва",
+      "link": "https://www.actualno.com/bgfootball/agentyt-na-majkon-progovori-poema-li-toj-kym-moskva-news_2679818.html",
+      "pubDate": "2026-12-26T21:44:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/26/1c8fdf4e6ccefef9fc871e1722bbe971_2679818_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      }
+    },
+    {
+      "title": "Waltz: Cuba Government “Shaky”, Russia Renews Attacks, More",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/waltz-cuba-government-shaky-russia-renews-attacks-more",
+      "pubDate": "2026-12-26T21:35:06.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "помощ за украински бежанци Архиви",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mWnUwcVFZQlN4aUlxN0doamkwMDQ1NTFtSGxiMEdGNjc5bmlPdS1jdXBVQ0FLZmZBT0JlU2lnLXJtaVNIMFJOb0gwQmNwSWtzNjRKVlBhRlVscGllZmRrWlhSczA4SlZ1T2FWQVdB?oc=5",
+      "pubDate": "2026-12-26T21:19:03.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "pubDate": "2026-12-26T21:18:28.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Embrace the suck",
+      "link": "https://arslan.io/2026/12/25/embrace-the-suck/",
+      "pubDate": "2026-12-26T21:16:53.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "радомир саичич Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90SElNTzJaUi1JMVNRM09GNVBQRzBuTTRFUkZ2cEVFa1V5V0VXdmxSbTdTYnJOYVJNc2N0ODQ2c0phUHVxWGhKcWhpWDE0TFp1clB0d3JuMl9Jbkk?oc=5",
+      "pubDate": "2026-12-26T21:11:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "пълномащабна инвазия Архиви",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YTmJXelFqcXQydzFKQksxTldFVkFQeEQzOUIxajRCbHctRXNTMlFVQlg3eXlpX3dSSEFVYThISkNzcFg5a080cTRQdHMtMGk4b0ZrS3BNOC1BVzhST2tGWW9lOXM?oc=5",
+      "pubDate": "2026-12-26T21:11:01.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      }
+    },
+    {
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+      "pubDate": "2026-12-26T21:05:45.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Israeli military says it struck Hezbollah's chief of staff",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "pubDate": "2026-12-26T20:59:51.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Advisorshares Active Bear ETF (HDGE.N) | Stock Price & Latest News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PODMybU5XbXk1RjFOS3ZZOFRXc1lGRWdlem4xWWtJTVlUaklkaGhMR2E5OFEyNFFmWnJlaEdLcVhDZnI2a1h5djhZaXMzYTVjN3NRQjJQa1Q?oc=5",
+      "pubDate": "2026-12-26T20:55:57.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "pubDate": "2026-12-26T20:44:20.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+      "pubDate": "2026-12-26T20:39:43.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "САЩ разполагат самолети-цистерни във Флорида на фона на напрежението с Куба",
+      "link": "https://www.mediapool.bg/svyat/sasht-razpolagat-samoleti-tsisterni-vav-florida-na-fona-na-naprezhenieto-s-kuba/",
+      "pubDate": "2026-12-26T20:30:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Liverpool angered by Gomez call in 1-1 draw with Hull",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbF82bTNjSzhkb0FacV9GZ1JHZGppZ0RQV2xVcUszZnppQVhucGd2T2xTdW90ZXBhclE2emljLVZaMHFTdktmNVJFMTkya0Y1YWV0YVJHTWg2R2gxWTNIdy1qNTlzYnJ1SGFUNDExRzZlRDBUMTU5cFRqbVdFSWEzZU1OLUxydUhsXzNGTTFabHcxaFZpcDEyRFZmVndRYUxCUnc?oc=5",
+      "pubDate": "2026-12-26T20:30:11.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Syrian mother and toddler daughter deported from Germany",
+      "link": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T20:30:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "link": "https://rysana.com/ftlc",
+      "pubDate": "2026-12-26T20:23:20.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Шофьорът от катастрофата с жертви на Хаинбоаз остава в ареста",
+      "link": "https://www.mediapool.bg/bulgaria/shofyorat-ot-katastrofata-s-zhertvi-na-hainboaz-ostava-v-aresta/",
+      "pubDate": "2026-12-26T20:21:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Руски дрон наруши въздушното пространство на Полша",
+      "link": "https://www.mediapool.bg/svyat/ruski-dron-narushi-vazdushnoto-prostranstvo-na-polsha/",
+      "pubDate": "2026-12-26T20:14:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      }
+    },
+    {
+      "title": "Report: Air Force Tankers in FL, Russia Renews Ukraine Attacks",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-26/report-air-force-tankers-in-fl-russia-renews-ukraine-attacks",
+      "pubDate": "2026-12-26T20:05:50.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Новото поколение наркобарони – кой наследява престъпните империи в Мексико?",
+      "link": "https://frognews.bg/novini/novoto-pokolenie-narkobaroni--koi-naslediava-prestapnite-imperii-meksiko.html",
+      "pubDate": "2026-12-26T19:40:00.000Z",
+      "thumbnail": {
+        "link": "https://frognews.bg/images2/thumbs16x9/410/eb33c46c2_1798278562_6b2f8da2b4a11.webp"
+      },
+      "source": {
+        "name": "FrogNews",
+        "color": "#795548"
+      }
+    },
+    {
+      "title": "Остри изказвания и \"рутинни военни маневри\" повишиха напрежението около Куба",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/26/4996067_ostri_izkazvaniia_i_rutinni_voenni_manevri_povishiha/?ref=rss",
+      "pubDate": "2026-12-26T19:34:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4996068.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      }
+    },
+    {
       "title": "Снимка с история: Сам срещу сълзотворния газ",
       "link": "https://www.dnevnik.bg/photos/2026/12/26/4991201_snimka_s_istoriia_sam_sreshtu_sulzotvorniia_gaz/?ref=rss",
       "pubDate": "2026-12-26T19:00:00.000Z",
@@ -10,6 +238,28 @@
       "source": {
         "name": "Dnevnik",
         "color": "#2196F3"
+      }
+    },
+    {
+      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+      "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T19:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      }
+    },
+    {
+      "title": "Mada Masr case puts press freedom on trial in Egypt",
+      "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-26T18:59:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
       }
     },
     {
@@ -72,17 +322,6 @@
       }
     },
     {
-      "title": "Zelenskiy warns Russia may launch 'massive attack' before New Year",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50am9UZ1NfclJ6b0lFQnBrNzFISGp0cnYtWVZxLWN5M2o4LVlVV1VNQ3pIeGNycGtnMXdlSGFLRUpqMVY3dm8yOVgtWFI0UC1abi1QXzA2THZ0OFVBbjRSRlhuQ29IdEU?oc=5",
-      "pubDate": "2026-12-26T18:14:07.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
       "title": "След близо половин век ООН изтегля миротворците си от Ливан – какво следва?",
       "link": "https://frognews.bg/novini/sled-blizo-polovin-vek-oon-izteglia-mirotvortsite-livan--kakvo-sledva.html",
       "pubDate": "2026-12-26T18:10:00.000Z",
@@ -92,18 +331,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Едната забогатява бързо: две Българии в една класация",
-      "link": "https://www.dnevnik.bg/analizi/2026/12/26/4995776_ednata_zabogatiava_burzo_dve_bulgarii_v_edna_klasaciia/?ref=rss",
-      "pubDate": "2026-12-26T18:00:00.000Z",
-      "thumbnail": {
-        "link": "https://img.dnevnik.bg/shimg/zx350c_4996030.jpg"
-      },
-      "source": {
-        "name": "Dnevnik",
-        "color": "#2196F3"
       }
     },
     {
@@ -177,28 +404,6 @@
       }
     },
     {
-      "title": "Ivory Coast Court Halts Activities of Top Opposition Party",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-26/ivory-coast-court-halts-activities-of-top-opposition-party",
-      "pubDate": "2026-12-26T17:37:51.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "pubDate": "2026-12-26T17:35:47.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
       "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "pubDate": "2026-12-26T17:35:31.000Z",
@@ -207,29 +412,6 @@
         "name": "Hacker News",
         "color": "#FF6600",
         "lang": "en"
-      }
-    },
-    {
-      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
-      "link": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-      "pubDate": "2026-12-26T17:32:50.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Зарове, маски и \"Господарят на безредието\": Коледните забавления в замъците",
-      "link": "https://www.actualno.com/chronicles/zarove-maski-i-gospodarjat-na-bezredieto-kolednite-zabavlenija-v-zamycite-news_2675289.html",
-      "pubDate": "2026-12-26T17:30:00.000Z",
-      "thumbnail": {
-        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/16/bb81ad30e103a9e8757e8d13c6010f18_2675289_1920x1080.jpg"
-      },
-      "source": {
-        "name": "Actualno",
-        "color": "#9C27B0"
       }
     },
     {
@@ -245,17 +427,6 @@
       }
     },
     {
-      "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5",
-      "pubDate": "2026-12-26T17:29:43.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Изгубен товар отпреди 2000 г. разкрива тайните на келтската търговия по Дунав",
       "link": "https://frognews.bg/novini/izguben-tovar-otpredi-2000-razkriva-tainite-keltskata-targoviia-dunav.html",
       "pubDate": "2026-12-26T17:25:00.000Z",
@@ -268,17 +439,6 @@
       }
     },
     {
-      "title": "Ask HN: How are you hoping build a business in the AI era?",
-      "link": "https://news.ycombinator.com/item?id=51063812",
-      "pubDate": "2026-12-26T17:23:59.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Two women killed in Riyadh as Yemen fighting escalates",
       "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-top-1022-rdf",
       "pubDate": "2026-12-26T17:20:00.000Z",
@@ -286,28 +446,6 @@
       "source": {
         "name": "DW",
         "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-      "pubDate": "2026-12-26T17:16:45.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "pubDate": "2026-12-26T17:11:21.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Reuters",
-        "color": "#4169E1",
         "lang": "en"
       }
     },
@@ -335,28 +473,6 @@
       }
     },
     {
-      "title": "Why doesn't the compiler do that?",
-      "link": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
-      "pubDate": "2026-12-26T17:00:32.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "My blog does not have DNSSEC any more",
-      "link": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "pubDate": "2026-12-26T16:48:44.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Hacker News",
-        "color": "#FF6600",
-        "lang": "en"
-      }
-    },
-    {
       "title": "Оставиха в ареста обвиняемия за смъртта на баща и бебе в Хаинбоаз, грозят го до 20 г. затвор",
       "link": "https://frognews.bg/novini/ostaviha-aresta-obviniaemiia-smartta-bashta-bebe-hainboaz-groziat-20-zatvor.html",
       "pubDate": "2026-12-26T16:45:00.000Z",
@@ -366,17 +482,6 @@
       "source": {
         "name": "FrogNews",
         "color": "#795548"
-      }
-    },
-    {
-      "title": "Mada Masr case in Egypt puts independent journalism on trial",
-      "link": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-26T16:36:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
       }
     },
     {
@@ -404,40 +509,6 @@
       }
     },
     {
-      "title": "Два дни след свалената ракета: Финландия подозира ново въздушно нарушение от Русия",
-      "link": "https://frognews.bg/novini/dva-dni-sled-svalenata-raketa-finlandiya-podozira-novo-vazdushno-narushenie-rusiya.html",
-      "pubDate": "2026-12-26T16:10:00.000Z",
-      "thumbnail": {
-        "link": "https://frognews.bg/images2/thumbs16x9/410/c1d82aa8a_2ce421110-finlandiq-bgnes.webp"
-      },
-      "source": {
-        "name": "FrogNews",
-        "color": "#795548"
-      }
-    },
-    {
-      "title": "Bloomberg This Weekend: Sports and Holiday Box Office (Podcast)",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-26/bloomberg-this-weekend-sports-and-holiday-box-office-podcast",
-      "pubDate": "2026-12-26T16:07:28.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Bloomberg",
-        "color": "#7B3FE4",
-        "lang": "en"
-      }
-    },
-    {
-      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-      "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-26T16:03:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
       "title": "40 шофьори с алкохол и петима с наркотици засече полицията на Коледа",
       "link": "https://www.mediapool.bg/bulgaria/40-shofyori-s-alkohol-i-petima-s-narkotitsi-zaseche-politsiyata-na-koleda/",
       "pubDate": "2026-12-26T16:01:49.000Z",
@@ -460,17 +531,6 @@
       }
     },
     {
-      "title": "Fact check: Did you fall for these viral fakes in 2026?",
-      "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-top-1022-rdf",
-      "pubDate": "2026-12-26T15:50:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "DW",
-        "color": "#C8102E",
-        "lang": "en"
-      }
-    },
-    {
       "title": "ДПС призова привържениците си да се обединят и сплотят преди местните избори",
       "link": "https://www.mediapool.bg/bulgaria/dps-prizova-privarzhenitsite-si-da-se-obedinyat-i-splotyat-predi-mestnite-izbori/",
       "pubDate": "2026-12-26T15:33:43.000Z",
@@ -490,16 +550,6 @@
       "source": {
         "name": "OffNews",
         "color": "#E91E63"
-      }
-    },
-    {
-      "title": "Съдът постанови принудително лечение за мъжа, пребил до смърт баща си",
-      "link": "https://www.mediapool.bg/bulgaria/sadat-postanovi-prinuditelno-lechenie-za-mazha-prebil-do-smart-bashta-si/",
-      "pubDate": "2026-12-26T15:11:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
       }
     },
     {
@@ -561,29 +611,9 @@
       }
     },
     {
-      "title": "Русия атакува Украйна час след края на коледното примирие, има загинал и ранени в Киев",
-      "link": "https://www.mediapool.bg/voina-v-ukraina/rusiya-atakuva-ukraina-chas-sled-kraya-na-kolednoto-primirie-ima-zaginal-i-raneni-v-kiev/",
-      "pubDate": "2026-12-26T13:44:00.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
-      "title": "Севернокорейският лидер откри с дъщеря си нов ски курорт до границата с Китай",
-      "link": "https://www.mediapool.bg/svyat/severnokoreiskiyat-lider-otkri-s-dashterya-si-nov-ski-kurort-do-granitsata-s-kitai/",
-      "pubDate": "2026-12-26T13:27:27.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Mediapool",
-        "color": "#00BCD4"
-      }
-    },
-    {
       "title": "Германия: затягат правилата за придобиване на гражданство?",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTBBRkRoNG1tX1BoWWMxSVVVWF9oRWNVZXlWYzI0VlpFMVVvYmI5VWZEZ0FuOFdpRXNjMkh3ZXlmTVZMSjdJWWFqR1ZzRFYxM1lBaEQ0aElsdGRfTVFkVEsxN1pIMWt0dTB4YkluOGJBekFkRzlZaTZiNGtEUlJYcC1QYkpkeUgtVHpHOG1LUkpyaknSAZMBQVVfeXFMUDBsVWh4NXlRSFo5RE5uQy1hZksxeHh1dWFqRkhGb2Q1ajZIVzFrS04xa25jWWUxMmVYYWd3ZjRwbGNNd0YwSVFjUk9nZTVaUnNqa1ZxbUd1VXJleC1OT2dFWFhFbHdVbjVnWkVLZWFmNmFHb3RkS09McXRad3p6cS1TdmZYdzlONGVycFNyRWJxTU5F?oc=5",
-      "pubDate": "2026-12-26T13:21:34.000Z",
+      "pubDate": "2026-12-26T13:22:38.000Z",
       "thumbnail": null,
       "source": {
         "name": "DW България",
@@ -697,26 +727,6 @@
       }
     },
     {
-      "title": "Мальовица Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsSjZjQWZ1aS1LdnBrN0F5dHBRdVQ4c1BISUZpTF9fV0pHN1BvNG92ZUx2U0hZcmlIcFEweTk5QzYtbWIwbDBoTzRpbEpJVkJ1Ynpn?oc=5",
-      "pubDate": "2026-12-26T10:57:25.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
-      "title": "лед Архиви",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wOWprbE9XejVRUkhlT2R6Z2h3cWJFbXB5amhheUNQbTY0X0Jaa3hjNDJHdE5hMW5lRWNxWllKS2pEMTgtYmc4U3d3?oc=5",
-      "pubDate": "2026-12-26T10:57:24.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
-      }
-    },
-    {
       "title": "Тенденциите в рекламата през 2026 г.",
       "link": "https://www.capital.bg/biznes/media_i_reklama/2026/12/26/4995990_tendenciite_v_reklamata_prez_2026_g/?ref=rss",
       "pubDate": "2026-12-26T10:55:00.000Z",
@@ -749,16 +759,6 @@
         "name": "DW България",
         "color": "#05B2FF",
         "publisher": "DW.com"
-      }
-    },
-    {
-      "title": "Рано е да се вини Русия за взривовете в Сърбия, каза водещият кандидат-президент Радомир Саичич",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOEgzVU5fWWtMaHY5R1R4UXh6WXBDcVpvd2VHeUJJYTFiWFVVWnUtd0JqWFlidzhXbG9vUmNxaU51VGJiLWRSMjk1aUJjakZHMTM3RjFfZlNMVy1GV3ZpWFFDWEY4elpCSlE5eGE4R0t1eGMyWVVtbDR0ZnA3TVRtWkd3Yzd3cWRna3VybTNnSDc1RTJWaXBhYkVIcFVUaXFsaXFIMVlaOEVBYU5pcUZxMWpRRENqcXhWU1FpanJ2eUdSd2lEcG4xd3FsbGN4S1BFdkYxQ2tOelZNWmlXVlE?oc=5",
-      "pubDate": "2026-12-26T10:01:49.000Z",
-      "thumbnail": null,
-      "source": {
-        "name": "Свободна точка",
-        "color": "#FF9800"
       }
     },
     {
@@ -796,5 +796,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-26T19:00:08.209Z"
+  "lastUpdated": "2026-12-26T22:00:07.176Z"
 }
