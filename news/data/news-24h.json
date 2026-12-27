@@ -1,9 +1,441 @@
 {
   "windowStart": "2026-12-26T16:30:33.680Z",
   "windowHours": 24,
-  "lastUpdated": "2026-12-27T04:00:08.259Z",
-  "totalItems": 131,
+  "lastUpdated": "2026-12-27T07:00:07.492Z",
+  "totalItems": 166,
   "items": [
+    {
+      "title": "Кои подправки най-много се продават в България",
+      "link": "https://www.dnevnik.bg/biznes/2026/12/26/4992575_koi_podpravki_nai-mnogo_se_prodavat_v_bulgariia/?ref=rss",
+      "pubDate": "2026-12-27T07:00:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4992662.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Не е само Витамин D: Неочакваните ползи от излагането на слънчева светлина",
+      "link": "https://www.actualno.com/interest/ne-e-samo-vitamin-d-neochakvanite-polzi-ot-izlaganeto-na-slyncheva-svetlina-news_2679872.html",
+      "pubDate": "2026-12-27T06:57:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/27/c084f5b48c9c875c83d0bfa925e406f0_2679872_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Израел ликвидира втория човек в \"Хизбула\"",
+      "link": "https://www.mediapool.bg/svyat/izrael-likvidira-vtoriya-chovek-v-hizbula/",
+      "pubDate": "2026-12-27T06:50:12.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Пешеходец загина в Пловдивско, опасност от гъсти мъгли",
+      "link": "https://www.actualno.com/crime/peshehodec-zagina-v-plovdivsko-opasnost-ot-gysti-mygli-news_2679868.html",
+      "pubDate": "2026-12-27T06:46:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/27/5e15080bc77c1108c281552853622e3b_2679868_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Призрачният квартал \"Димум\" до Белене, в който така и никога не са живели хора",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3lZN0tWVmFfM1Roa01WUTllRExYamkzYTJFdnlEY3p4ekVUbndybGxJMlVHbWJYMlZyR0p6V3lRM0MzQWRJRHJWc1oxS2ljc1Q1enB5SzQyWkVfMnV5VUtsd3UxZ1VPUGJxekl3cFNfdC03Z1JxWUpPLTVKY0x5elBraTR5WFhmd1RnYjNjNnI4YzhUX3NUQjM2X2VfMC01Y0FnWkZidHAzWEtKeDdsTg?oc=5",
+      "pubDate": "2026-12-27T06:41:41.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "\"Сбогом, скъпо училище\" Защо афганистанските момичета завършват 6. клас разплакани",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLU1Ecm9OT0lXSVVXUk4zYjZtUUZtQXkxb3dmeWwyV0d5M2hvQkZOZEliOFFDSUw4UnE3RzNqZFRsZE9qbGJsaFVDTmV2WUdvekowMzlzQ19DYy1PN3ZEdnNTX2U0NzVDZnBrS0pxZlVfSWM4aDlJbWpzV0VDamNxSUJiUzZORVI3N2NPRjVxQmZudXQ2bjU1bHN0ZGVabjAwRlRNcVpfYkFKeWhrMFV4aHVHU2NyMmcxZkM0ZQ?oc=5",
+      "pubDate": "2026-12-27T06:39:52.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Свободна точка",
+        "color": "#FF9800"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Сърбия избира нов президент след края на ерата на Вучич",
+      "link": "https://boulevardbulgaria.bg/articles/sarbiya-izbira-nov-prezident-sled-erata-na-vuchich",
+      "pubDate": "2026-12-27T06:38:24.000Z",
+      "thumbnail": {
+        "link": "https://boulevardbulgaria.bg/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjkxMzQ4LCJwdXIiOiJibG9iX2lkIn19--84cfb001198e69c6f36b7f46e3b4bfa51a2bf125/%D1%80%D0%B0%D0%B4%D0%BE%D0%BC%D0%B8%D1%80%20%D1%81%D0%B0%D0%B8%D1%87%D0%B8%D1%87%20%D1%81%D1%8A%D1%80%D0%B1%D0%B8%D1%8F%20%D0%B8%D0%B7%D0%B1%D0%BE%D1%80%D0%B8.jpg"
+      },
+      "source": {
+        "name": "Boulevard Bulgaria",
+        "color": "#FF5722"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Мъск продължава да саботира Украйна. Свалил е още скоростта на Starlink",
+      "link": "https://offnews.bg/sviat/mask-prodalzhava-da-sabotira-ukrajna-svalil-e-oshte-skorostta-na-star-881189.html",
+      "pubDate": "2026-12-27T06:37:27.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/27/881189/phppg1456_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Още една легенда отиде в небитието: Почина актьор от филмите \"Челюсти\", \"Индиана Джоунс\" и \"Междузвездни войни\" (СНИМКИ)",
+      "link": "https://www.actualno.com/america/oshte-edna-legenda-otide-v-nebitieto-pochina-aktior-ot-filmite-chelusti-indiana-djouns-i-mejduzvezdni-vojni-snimki-news_2679865.html",
+      "pubDate": "2026-12-27T06:32:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/27/fac9795b83d0fc7a044d3ce83fc83a70_2679865_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Grizzlies cruise past struggling Clippers, improve to 13-3 on road",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdm1Yc3ZJYzZleGY0R0ZZNnpqZzBGZl8xVTFiOU1uRGFRelBSYXpSeWNBTWMxZy1ZY09FX1lRNTFvNi1fX2JUVVEtRy1oNjFQeFB3X0Uwc1h6Nnhzei1IRm5LRXd5c2ZtVGs4VmJramdPT19mZUtjVDhuRzV5cU9kOWNsdmdBaU9abGp2SEdaXzhXdXVPc1RaN1Z3YXc0cUN2NHI5d2N3a2h2RnNrVjNWbjUwQVRPV041UkE?oc=5",
+      "pubDate": "2026-12-27T06:28:22.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Reuters",
+        "color": "#4169E1",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Бюджет 2027: старата икономическа логика в нова политическа опаковка",
+      "link": "https://www.mediapool.bg/intervyuta/byudzhet-2027-starata-ikonomicheska-logika-v-nova-politicheska-opakovka/",
+      "pubDate": "2026-12-27T06:28:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "На 60+ отново в първи курс",
+      "link": "https://www.mediapool.bg/pulse/na-60-otnovo-v-parvi-kurs/",
+      "pubDate": "2026-12-27T06:20:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Mediapool",
+        "color": "#00BCD4"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+      "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-27T06:17:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Масови безредици в Бангладеш след завръщането на осъдена на смърт министър-председателка",
+      "link": "https://www.actualno.com/asia/masovi-bezredici-v-bangladesh-sled-zavryshtaneto-na-osydena-na-smyrt-ministyr-predsedatelka-news_2679860.html",
+      "pubDate": "2026-12-27T06:16:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/27/b1b957289f0f0efdfe7cd86e5f378858_2679860_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Най-доброто от Light през 2026 г., което препрочитаме с удоволствие",
+      "link": "https://www.capital.bg/light/neshta/2026/12/28/4995718_nai-dobroto_ot_light_ot_2026_g_koeto_preprochitame_s/?ref=rss",
+      "pubDate": "2026-12-27T06:15:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4995720.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Атака срещу поредно руско военно летище, руски твърдения за ударена детска градина (ВИДЕО)",
+      "link": "https://www.actualno.com/europe/ataka-sreshtu-poredno-rusko-voenno-letishte-ruski-tvyrdenija-za-udarena-detska-gradina-video-news_2679859.html",
+      "pubDate": "2026-12-27T06:14:00.000Z",
+      "thumbnail": {
+        "link": "https://static.actualno.com/actualno_2013/upload/news/2026/12/27/588b653674e8535bc8261f7a937fcc78_2679859_1920x1080.jpg"
+      },
+      "source": {
+        "name": "Actualno",
+        "color": "#9C27B0"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Serbia Votes to Pick President as Protest Movement Extends Power",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power",
+      "pubDate": "2026-12-27T06:00:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "India news: Texas couple held over child sexual abuse",
+      "link": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-top-1022-rdf",
+      "pubDate": "2026-12-27T05:54:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "DW",
+        "color": "#C8102E",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Malaysia’s UMNO Leader Says Party Will Rejoin Government",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
+      "pubDate": "2026-12-27T05:51:42.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Облачно, в планините ще превалява сняг",
+      "link": "https://offnews.bg/obshtestvo/oblachno-v-planinite-shte-prevaliava-sniag-881188.html",
+      "pubDate": "2026-12-27T05:51:27.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2026/12/27/881188/phpnwlphl_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Съоснователят на Anthropic Джак Кларк | ИИ ще ускори напредъка в науката",
+      "link": "https://www.capital.bg/biznes/tehnologii_i_nauka/2026/12/27/4982860_nauka_i_tehnologii_ii_shte_uskori_napreduka_v_naukata/?ref=rss",
+      "pubDate": "2026-12-27T05:44:00.000Z",
+      "thumbnail": {
+        "link": "http://www.capital.bg/shimg/zx640_4991878.jpg"
+      },
+      "source": {
+        "name": "Капитал",
+        "color": "#009688"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Световните музиканти, които идват в България през 2027",
+      "link": "https://www.dnevnik.bg/razvlechenie/2026/12/27/4994997_svetovnite_muzikanti_koito_idvat_v_bulgariia_prez_2027/?ref=rss",
+      "pubDate": "2026-12-27T05:37:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4996051.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Сметката на прокуратурата (за 2026)",
+      "link": "https://www.dnevnik.bg/analizi/2026/12/27/4995392_smetkata_na_prokuraturata_za_2026/?ref=rss",
+      "pubDate": "2026-12-27T05:17:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4995940.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "pubDate": "2026-12-27T05:12:31.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "\"Кисело зеле в дамската чанта\": какво следва след бума на ферментиралите храни",
+      "link": "https://www.dnevnik.bg/sviat/2026/12/27/4991151_raste_populiarnostta_na_fermentiralite_hrani_kakvo/?ref=rss",
+      "pubDate": "2026-12-27T05:01:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4991145.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Botswana Minister on De Beers and Diamond Outlook",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+      "pubDate": "2026-12-27T05:00:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "pubDate": "2026-12-27T04:46:00.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "link": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "pubDate": "2026-12-27T04:36:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Той е член на семейството: как се промени пазарът за домашните любимци",
+      "link": "https://www.dnevnik.bg/biznes/2026/12/27/4993086_toi_e_chlen_na_semeistvoto_kak_se_promeni_pazarut_za/?ref=rss",
+      "pubDate": "2026-12-27T04:35:00.000Z",
+      "thumbnail": {
+        "link": "https://img.dnevnik.bg/shimg/zx350c_4996070.jpg"
+      },
+      "source": {
+        "name": "Dnevnik",
+        "color": "#2196F3"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "New Model Decay",
+      "link": "https://jeremycai.com/writing/new-model-decay",
+      "pubDate": "2026-12-27T04:25:33.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "link": "https://osaidefense.org/",
+      "pubDate": "2026-12-27T04:16:32.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Hacker News",
+        "color": "#FF6600",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "pubDate": "2026-12-27T04:15:02.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Днес е Стефановден, последният празник за тази година",
+      "link": "https://offnews.bg/obshtestvo/dnes-e-stefanovden-posledniat-praznik-za-tazi-godina-814522.html",
+      "pubDate": "2026-12-27T04:07:53.000Z",
+      "thumbnail": {
+        "link": "https://i2.offnews.bg/events/2023/12/15/814522/phpxf03jr_559x345.jpg"
+      },
+      "source": {
+        "name": "OffNews",
+        "color": "#E91E63"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+      "pubDate": "2026-12-27T03:32:46.000Z",
+      "thumbnail": null,
+      "source": {
+        "name": "Bloomberg",
+        "color": "#7B3FE4",
+        "lang": "en"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
+    {
+      "title": "Ще доведе ли бумът на AI до въвеждането на безусловен базов доход",
+      "link": "https://clubz.bg/183502",
+      "pubDate": "2026-12-26T13:05:54.000Z",
+      "thumbnail": {
+        "link": "https://clubz.bg150/87097bc3ae8842b98c06522da4535b94-0-ab2b04c166da432e816b57f68a388437~5.jpg"
+      },
+      "source": {
+        "name": "Club Z",
+        "color": "#607D8B"
+      },
+      "firstSeen": "2026-12-27T07:00:07.492Z"
+    },
     {
       "title": "Облачно и хладно ще е времето днес",
       "link": "https://www.dnevnik.bg/burzi-novini/2026/12/27/4996001_oblachnostta_i_hladno_shte_e_vremeto_dnes/?ref=rss",
